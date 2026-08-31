@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-90318
+INVOICE DATE: January 19, 2024
+PAYMENT DUE DATE: March 04, 2024
+PURCHASE ORDER REFERENCE: PO-REF-5254
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+BlueStone Capital Partners
+Billing Address: 4681 Innovation Boulevard, Suite 685, Austin, TX 78701
+Tax ID / EIN: 26-4834713
+Contact: billing@bluestonecap.com | Tel: +1-302-555-5422
+
+BILLED TO / CUSTOMER:
+Frontier Renewable Energies
+Billing Address: 3963 Enterprise Way, Suite 490, Atlanta, GA 30303
+Shipping Address: 3312 Technology Parkway, Suite 856, Toronto, ON M5H 2N2
+Customer Account ID: CUST-29601
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 6 | Unit Price: $24,000.00 | Line Total: $144,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 6 | Unit Price: $4,600.00 | Line Total: $27,600.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 3 | Unit Price: $7,500.00 | Line Total: $22,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $194,100.00
+ESTIMATED TAX (10.00%): $19,410.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $214,010.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 491999503
+Account Number: ****-****-7563
+Swift Code / BIC: BLUEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

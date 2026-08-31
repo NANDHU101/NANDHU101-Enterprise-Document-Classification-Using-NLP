@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-95981
+DATE OF ISSUE: October 14, 2025
+REQUIRED DELIVERY DATE: November 13, 2025
+REQUISITION ID: REQ-89234
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Horizon Health Systems
+Corporate Procurement Division
+Address: 4725 Enterprise Way, Suite 712, Miami, FL 33101
+Procurement Officer: Marcus Sterling (marcus.sterling@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Frontier Renewable Energies
+Commercial Sales & Fulfillment
+Address: 3719 Market Street, Suite 478, New York, NY 10001
+Vendor Code: VEN-2736
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Horizon Health Systems Logistics Facility, 9780 Lexington Avenue, Suite 848, London, UK EC1A 1BB
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 20 | Unit Rate: $24,000.00 | Extended: $480,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 19 | Unit Rate: $4,600.00 | Extended: $87,400.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 10 | Unit Rate: $8,500.00 | Extended: $85,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 18 | Unit Rate: $18,500.00 | Extended: $333,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $985,400.00
+ESTIMATED TAX & SURCHARGES: $73,905.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $1,060,105.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-95981) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Marcus Sterling
+Electronic Signature Verification ID: 0X673A492A
+Date Authorized: 2025-10-14

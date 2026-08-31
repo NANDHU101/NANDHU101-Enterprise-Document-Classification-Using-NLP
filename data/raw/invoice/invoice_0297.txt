@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-81444
+INVOICE DATE: August 20, 2025
+PAYMENT DUE DATE: September 19, 2025
+PURCHASE ORDER REFERENCE: PO-REF-3551
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Quantum Dynamics Corp.
+Billing Address: 7029 Wall Street, Suite 750, Chicago, IL 60601
+Tax ID / EIN: 32-2402429
+Contact: billing@quantumdynam.com | Tel: +1-345-555-2134
+
+BILLED TO / CUSTOMER:
+AeroTech Aerospace Industries
+Billing Address: 4587 Innovation Boulevard, Suite 405, San Francisco, CA 94105
+Shipping Address: 7496 Silicon Drive, Suite 637, Atlanta, GA 30303
+Customer Account ID: CUST-38063
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 10 | Unit Price: $11,200.00 | Line Total: $112,000.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 7 | Unit Price: $7,500.00 | Line Total: $52,500.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 1 | Unit Price: $1,250.00 | Line Total: $1,250.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $165,750.00
+ESTIMATED TAX (8.25%): $13,674.38
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $179,924.38
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 327088752
+Account Number: ****-****-1375
+Swift Code / BIC: QUANUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

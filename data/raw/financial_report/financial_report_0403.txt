@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Apex Global Logistics Inc.
+REPORTING PERIOD: Q1 Fiscal Year 2023 (Ended May 28, 2024)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2023, Apex Global Logistics Inc. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $145.48M, reflecting a 23.6% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $145.48M
+Cost of Goods Sold (COGS) & Hosting:               ($77.50M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $67.98M  (Gross Margin: 46.7%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $13.80M
+  - Sales & Marketing (S&M):                        $10.74M
+  - General & Administrative (G&A):                 $6.13M
+Total Operating Expenses:                          ($30.67M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $37.30M  (EBITDA Margin: 25.6%)
+Provision for Corporate Income Taxes:              ($6.71M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $26.85M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.90
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $81.28M
+  - Accounts Receivable (Net of Allowances):        $71.12M
+  - Short-Term Liquid Marketable Securities:        $50.80M
+Total Current Assets:                               $203.19M
+Property, Plant & Equipment, Goodwill, IP:          $527.17M
+TOTAL CONSOLIDATED ASSETS:                          $730.37M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $67.24M
+  - Long-Term Senior Secured Debt Notes:            $171.62M
+TOTAL LIABILITIES:                                  $238.85M
+TOTAL SHAREHOLDERS' EQUITY:                         $491.51M
+TOTAL LIABILITIES AND EQUITY:                       $730.37M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $32.83M. Free Cash Flow (FCF) reached $24.25M after accounting for capital expenditures of $8.58M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: David Gupta (david.gupta@globaltech.org)
+Date of Filing: 2024-05-28

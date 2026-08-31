@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-18567
+DATE OF ISSUE: December 10, 2026
+REQUIRED DELIVERY DATE: December 24, 2026
+REQUISITION ID: REQ-63346
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Trident Maritime Logistics
+Corporate Procurement Division
+Address: 1650 Technology Parkway, Suite 331, Boston, MA 02108
+Procurement Officer: James Sinclair (james.sinclair@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Frontier Renewable Energies
+Commercial Sales & Fulfillment
+Address: 6590 Market Street, Suite 395, Atlanta, GA 30303
+Vendor Code: VEN-1349
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Trident Maritime Logistics Logistics Facility, 1106 Wall Street, Suite 397, Denver, CO 80202
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 4 | Unit Rate: $8,500.00 | Extended: $34,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 2 | Unit Rate: $18,500.00 | Extended: $37,000.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 19 | Unit Rate: $1,250.00 | Extended: $23,750.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $94,750.00
+ESTIMATED TAX & SURCHARGES: $7,106.25
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $102,656.25
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-18567) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: James Sinclair
+Electronic Signature Verification ID: 0X9563C5B4
+Date Authorized: 2026-12-10

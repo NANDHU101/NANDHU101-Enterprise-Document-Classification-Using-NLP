@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Evergreen Asset Management
+REPORTING PERIOD: Q1 Fiscal Year 2025 (Ended July 14, 2024)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2025, Evergreen Asset Management demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $97.95M, reflecting a 16.1% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $97.95M
+Cost of Goods Sold (COGS) & Hosting:               ($40.70M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $57.25M  (Gross Margin: 58.4%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $13.52M
+  - Sales & Marketing (S&M):                        $10.52M
+  - General & Administrative (G&A):                 $6.01M
+Total Operating Expenses:                          ($30.05M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $27.20M  (EBITDA Margin: 27.8%)
+Provision for Corporate Income Taxes:              ($4.90M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $21.93M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.18
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $50.81M
+  - Accounts Receivable (Net of Allowances):        $44.46M
+  - Short-Term Liquid Marketable Securities:        $31.76M
+Total Current Assets:                               $127.04M
+Property, Plant & Equipment, Goodwill, IP:          $366.26M
+TOTAL CONSOLIDATED ASSETS:                          $493.30M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $66.85M
+  - Long-Term Senior Secured Debt Notes:            $277.42M
+TOTAL LIABILITIES:                                  $344.27M
+TOTAL SHAREHOLDERS' EQUITY:                         $149.03M
+TOTAL LIABILITIES AND EQUITY:                       $493.30M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $23.93M. Free Cash Flow (FCF) reached $17.68M after accounting for capital expenditures of $6.26M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Sophia Moretti (sophia.moretti@corporation.net)
+Date of Filing: 2024-07-14

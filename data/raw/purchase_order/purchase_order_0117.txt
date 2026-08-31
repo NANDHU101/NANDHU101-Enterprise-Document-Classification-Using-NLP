@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-11299
+DATE OF ISSUE: October 31, 2024
+REQUIRED DELIVERY DATE: November 21, 2024
+REQUISITION ID: REQ-78168
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Optima Communications Inc.
+Corporate Procurement Division
+Address: 1810 Silicon Drive, Suite 100, Seattle, WA 98101
+Procurement Officer: Sophia Vance (sophia.vance@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Horizon Health Systems
+Commercial Sales & Fulfillment
+Address: 9214 Enterprise Way, Suite 668, Miami, FL 33101
+Vendor Code: VEN-4112
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Optima Communications Inc. Logistics Facility, 774 Wall Street, Suite 412, Denver, CO 80202
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 11 | Unit Rate: $3,200.00 | Extended: $35,200.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 19 | Unit Rate: $4,600.00 | Extended: $87,400.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 3 | Unit Rate: $1,250.00 | Extended: $3,750.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 2 | Unit Rate: $1,800.00 | Extended: $3,600.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 19 | Unit Rate: $9,500.00 | Extended: $180,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $310,450.00
+ESTIMATED TAX & SURCHARGES: $23,283.75
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $333,983.75
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-11299) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Sophia Vance
+Electronic Signature Verification ID: 0XBAB09B08
+Date Authorized: 2024-10-31

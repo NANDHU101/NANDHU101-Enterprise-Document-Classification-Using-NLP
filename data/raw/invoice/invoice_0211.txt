@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-27499
+INVOICE DATE: December 22, 2023
+PAYMENT DUE DATE: February 05, 2024
+PURCHASE ORDER REFERENCE: PO-REF-5270
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Synergy Global Trading Ltd.
+Billing Address: 4389 Lexington Avenue, Suite 272, Singapore, SG 018981
+Tax ID / EIN: 16-7728249
+Contact: billing@synergygloba.com | Tel: +1-832-555-8027
+
+BILLED TO / CUSTOMER:
+AeroTech Aerospace Industries
+Billing Address: 9936 Wall Street, Suite 191, Austin, TX 78701
+Shipping Address: 6128 Technology Parkway, Suite 220, Miami, FL 33101
+Customer Account ID: CUST-11850
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 3 | Unit Price: $14,500.00 | Line Total: $43,500.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 7 | Unit Price: $8,500.00 | Line Total: $59,500.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 7 | Unit Price: $1,800.00 | Line Total: $12,600.00
+  - Data Warehouse ETL Migration Consulting | Qty: 10 | Unit Price: $11,200.00 | Line Total: $112,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $227,600.00
+ESTIMATED TAX (8.00%): $18,208.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $245,808.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 596524942
+Account Number: ****-****-4248
+Swift Code / BIC: SYNEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-81661
+DATE OF ISSUE: March 03, 2025
+REQUIRED DELIVERY DATE: May 02, 2025
+REQUISITION ID: REQ-39494
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Summit Biotech Labs
+Corporate Procurement Division
+Address: 436 Market Street, Suite 602, Atlanta, GA 30303
+Procurement Officer: Kavita O'Connor (kavita.o'connor@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Vanguard Software Solutions LLC
+Commercial Sales & Fulfillment
+Address: 7611 Innovation Boulevard, Suite 260, Toronto, ON M5H 2N2
+Vendor Code: VEN-6475
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Summit Biotech Labs Logistics Facility, 5475 Market Street, Suite 264, Seattle, WA 98101
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 6 | Unit Rate: $4,600.00 | Extended: $27,600.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 8 | Unit Rate: $9,500.00 | Extended: $76,000.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 8 | Unit Rate: $24,000.00 | Extended: $192,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $295,600.00
+ESTIMATED TAX & SURCHARGES: $22,170.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $318,570.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-81661) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Kavita O'Connor
+Electronic Signature Verification ID: 0XB204A093
+Date Authorized: 2025-03-03

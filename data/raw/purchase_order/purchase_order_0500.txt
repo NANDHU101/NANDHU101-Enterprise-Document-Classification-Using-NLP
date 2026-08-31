@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-11570
+DATE OF ISSUE: August 18, 2023
+REQUIRED DELIVERY DATE: October 17, 2023
+REQUISITION ID: REQ-82194
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Synergy Global Trading Ltd.
+Corporate Procurement Division
+Address: 3834 Silicon Drive, Suite 532, Austin, TX 78701
+Procurement Officer: Marcus Moretti (marcus.moretti@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Horizon Health Systems
+Commercial Sales & Fulfillment
+Address: 4662 Lexington Avenue, Suite 720, Los Angeles, CA 90012
+Vendor Code: VEN-8969
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Synergy Global Trading Ltd. Logistics Facility, 1592 Lexington Avenue, Suite 147, Dallas, TX 75201
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 12 | Unit Rate: $24,000.00 | Extended: $288,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 20 | Unit Rate: $4,600.00 | Extended: $92,000.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 7 | Unit Rate: $7,500.00 | Extended: $52,500.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 9 | Unit Rate: $6,800.00 | Extended: $61,200.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $493,700.00
+ESTIMATED TAX & SURCHARGES: $37,027.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $531,177.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-11570) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Marcus Moretti
+Electronic Signature Verification ID: 0X1D92C5BF
+Date Authorized: 2023-08-18

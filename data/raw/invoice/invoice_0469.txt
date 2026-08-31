@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-36717
+INVOICE DATE: August 15, 2023
+PAYMENT DUE DATE: September 29, 2023
+PURCHASE ORDER REFERENCE: PO-REF-7773
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Vanguard Software Solutions LLC
+Billing Address: 4615 Silicon Drive, Suite 499, Denver, CO 80202
+Tax ID / EIN: 44-3692043
+Contact: billing@vanguardsoft.com | Tel: +1-691-555-4613
+
+BILLED TO / CUSTOMER:
+AeroTech Aerospace Industries
+Billing Address: 7278 Technology Parkway, Suite 899, New York, NY 10001
+Shipping Address: 3940 Lexington Avenue, Suite 493, Denver, CO 80202
+Customer Account ID: CUST-38688
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 7 | Unit Price: $24,000.00 | Line Total: $168,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 1 | Unit Price: $6,800.00 | Line Total: $6,800.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 8 | Unit Price: $3,200.00 | Line Total: $25,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $200,400.00
+ESTIMATED TAX (5.00%): $10,020.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $210,920.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 582478452
+Account Number: ****-****-4291
+Swift Code / BIC: VANGUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

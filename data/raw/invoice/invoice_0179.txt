@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-53231
+INVOICE DATE: March 22, 2026
+PAYMENT DUE DATE: April 06, 2026
+PURCHASE ORDER REFERENCE: PO-REF-7411
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Evergreen Asset Management
+Billing Address: 6085 Enterprise Way, Suite 448, Singapore, SG 018981
+Tax ID / EIN: 20-8711468
+Contact: billing@evergreenass.com | Tel: +1-978-555-5750
+
+BILLED TO / CUSTOMER:
+Quantum Dynamics Corp.
+Billing Address: 3427 Technology Parkway, Suite 140, Los Angeles, CA 90012
+Shipping Address: 6394 Lexington Avenue, Suite 406, Seattle, WA 98101
+Customer Account ID: CUST-61131
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 1 | Unit Price: $4,600.00 | Line Total: $4,600.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 7 | Unit Price: $1,800.00 | Line Total: $12,600.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 8 | Unit Price: $18,500.00 | Line Total: $148,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 2 | Unit Price: $8,500.00 | Line Total: $17,000.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 10 | Unit Price: $14,500.00 | Line Total: $145,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $327,200.00
+ESTIMATED TAX (8.25%): $26,994.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $354,544.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 778897450
+Account Number: ****-****-2485
+Swift Code / BIC: EVERUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-61967
+DATE OF ISSUE: December 19, 2024
+REQUIRED DELIVERY DATE: January 02, 2025
+REQUISITION ID: REQ-15713
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+OmniCorp International
+Corporate Procurement Division
+Address: 171 Lexington Avenue, Suite 288, Miami, FL 33101
+Procurement Officer: Hannah Thornton (hannah.thornton@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Optima Communications Inc.
+Commercial Sales & Fulfillment
+Address: 4390 Wall Street, Suite 820, Miami, FL 33101
+Vendor Code: VEN-3964
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: OmniCorp International Logistics Facility, 8666 Innovation Boulevard, Suite 603, Los Angeles, CA 90012
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 11 | Unit Rate: $18,500.00 | Extended: $203,500.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 18 | Unit Rate: $8,500.00 | Extended: $153,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $356,500.00
+ESTIMATED TAX & SURCHARGES: $26,737.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $383,687.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-61967) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Hannah Thornton
+Electronic Signature Verification ID: 0X697E2005
+Date Authorized: 2024-12-19

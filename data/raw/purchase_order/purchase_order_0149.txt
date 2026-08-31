@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-63885
+DATE OF ISSUE: March 03, 2023
+REQUIRED DELIVERY DATE: May 02, 2023
+REQUISITION ID: REQ-28255
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Pinnacle Industrial Supplies
+Corporate Procurement Division
+Address: 8932 Market Street, Suite 619, London, UK EC1A 1BB
+Procurement Officer: Olivia Johansson (olivia.johansson@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Acrobyte Cloud Systems
+Commercial Sales & Fulfillment
+Address: 2593 Technology Parkway, Suite 327, Dallas, TX 75201
+Vendor Code: VEN-9410
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Pinnacle Industrial Supplies Logistics Facility, 7419 Enterprise Way, Suite 885, Sydney, NSW 2000
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 16 | Unit Rate: $7,500.00 | Extended: $120,000.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 6 | Unit Rate: $24,000.00 | Extended: $144,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 3 | Unit Rate: $1,800.00 | Extended: $5,400.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 5 | Unit Rate: $6,800.00 | Extended: $34,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $303,400.00
+ESTIMATED TAX & SURCHARGES: $22,755.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $326,405.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-63885) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia Johansson
+Electronic Signature Verification ID: 0X59FAFBEF
+Date Authorized: 2023-03-03

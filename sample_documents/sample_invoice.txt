@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-80602
+INVOICE DATE: January 26, 2023
+PAYMENT DUE DATE: March 27, 2023
+PURCHASE ORDER REFERENCE: PO-REF-4642
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+AeroTech Aerospace Industries
+Billing Address: 2574 Silicon Drive, Suite 231, Singapore, SG 018981
+Tax ID / EIN: 35-5190042
+Contact: billing@aerotechaero.com | Tel: +1-865-555-6693
+
+BILLED TO / CUSTOMER:
+Vanguard Software Solutions LLC
+Billing Address: 4545 Market Street, Suite 482, Seattle, WA 98101
+Shipping Address: 7488 Market Street, Suite 303, Seattle, WA 98101
+Customer Account ID: CUST-83405
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 5 | Unit Price: $7,500.00 | Line Total: $37,500.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 6 | Unit Price: $1,250.00 | Line Total: $7,500.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 7 | Unit Price: $9,500.00 | Line Total: $66,500.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 1 | Unit Price: $3,200.00 | Line Total: $3,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $114,700.00
+ESTIMATED TAX (8.25%): $9,462.75
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $124,312.75
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 311301894
+Account Number: ****-****-1722
+Swift Code / BIC: AEROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

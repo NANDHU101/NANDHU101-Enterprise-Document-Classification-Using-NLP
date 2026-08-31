@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-89580
+DATE OF ISSUE: October 30, 2025
+REQUIRED DELIVERY DATE: November 13, 2025
+REQUISITION ID: REQ-46122
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 8971 Technology Parkway, Suite 877, Los Angeles, CA 90012
+Procurement Officer: Rachel Sinclair (rachel.sinclair@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Optima Communications Inc.
+Commercial Sales & Fulfillment
+Address: 4106 Enterprise Way, Suite 759, Toronto, ON M5H 2N2
+Vendor Code: VEN-6510
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 9444 Innovation Boulevard, Suite 550, Chicago, IL 60601
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 11 | Unit Rate: $8,500.00 | Extended: $93,500.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 5 | Unit Rate: $3,200.00 | Extended: $16,000.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 11 | Unit Rate: $7,500.00 | Extended: $82,500.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 7 | Unit Rate: $24,000.00 | Extended: $168,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $360,000.00
+ESTIMATED TAX & SURCHARGES: $27,000.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $387,450.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-89580) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Rachel Sinclair
+Electronic Signature Verification ID: 0X81E7AC0C
+Date Authorized: 2025-10-30

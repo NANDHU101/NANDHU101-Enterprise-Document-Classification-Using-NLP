@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-68170
+INVOICE DATE: February 05, 2023
+PAYMENT DUE DATE: April 06, 2023
+PURCHASE ORDER REFERENCE: PO-REF-8581
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Synergy Global Trading Ltd.
+Billing Address: 1149 Innovation Boulevard, Suite 364, Austin, TX 78701
+Tax ID / EIN: 45-5354372
+Contact: billing@synergygloba.com | Tel: +1-706-555-3084
+
+BILLED TO / CUSTOMER:
+Quantum Dynamics Corp.
+Billing Address: 3826 Lexington Avenue, Suite 250, Austin, TX 78701
+Shipping Address: 912 Technology Parkway, Suite 770, San Francisco, CA 94105
+Customer Account ID: CUST-15046
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 6 | Unit Price: $4,600.00 | Line Total: $27,600.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 8 | Unit Price: $1,250.00 | Line Total: $10,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $37,600.00
+ESTIMATED TAX (8.00%): $3,008.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $41,108.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 755335262
+Account Number: ****-****-6145
+Swift Code / BIC: SYNEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

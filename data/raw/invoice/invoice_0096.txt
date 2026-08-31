@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-88861
+INVOICE DATE: February 10, 2023
+PAYMENT DUE DATE: April 11, 2023
+PURCHASE ORDER REFERENCE: PO-REF-4584
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Nexus Enterprise Technologies
+Billing Address: 1917 Silicon Drive, Suite 473, Los Angeles, CA 90012
+Tax ID / EIN: 19-7267813
+Contact: billing@nexusenterpr.com | Tel: +1-921-555-7481
+
+BILLED TO / CUSTOMER:
+Vanguard Software Solutions LLC
+Billing Address: 9701 Market Street, Suite 409, Boston, MA 02108
+Shipping Address: 5385 Technology Parkway, Suite 849, Austin, TX 78701
+Customer Account ID: CUST-67261
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 4 | Unit Price: $11,200.00 | Line Total: $44,800.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 3 | Unit Price: $7,500.00 | Line Total: $22,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $67,300.00
+ESTIMATED TAX (8.25%): $5,552.25
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $73,002.25
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 258604568
+Account Number: ****-****-3320
+Swift Code / BIC: NEXUUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

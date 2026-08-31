@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-17031
+DATE OF ISSUE: September 21, 2024
+REQUIRED DELIVERY DATE: November 20, 2024
+REQUISITION ID: REQ-43656
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Quantum Dynamics Corp.
+Corporate Procurement Division
+Address: 9518 Silicon Drive, Suite 117, Austin, TX 78701
+Procurement Officer: Fatima Thornton (fatima.thornton@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Starlight Media Group
+Commercial Sales & Fulfillment
+Address: 6648 Lexington Avenue, Suite 383, London, UK EC1A 1BB
+Vendor Code: VEN-5637
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Quantum Dynamics Corp. Logistics Facility, 1540 Silicon Drive, Suite 203, San Francisco, CA 94105
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 12 | Unit Rate: $3,200.00 | Extended: $38,400.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 15 | Unit Rate: $8,500.00 | Extended: $127,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $165,900.00
+ESTIMATED TAX & SURCHARGES: $12,442.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $178,792.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-17031) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Fatima Thornton
+Electronic Signature Verification ID: 0XBBAB2BC7
+Date Authorized: 2024-09-21

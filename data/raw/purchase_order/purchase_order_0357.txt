@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-50862
+DATE OF ISSUE: November 18, 2023
+REQUIRED DELIVERY DATE: December 02, 2023
+REQUISITION ID: REQ-48691
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Quantum Dynamics Corp.
+Corporate Procurement Division
+Address: 1585 Market Street, Suite 841, Chicago, IL 60601
+Procurement Officer: Mei Gupta (mei.gupta@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+OmniCorp International
+Commercial Sales & Fulfillment
+Address: 6679 Market Street, Suite 355, Seattle, WA 98101
+Vendor Code: VEN-2373
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Quantum Dynamics Corp. Logistics Facility, 5545 Lexington Avenue, Suite 471, Boston, MA 02108
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 7 | Unit Rate: $1,250.00 | Extended: $8,750.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 4 | Unit Rate: $7,500.00 | Extended: $30,000.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 18 | Unit Rate: $8,500.00 | Extended: $153,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $191,750.00
+ESTIMATED TAX & SURCHARGES: $14,381.25
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $206,581.25
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-50862) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mei Gupta
+Electronic Signature Verification ID: 0X421E746B
+Date Authorized: 2023-11-18

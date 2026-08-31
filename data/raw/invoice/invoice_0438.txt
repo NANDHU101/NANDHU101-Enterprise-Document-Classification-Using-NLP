@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-94677
+INVOICE DATE: May 09, 2024
+PAYMENT DUE DATE: June 23, 2024
+PURCHASE ORDER REFERENCE: PO-REF-3576
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 5072 Silicon Drive, Suite 719, Los Angeles, CA 90012
+Tax ID / EIN: 51-6169762
+Contact: billing@omnicorpinte.com | Tel: +1-681-555-9379
+
+BILLED TO / CUSTOMER:
+Paramount Financial Advisors
+Billing Address: 8091 Innovation Boulevard, Suite 804, Toronto, ON M5H 2N2
+Shipping Address: 9759 Lexington Avenue, Suite 798, Los Angeles, CA 90012
+Customer Account ID: CUST-89325
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 2 | Unit Price: $8,500.00 | Line Total: $17,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 9 | Unit Price: $1,800.00 | Line Total: $16,200.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 2 | Unit Price: $7,500.00 | Line Total: $15,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 3 | Unit Price: $1,250.00 | Line Total: $3,750.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 1 | Unit Price: $18,500.00 | Line Total: $18,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $70,450.00
+ESTIMATED TAX (8.25%): $5,812.12
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $76,612.12
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 798111347
+Account Number: ****-****-6594
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

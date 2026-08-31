@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-24519
+INVOICE DATE: April 26, 2025
+PAYMENT DUE DATE: May 11, 2025
+PURCHASE ORDER REFERENCE: PO-REF-1225
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Crestline Retail Distribution
+Billing Address: 5886 Technology Parkway, Suite 781, Singapore, SG 018981
+Tax ID / EIN: 94-5072979
+Contact: billing@crestlineret.com | Tel: +1-701-555-9010
+
+BILLED TO / CUSTOMER:
+Apex Global Logistics Inc.
+Billing Address: 4587 Innovation Boulevard, Suite 358, New York, NY 10001
+Shipping Address: 150 Innovation Boulevard, Suite 262, Denver, CO 80202
+Customer Account ID: CUST-18048
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 2 | Unit Price: $14,500.00 | Line Total: $29,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 6 | Unit Price: $4,600.00 | Line Total: $27,600.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 6 | Unit Price: $3,200.00 | Line Total: $19,200.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 7 | Unit Price: $7,500.00 | Line Total: $52,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $128,300.00
+ESTIMATED TAX (10.00%): $12,830.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $141,480.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 322029909
+Account Number: ****-****-7376
+Swift Code / BIC: CRESUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

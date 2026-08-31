@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Vanguard Software Solutions LLC
+REPORTING PERIOD: Q3 Fiscal Year 2025 (Ended February 14, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2025, Vanguard Software Solutions LLC demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $347.75M, reflecting a 18.3% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $347.75M
+Cost of Goods Sold (COGS) & Hosting:               ($180.78M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $166.97M  (Gross Margin: 48.0%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $47.06M
+  - Sales & Marketing (S&M):                        $36.60M
+  - General & Administrative (G&A):                 $20.92M
+Total Operating Expenses:                          ($104.58M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $62.39M  (EBITDA Margin: 17.9%)
+Provision for Corporate Income Taxes:              ($11.23M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $45.57M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.58
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $82.55M
+  - Accounts Receivable (Net of Allowances):        $72.23M
+  - Short-Term Liquid Marketable Securities:        $51.59M
+Total Current Assets:                               $206.38M
+Property, Plant & Equipment, Goodwill, IP:          $402.83M
+TOTAL CONSOLIDATED ASSETS:                          $609.21M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $84.14M
+  - Long-Term Senior Secured Debt Notes:            $194.49M
+TOTAL LIABILITIES:                                  $278.63M
+TOTAL SHAREHOLDERS' EQUITY:                         $330.58M
+TOTAL LIABILITIES AND EQUITY:                       $609.21M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $54.91M. Free Cash Flow (FCF) reached $40.56M after accounting for capital expenditures of $14.35M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Chen Kim (chen.kim@enterprise.com)
+Date of Filing: 2026-02-14

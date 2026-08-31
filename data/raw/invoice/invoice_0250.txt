@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-87003
+INVOICE DATE: October 26, 2025
+PAYMENT DUE DATE: December 25, 2025
+PURCHASE ORDER REFERENCE: PO-REF-4325
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+AeroTech Aerospace Industries
+Billing Address: 4817 Lexington Avenue, Suite 567, Sydney, NSW 2000
+Tax ID / EIN: 54-5990361
+Contact: billing@aerotechaero.com | Tel: +1-600-555-3869
+
+BILLED TO / CUSTOMER:
+Horizon Health Systems
+Billing Address: 6900 Technology Parkway, Suite 732, Austin, TX 78701
+Shipping Address: 7179 Innovation Boulevard, Suite 774, Atlanta, GA 30303
+Customer Account ID: CUST-34044
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 2 | Unit Price: $14,500.00 | Line Total: $29,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 7 | Unit Price: $1,250.00 | Line Total: $8,750.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 10 | Unit Price: $3,200.00 | Line Total: $32,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 4 | Unit Price: $4,600.00 | Line Total: $18,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $88,150.00
+ESTIMATED TAX (8.25%): $7,272.38
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $95,922.38
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 891659872
+Account Number: ****-****-2492
+Swift Code / BIC: AEROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

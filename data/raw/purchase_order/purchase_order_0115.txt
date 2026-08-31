@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-85934
+DATE OF ISSUE: May 29, 2026
+REQUIRED DELIVERY DATE: June 12, 2026
+REQUISITION ID: REQ-83719
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Trident Maritime Logistics
+Corporate Procurement Division
+Address: 163 Enterprise Way, Suite 709, Toronto, ON M5H 2N2
+Procurement Officer: Rachel O'Connor (rachel.o'connor@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Acrobyte Cloud Systems
+Commercial Sales & Fulfillment
+Address: 7592 Wall Street, Suite 796, Dallas, TX 75201
+Vendor Code: VEN-9159
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Trident Maritime Logistics Logistics Facility, 4276 Enterprise Way, Suite 802, Boston, MA 02108
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 20 | Unit Rate: $7,500.00 | Extended: $150,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 11 | Unit Rate: $1,800.00 | Extended: $19,800.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 4 | Unit Rate: $18,500.00 | Extended: $74,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $243,800.00
+ESTIMATED TAX & SURCHARGES: $18,285.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $262,535.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-85934) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Rachel O'Connor
+Electronic Signature Verification ID: 0XAE28984F
+Date Authorized: 2026-05-29

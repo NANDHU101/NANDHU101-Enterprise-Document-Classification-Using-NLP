@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Crestline Retail Distribution
+REPORTING PERIOD: Q2 Fiscal Year 2024 (Ended October 11, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q2 FY2024, Crestline Retail Distribution demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $252.89M, reflecting a 20.3% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $252.89M
+Cost of Goods Sold (COGS) & Hosting:               ($136.29M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $116.60M  (Gross Margin: 46.1%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $29.25M
+  - Sales & Marketing (S&M):                        $22.75M
+  - General & Administrative (G&A):                 $13.00M
+Total Operating Expenses:                          ($64.99M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $51.61M  (EBITDA Margin: 20.4%)
+Provision for Corporate Income Taxes:              ($9.29M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $42.48M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.79
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $80.88M
+  - Accounts Receivable (Net of Allowances):        $70.77M
+  - Short-Term Liquid Marketable Securities:        $50.55M
+Total Current Assets:                               $202.21M
+Property, Plant & Equipment, Goodwill, IP:          $285.86M
+TOTAL CONSOLIDATED ASSETS:                          $488.07M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $63.53M
+  - Long-Term Senior Secured Debt Notes:            $240.15M
+TOTAL LIABILITIES:                                  $303.68M
+TOTAL SHAREHOLDERS' EQUITY:                         $184.39M
+TOTAL LIABILITIES AND EQUITY:                       $488.07M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $45.41M. Free Cash Flow (FCF) reached $33.55M after accounting for capital expenditures of $11.87M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Liam Washington (liam.washington@solutions.io)
+Date of Filing: 2023-10-11

@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-57178
+DATE OF ISSUE: April 30, 2026
+REQUIRED DELIVERY DATE: June 29, 2026
+REQUISITION ID: REQ-90551
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+BlueStone Capital Partners
+Corporate Procurement Division
+Address: 4406 Technology Parkway, Suite 173, Dallas, TX 75201
+Procurement Officer: Rachel Patel (rachel.patel@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Evergreen Asset Management
+Commercial Sales & Fulfillment
+Address: 4399 Lexington Avenue, Suite 595, Los Angeles, CA 90012
+Vendor Code: VEN-3187
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: BlueStone Capital Partners Logistics Facility, 2933 Wall Street, Suite 579, Boston, MA 02108
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 12 | Unit Rate: $8,500.00 | Extended: $102,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 10 | Unit Rate: $6,800.00 | Extended: $68,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $170,000.00
+ESTIMATED TAX & SURCHARGES: $12,750.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $183,200.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-57178) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Rachel Patel
+Electronic Signature Verification ID: 0X901F8E86
+Date Authorized: 2026-04-30

@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-32159
+INVOICE DATE: June 01, 2024
+PAYMENT DUE DATE: July 01, 2024
+PURCHASE ORDER REFERENCE: PO-REF-6983
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Optima Communications Inc.
+Billing Address: 1414 Wall Street, Suite 132, Los Angeles, CA 90012
+Tax ID / EIN: 26-1179145
+Contact: billing@optimacommun.com | Tel: +1-952-555-1314
+
+BILLED TO / CUSTOMER:
+Crestline Retail Distribution
+Billing Address: 5059 Innovation Boulevard, Suite 581, Seattle, WA 98101
+Shipping Address: 6326 Innovation Boulevard, Suite 811, New York, NY 10001
+Customer Account ID: CUST-98067
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 3 | Unit Price: $9,500.00 | Line Total: $28,500.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 1 | Unit Price: $1,250.00 | Line Total: $1,250.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 4 | Unit Price: $4,600.00 | Line Total: $18,400.00
+  - Data Warehouse ETL Migration Consulting | Qty: 5 | Unit Price: $11,200.00 | Line Total: $56,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $104,150.00
+ESTIMATED TAX (8.25%): $8,592.38
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $113,242.38
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 392956009
+Account Number: ****-****-8505
+Swift Code / BIC: OPTIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

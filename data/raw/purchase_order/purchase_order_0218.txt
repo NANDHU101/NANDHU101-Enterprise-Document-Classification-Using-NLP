@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-47144
+DATE OF ISSUE: August 02, 2024
+REQUIRED DELIVERY DATE: September 01, 2024
+REQUISITION ID: REQ-63398
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Frontier Renewable Energies
+Corporate Procurement Division
+Address: 6324 Market Street, Suite 518, Seattle, WA 98101
+Procurement Officer: Fatima Johansson (fatima.johansson@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Summit Biotech Labs
+Commercial Sales & Fulfillment
+Address: 1780 Silicon Drive, Suite 242, Atlanta, GA 30303
+Vendor Code: VEN-6072
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Frontier Renewable Energies Logistics Facility, 8976 Innovation Boulevard, Suite 558, New York, NY 10001
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 6 | Unit Rate: $7,500.00 | Extended: $45,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 5 | Unit Rate: $18,500.00 | Extended: $92,500.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 17 | Unit Rate: $11,200.00 | Extended: $190,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $327,900.00
+ESTIMATED TAX & SURCHARGES: $24,592.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $353,292.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-47144) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Fatima Johansson
+Electronic Signature Verification ID: 0X12AF2537
+Date Authorized: 2024-08-02

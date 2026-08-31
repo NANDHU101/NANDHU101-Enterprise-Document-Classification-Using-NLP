@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-78478
+DATE OF ISSUE: May 06, 2023
+REQUIRED DELIVERY DATE: May 27, 2023
+REQUISITION ID: REQ-54774
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Acrobyte Cloud Systems
+Corporate Procurement Division
+Address: 3309 Silicon Drive, Suite 176, Denver, CO 80202
+Procurement Officer: Mateo Rodriguez (mateo.rodriguez@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+OmniCorp International
+Commercial Sales & Fulfillment
+Address: 8553 Innovation Boulevard, Suite 442, New York, NY 10001
+Vendor Code: VEN-7343
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Acrobyte Cloud Systems Logistics Facility, 6617 Enterprise Way, Suite 110, Los Angeles, CA 90012
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 14 | Unit Rate: $6,800.00 | Extended: $95,200.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 10 | Unit Rate: $18,500.00 | Extended: $185,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $280,200.00
+ESTIMATED TAX & SURCHARGES: $21,015.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $301,465.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-78478) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mateo Rodriguez
+Electronic Signature Verification ID: 0XDB7E7784
+Date Authorized: 2023-05-06

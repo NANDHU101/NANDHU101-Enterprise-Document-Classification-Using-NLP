@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-60760
+INVOICE DATE: August 08, 2026
+PAYMENT DUE DATE: September 22, 2026
+PURCHASE ORDER REFERENCE: PO-REF-6279
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Pinnacle Industrial Supplies
+Billing Address: 5263 Silicon Drive, Suite 187, Denver, CO 80202
+Tax ID / EIN: 27-2610232
+Contact: billing@pinnacleindu.com | Tel: +1-808-555-9528
+
+BILLED TO / CUSTOMER:
+Paramount Financial Advisors
+Billing Address: 9298 Silicon Drive, Suite 707, San Francisco, CA 94105
+Shipping Address: 2324 Innovation Boulevard, Suite 666, Denver, CO 80202
+Customer Account ID: CUST-82299
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 4 | Unit Price: $1,250.00 | Line Total: $5,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 1 | Unit Price: $6,800.00 | Line Total: $6,800.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 10 | Unit Price: $4,600.00 | Line Total: $46,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $57,800.00
+ESTIMATED TAX (8.25%): $4,768.50
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $62,568.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 905019323
+Account Number: ****-****-1121
+Swift Code / BIC: PINNUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

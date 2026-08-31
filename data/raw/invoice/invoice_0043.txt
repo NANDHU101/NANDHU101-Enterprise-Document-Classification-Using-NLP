@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-83259
+INVOICE DATE: August 10, 2026
+PAYMENT DUE DATE: September 24, 2026
+PURCHASE ORDER REFERENCE: PO-REF-7171
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 8067 Technology Parkway, Suite 240, Seattle, WA 98101
+Tax ID / EIN: 29-2294615
+Contact: billing@omnicorpinte.com | Tel: +1-502-555-2657
+
+BILLED TO / CUSTOMER:
+Nexus Enterprise Technologies
+Billing Address: 8417 Silicon Drive, Suite 856, Los Angeles, CA 90012
+Shipping Address: 8726 Market Street, Suite 444, Dallas, TX 75201
+Customer Account ID: CUST-91006
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - AI Model Fine-tuning & Production Deployment | Qty: 2 | Unit Price: $18,500.00 | Line Total: $37,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 7 | Unit Price: $6,800.00 | Line Total: $47,600.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 9 | Unit Price: $9,500.00 | Line Total: $85,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $170,100.00
+ESTIMATED TAX (8.25%): $14,033.25
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $184,133.25
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 329987621
+Account Number: ****-****-6598
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

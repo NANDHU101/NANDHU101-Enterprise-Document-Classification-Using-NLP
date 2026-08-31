@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-97747
+INVOICE DATE: March 01, 2026
+PAYMENT DUE DATE: March 31, 2026
+PURCHASE ORDER REFERENCE: PO-REF-2874
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Pinnacle Industrial Supplies
+Billing Address: 1769 Lexington Avenue, Suite 408, Toronto, ON M5H 2N2
+Tax ID / EIN: 97-3030966
+Contact: billing@pinnacleindu.com | Tel: +1-779-555-1672
+
+BILLED TO / CUSTOMER:
+OmniCorp International
+Billing Address: 5788 Enterprise Way, Suite 777, Atlanta, GA 30303
+Shipping Address: 6171 Market Street, Suite 763, Los Angeles, CA 90012
+Customer Account ID: CUST-54725
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 3 | Unit Price: $6,800.00 | Line Total: $20,400.00
+  - Annual ERP Software Subscription & Support | Qty: 5 | Unit Price: $24,000.00 | Line Total: $120,000.00
+  - Data Warehouse ETL Migration Consulting | Qty: 2 | Unit Price: $11,200.00 | Line Total: $22,400.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 10 | Unit Price: $3,200.00 | Line Total: $32,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 1 | Unit Price: $8,500.00 | Line Total: $8,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $203,300.00
+ESTIMATED TAX (8.25%): $16,772.25
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $220,572.25
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 735760237
+Account Number: ****-****-4978
+Swift Code / BIC: PINNUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

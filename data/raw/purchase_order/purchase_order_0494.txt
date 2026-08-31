@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-14265
+DATE OF ISSUE: June 12, 2024
+REQUIRED DELIVERY DATE: July 03, 2024
+REQUISITION ID: REQ-40262
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Pinnacle Industrial Supplies
+Corporate Procurement Division
+Address: 8146 Silicon Drive, Suite 233, San Francisco, CA 94105
+Procurement Officer: Dmitri O'Connor (dmitri.o'connor@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Crestline Retail Distribution
+Commercial Sales & Fulfillment
+Address: 732 Innovation Boulevard, Suite 208, Seattle, WA 98101
+Vendor Code: VEN-8493
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Pinnacle Industrial Supplies Logistics Facility, 5554 Wall Street, Suite 272, Sydney, NSW 2000
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 10 | Unit Rate: $9,500.00 | Extended: $95,000.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 18 | Unit Rate: $24,000.00 | Extended: $432,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 15 | Unit Rate: $1,800.00 | Extended: $27,000.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 17 | Unit Rate: $7,500.00 | Extended: $127,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $681,500.00
+ESTIMATED TAX & SURCHARGES: $51,112.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $733,412.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-14265) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri O'Connor
+Electronic Signature Verification ID: 0XA338EDA6
+Date Authorized: 2024-06-12

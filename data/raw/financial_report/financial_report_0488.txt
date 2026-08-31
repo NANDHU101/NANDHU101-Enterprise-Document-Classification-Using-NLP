@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Nexus Enterprise Technologies
+REPORTING PERIOD: Q2 Fiscal Year 2025 (Ended April 16, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q2 FY2025, Nexus Enterprise Technologies demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $388.98M, reflecting a 10.2% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $388.98M
+Cost of Goods Sold (COGS) & Hosting:               ($213.92M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $175.06M  (Gross Margin: 45.0%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $35.84M
+  - Sales & Marketing (S&M):                        $27.87M
+  - General & Administrative (G&A):                 $15.93M
+Total Operating Expenses:                          ($79.64M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $95.42M  (EBITDA Margin: 24.5%)
+Provision for Corporate Income Taxes:              ($17.18M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $67.84M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.36
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $112.80M
+  - Accounts Receivable (Net of Allowances):        $98.70M
+  - Short-Term Liquid Marketable Securities:        $70.50M
+Total Current Assets:                               $282.01M
+Property, Plant & Equipment, Goodwill, IP:          $441.39M
+TOTAL CONSOLIDATED ASSETS:                          $723.40M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $82.03M
+  - Long-Term Senior Secured Debt Notes:            $117.51M
+TOTAL LIABILITIES:                                  $199.55M
+TOTAL SHAREHOLDERS' EQUITY:                         $523.86M
+TOTAL LIABILITIES AND EQUITY:                       $723.40M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $83.97M. Free Cash Flow (FCF) reached $62.03M after accounting for capital expenditures of $21.95M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Amina Sinclair (amina.sinclair@enterprise.com)
+Date of Filing: 2025-04-16

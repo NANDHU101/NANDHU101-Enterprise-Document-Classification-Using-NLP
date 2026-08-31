@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-77128
+DATE OF ISSUE: December 19, 2024
+REQUIRED DELIVERY DATE: January 09, 2025
+REQUISITION ID: REQ-10201
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Evergreen Asset Management
+Corporate Procurement Division
+Address: 4916 Lexington Avenue, Suite 615, Sydney, NSW 2000
+Procurement Officer: Alexander Kovacs (alexander.kovacs@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Starlight Media Group
+Commercial Sales & Fulfillment
+Address: 6143 Technology Parkway, Suite 825, Sydney, NSW 2000
+Vendor Code: VEN-9023
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Evergreen Asset Management Logistics Facility, 7631 Wall Street, Suite 485, Los Angeles, CA 90012
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 19 | Unit Rate: $3,200.00 | Extended: $60,800.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 20 | Unit Rate: $4,600.00 | Extended: $92,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $152,800.00
+ESTIMATED TAX & SURCHARGES: $11,460.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $164,710.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-77128) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Alexander Kovacs
+Electronic Signature Verification ID: 0XD24CF38A
+Date Authorized: 2024-12-19

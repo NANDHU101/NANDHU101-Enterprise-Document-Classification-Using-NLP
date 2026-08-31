@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-83659
+INVOICE DATE: April 02, 2024
+PAYMENT DUE DATE: May 02, 2024
+PURCHASE ORDER REFERENCE: PO-REF-6846
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+AeroTech Aerospace Industries
+Billing Address: 3999 Wall Street, Suite 271, Boston, MA 02108
+Tax ID / EIN: 91-2488575
+Contact: billing@aerotechaero.com | Tel: +1-925-555-6500
+
+BILLED TO / CUSTOMER:
+Synergy Global Trading Ltd.
+Billing Address: 7417 Market Street, Suite 314, Chicago, IL 60601
+Shipping Address: 4188 Lexington Avenue, Suite 458, San Francisco, CA 94105
+Customer Account ID: CUST-43640
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 10 | Unit Price: $24,000.00 | Line Total: $240,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 7 | Unit Price: $6,800.00 | Line Total: $47,600.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 10 | Unit Price: $3,200.00 | Line Total: $32,000.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 1 | Unit Price: $7,500.00 | Line Total: $7,500.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 3 | Unit Price: $1,250.00 | Line Total: $3,750.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $330,850.00
+ESTIMATED TAX (8.25%): $27,295.12
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $358,295.12
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 455589390
+Account Number: ****-****-2274
+Swift Code / BIC: AEROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

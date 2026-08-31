@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-81771
+DATE OF ISSUE: October 24, 2024
+REQUIRED DELIVERY DATE: November 07, 2024
+REQUISITION ID: REQ-28439
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Vanguard Software Solutions LLC
+Corporate Procurement Division
+Address: 3058 Enterprise Way, Suite 648, Sydney, NSW 2000
+Procurement Officer: Priya Novak (priya.novak@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Apex Global Logistics Inc.
+Commercial Sales & Fulfillment
+Address: 3846 Enterprise Way, Suite 407, New York, NY 10001
+Vendor Code: VEN-8681
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Vanguard Software Solutions LLC Logistics Facility, 4051 Technology Parkway, Suite 358, San Francisco, CA 94105
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 10 | Unit Rate: $6,800.00 | Extended: $68,000.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 11 | Unit Rate: $14,500.00 | Extended: $159,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $227,500.00
+ESTIMATED TAX & SURCHARGES: $17,062.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $245,362.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-81771) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Priya Novak
+Electronic Signature Verification ID: 0XFCD6B988
+Date Authorized: 2024-10-24

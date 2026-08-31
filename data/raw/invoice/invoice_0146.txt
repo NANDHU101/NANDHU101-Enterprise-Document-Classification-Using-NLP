@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-12798
+INVOICE DATE: January 03, 2025
+PAYMENT DUE DATE: February 02, 2025
+PURCHASE ORDER REFERENCE: PO-REF-7189
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Frontier Renewable Energies
+Billing Address: 1228 Enterprise Way, Suite 560, Austin, TX 78701
+Tax ID / EIN: 47-5418267
+Contact: billing@frontierrene.com | Tel: +1-754-555-7014
+
+BILLED TO / CUSTOMER:
+AeroTech Aerospace Industries
+Billing Address: 7539 Market Street, Suite 753, Toronto, ON M5H 2N2
+Shipping Address: 8389 Innovation Boulevard, Suite 289, London, UK EC1A 1BB
+Customer Account ID: CUST-12453
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 5 | Unit Price: $1,250.00 | Line Total: $6,250.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 9 | Unit Price: $4,600.00 | Line Total: $41,400.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 8 | Unit Price: $18,500.00 | Line Total: $148,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 4 | Unit Price: $9,500.00 | Line Total: $38,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $233,650.00
+ESTIMATED TAX (8.00%): $18,692.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $252,692.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 992654825
+Account Number: ****-****-3627
+Swift Code / BIC: FRONUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

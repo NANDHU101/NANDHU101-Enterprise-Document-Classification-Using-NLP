@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-61166
+INVOICE DATE: October 10, 2026
+PAYMENT DUE DATE: November 24, 2026
+PURCHASE ORDER REFERENCE: PO-REF-7829
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Trident Maritime Logistics
+Billing Address: 9223 Market Street, Suite 467, New York, NY 10001
+Tax ID / EIN: 43-6990202
+Contact: billing@tridentmarit.com | Tel: +1-893-555-3598
+
+BILLED TO / CUSTOMER:
+OmniCorp International
+Billing Address: 2962 Silicon Drive, Suite 615, Singapore, SG 018981
+Shipping Address: 623 Silicon Drive, Suite 445, San Francisco, CA 94105
+Customer Account ID: CUST-66442
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 8 | Unit Price: $3,200.00 | Line Total: $25,600.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 3 | Unit Price: $7,500.00 | Line Total: $22,500.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 3 | Unit Price: $14,500.00 | Line Total: $43,500.00
+  - Annual ERP Software Subscription & Support | Qty: 4 | Unit Price: $24,000.00 | Line Total: $96,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 3 | Unit Price: $8,500.00 | Line Total: $25,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $213,100.00
+ESTIMATED TAX (10.00%): $21,310.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $234,410.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 352027504
+Account Number: ****-****-4431
+Swift Code / BIC: TRIDUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

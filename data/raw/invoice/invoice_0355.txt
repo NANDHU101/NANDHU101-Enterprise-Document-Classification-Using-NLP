@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-25238
+INVOICE DATE: January 09, 2024
+PAYMENT DUE DATE: January 24, 2024
+PURCHASE ORDER REFERENCE: PO-REF-2483
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Crestline Retail Distribution
+Billing Address: 2274 Wall Street, Suite 488, New York, NY 10001
+Tax ID / EIN: 46-3986412
+Contact: billing@crestlineret.com | Tel: +1-485-555-3300
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 9357 Wall Street, Suite 331, Atlanta, GA 30303
+Shipping Address: 3184 Wall Street, Suite 304, Sydney, NSW 2000
+Customer Account ID: CUST-33214
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 3 | Unit Price: $11,200.00 | Line Total: $33,600.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 1 | Unit Price: $7,500.00 | Line Total: $7,500.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 4 | Unit Price: $1,250.00 | Line Total: $5,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $46,100.00
+ESTIMATED TAX (8.25%): $3,803.25
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $50,403.25
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 999052967
+Account Number: ****-****-4130
+Swift Code / BIC: CRESUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

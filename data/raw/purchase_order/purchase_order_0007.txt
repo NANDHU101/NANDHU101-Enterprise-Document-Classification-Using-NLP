@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-86489
+DATE OF ISSUE: November 03, 2025
+REQUIRED DELIVERY DATE: January 02, 2026
+REQUISITION ID: REQ-51592
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Atlas Manufacturing Co.
+Corporate Procurement Division
+Address: 4819 Technology Parkway, Suite 231, Los Angeles, CA 90012
+Procurement Officer: Rachel Thornton (rachel.thornton@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Vanguard Software Solutions LLC
+Commercial Sales & Fulfillment
+Address: 5089 Enterprise Way, Suite 221, Sydney, NSW 2000
+Vendor Code: VEN-2359
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Atlas Manufacturing Co. Logistics Facility, 7114 Wall Street, Suite 239, New York, NY 10001
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 12 | Unit Rate: $24,000.00 | Extended: $288,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 18 | Unit Rate: $3,200.00 | Extended: $57,600.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 12 | Unit Rate: $18,500.00 | Extended: $222,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 10 | Unit Rate: $4,600.00 | Extended: $46,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $613,600.00
+ESTIMATED TAX & SURCHARGES: $46,020.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $660,420.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-86489) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Rachel Thornton
+Electronic Signature Verification ID: 0XFEBD342D
+Date Authorized: 2025-11-03

@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-79966
+DATE OF ISSUE: October 06, 2025
+REQUIRED DELIVERY DATE: October 20, 2025
+REQUISITION ID: REQ-27560
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Paramount Financial Advisors
+Corporate Procurement Division
+Address: 4715 Innovation Boulevard, Suite 474, Austin, TX 78701
+Procurement Officer: Mei Washington (mei.washington@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Summit Biotech Labs
+Commercial Sales & Fulfillment
+Address: 1043 Wall Street, Suite 341, Los Angeles, CA 90012
+Vendor Code: VEN-4684
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Paramount Financial Advisors Logistics Facility, 4122 Wall Street, Suite 135, Seattle, WA 98101
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 20 | Unit Rate: $6,800.00 | Extended: $136,000.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 14 | Unit Rate: $24,000.00 | Extended: $336,000.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 10 | Unit Rate: $8,500.00 | Extended: $85,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $557,000.00
+ESTIMATED TAX & SURCHARGES: $41,775.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $599,025.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-79966) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mei Washington
+Electronic Signature Verification ID: 0XDF152C06
+Date Authorized: 2025-10-06

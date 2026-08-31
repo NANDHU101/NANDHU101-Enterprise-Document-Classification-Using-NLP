@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-98790
+DATE OF ISSUE: June 05, 2023
+REQUIRED DELIVERY DATE: June 26, 2023
+REQUISITION ID: REQ-79794
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Synergy Global Trading Ltd.
+Corporate Procurement Division
+Address: 9470 Market Street, Suite 833, Los Angeles, CA 90012
+Procurement Officer: Hannah Johansson (hannah.johansson@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Vanguard Software Solutions LLC
+Commercial Sales & Fulfillment
+Address: 772 Lexington Avenue, Suite 300, New York, NY 10001
+Vendor Code: VEN-9730
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Synergy Global Trading Ltd. Logistics Facility, 1165 Silicon Drive, Suite 494, Chicago, IL 60601
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 13 | Unit Rate: $9,500.00 | Extended: $123,500.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 7 | Unit Rate: $8,500.00 | Extended: $59,500.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 8 | Unit Rate: $1,800.00 | Extended: $14,400.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 19 | Unit Rate: $4,600.00 | Extended: $87,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $284,800.00
+ESTIMATED TAX & SURCHARGES: $21,360.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $306,410.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-98790) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Hannah Johansson
+Electronic Signature Verification ID: 0X40677475
+Date Authorized: 2023-06-05

@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Trident Maritime Logistics
+REPORTING PERIOD: Q1 Fiscal Year 2025 (Ended March 16, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2025, Trident Maritime Logistics demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $197.09M, reflecting a 18.0% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $197.09M
+Cost of Goods Sold (COGS) & Hosting:               ($69.94M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $127.15M  (Gross Margin: 64.5%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $20.29M
+  - Sales & Marketing (S&M):                        $15.78M
+  - General & Administrative (G&A):                 $9.02M
+Total Operating Expenses:                          ($45.09M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $82.06M  (EBITDA Margin: 41.6%)
+Provision for Corporate Income Taxes:              ($14.77M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $69.60M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.00
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $118.10M
+  - Accounts Receivable (Net of Allowances):        $103.34M
+  - Short-Term Liquid Marketable Securities:        $73.81M
+Total Current Assets:                               $295.24M
+Property, Plant & Equipment, Goodwill, IP:          $516.27M
+TOTAL CONSOLIDATED ASSETS:                          $811.51M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $60.11M
+  - Long-Term Senior Secured Debt Notes:            $133.18M
+TOTAL LIABILITIES:                                  $193.29M
+TOTAL SHAREHOLDERS' EQUITY:                         $618.22M
+TOTAL LIABILITIES AND EQUITY:                       $811.51M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $72.21M. Free Cash Flow (FCF) reached $53.34M after accounting for capital expenditures of $18.87M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Fatima Thornton (fatima.thornton@corporation.net)
+Date of Filing: 2026-03-16

@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-24860
+INVOICE DATE: June 09, 2024
+PAYMENT DUE DATE: July 24, 2024
+PURCHASE ORDER REFERENCE: PO-REF-7322
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Vanguard Software Solutions LLC
+Billing Address: 1449 Market Street, Suite 891, Austin, TX 78701
+Tax ID / EIN: 78-9945709
+Contact: billing@vanguardsoft.com | Tel: +1-207-555-2072
+
+BILLED TO / CUSTOMER:
+Frontier Renewable Energies
+Billing Address: 3553 Lexington Avenue, Suite 892, Dallas, TX 75201
+Shipping Address: 3592 Silicon Drive, Suite 534, Dallas, TX 75201
+Customer Account ID: CUST-23621
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 9 | Unit Price: $9,500.00 | Line Total: $85,500.00
+  - Data Warehouse ETL Migration Consulting | Qty: 9 | Unit Price: $11,200.00 | Line Total: $100,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $186,300.00
+ESTIMATED TAX (10.00%): $18,630.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $205,430.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 443933202
+Account Number: ****-****-9419
+Swift Code / BIC: VANGUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

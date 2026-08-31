@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-16054
+INVOICE DATE: January 01, 2026
+PAYMENT DUE DATE: February 15, 2026
+PURCHASE ORDER REFERENCE: PO-REF-4098
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Synergy Global Trading Ltd.
+Billing Address: 6458 Silicon Drive, Suite 760, Sydney, NSW 2000
+Tax ID / EIN: 75-7279143
+Contact: billing@synergygloba.com | Tel: +1-710-555-9501
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 7706 Technology Parkway, Suite 829, Boston, MA 02108
+Shipping Address: 6225 Enterprise Way, Suite 594, London, UK EC1A 1BB
+Customer Account ID: CUST-74853
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 5 | Unit Price: $11,200.00 | Line Total: $56,000.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 3 | Unit Price: $14,500.00 | Line Total: $43,500.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 9 | Unit Price: $1,250.00 | Line Total: $11,250.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $110,750.00
+ESTIMATED TAX (10.00%): $11,075.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $121,975.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 279780397
+Account Number: ****-****-9333
+Swift Code / BIC: SYNEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

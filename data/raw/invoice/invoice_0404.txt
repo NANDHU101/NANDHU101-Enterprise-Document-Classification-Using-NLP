@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-62685
+INVOICE DATE: November 16, 2023
+PAYMENT DUE DATE: December 16, 2023
+PURCHASE ORDER REFERENCE: PO-REF-1733
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Evergreen Asset Management
+Billing Address: 6278 Wall Street, Suite 294, Singapore, SG 018981
+Tax ID / EIN: 72-5251774
+Contact: billing@evergreenass.com | Tel: +1-814-555-1170
+
+BILLED TO / CUSTOMER:
+Pinnacle Industrial Supplies
+Billing Address: 6579 Market Street, Suite 885, London, UK EC1A 1BB
+Shipping Address: 7458 Technology Parkway, Suite 806, Dallas, TX 75201
+Customer Account ID: CUST-39225
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 7 | Unit Price: $7,500.00 | Line Total: $52,500.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 10 | Unit Price: $18,500.00 | Line Total: $185,000.00
+  - Annual ERP Software Subscription & Support | Qty: 5 | Unit Price: $24,000.00 | Line Total: $120,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $357,500.00
+ESTIMATED TAX (8.00%): $28,600.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $386,450.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 984285361
+Account Number: ****-****-7777
+Swift Code / BIC: EVERUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

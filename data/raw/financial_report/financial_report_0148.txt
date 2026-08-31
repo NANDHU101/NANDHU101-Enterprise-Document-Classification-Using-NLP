@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Vanguard Software Solutions LLC
+REPORTING PERIOD: Q4 Fiscal Year 2024 (Ended June 09, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2024, Vanguard Software Solutions LLC demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $118.81M, reflecting a 18.4% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $118.81M
+Cost of Goods Sold (COGS) & Hosting:               ($54.63M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $64.18M  (Gross Margin: 54.0%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $16.71M
+  - Sales & Marketing (S&M):                        $13.00M
+  - General & Administrative (G&A):                 $7.43M
+Total Operating Expenses:                          ($37.14M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $27.03M  (EBITDA Margin: 22.8%)
+Provision for Corporate Income Taxes:              ($4.87M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $20.98M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.78
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $80.07M
+  - Accounts Receivable (Net of Allowances):        $70.06M
+  - Short-Term Liquid Marketable Securities:        $50.04M
+Total Current Assets:                               $200.17M
+Property, Plant & Equipment, Goodwill, IP:          $475.38M
+TOTAL CONSOLIDATED ASSETS:                          $675.54M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $89.36M
+  - Long-Term Senior Secured Debt Notes:            $134.95M
+TOTAL LIABILITIES:                                  $224.31M
+TOTAL SHAREHOLDERS' EQUITY:                         $451.24M
+TOTAL LIABILITIES AND EQUITY:                       $675.54M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $23.79M. Free Cash Flow (FCF) reached $17.57M after accounting for capital expenditures of $6.22M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Priya Kovacs (priya.kovacs@solutions.io)
+Date of Filing: 2023-06-09

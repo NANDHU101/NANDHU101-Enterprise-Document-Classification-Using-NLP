@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-69971
+INVOICE DATE: May 25, 2025
+PAYMENT DUE DATE: July 24, 2025
+PURCHASE ORDER REFERENCE: PO-REF-5043
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Trident Maritime Logistics
+Billing Address: 8912 Innovation Boulevard, Suite 140, London, UK EC1A 1BB
+Tax ID / EIN: 81-7499457
+Contact: billing@tridentmarit.com | Tel: +1-728-555-1807
+
+BILLED TO / CUSTOMER:
+Paramount Financial Advisors
+Billing Address: 3210 Wall Street, Suite 507, Denver, CO 80202
+Shipping Address: 5089 Silicon Drive, Suite 392, Singapore, SG 018981
+Customer Account ID: CUST-70469
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 6 | Unit Price: $7,500.00 | Line Total: $45,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 7 | Unit Price: $1,800.00 | Line Total: $12,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $57,600.00
+ESTIMATED TAX (5.00%): $2,880.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $60,480.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 363841612
+Account Number: ****-****-9498
+Swift Code / BIC: TRIDUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

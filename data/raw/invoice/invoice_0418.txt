@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-69267
+INVOICE DATE: October 18, 2023
+PAYMENT DUE DATE: December 17, 2023
+PURCHASE ORDER REFERENCE: PO-REF-3501
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Evergreen Asset Management
+Billing Address: 2555 Wall Street, Suite 302, Boston, MA 02108
+Tax ID / EIN: 12-9343685
+Contact: billing@evergreenass.com | Tel: +1-601-555-3593
+
+BILLED TO / CUSTOMER:
+AeroTech Aerospace Industries
+Billing Address: 5072 Silicon Drive, Suite 662, Singapore, SG 018981
+Shipping Address: 4649 Technology Parkway, Suite 598, Seattle, WA 98101
+Customer Account ID: CUST-89537
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 7 | Unit Price: $1,250.00 | Line Total: $8,750.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 6 | Unit Price: $3,200.00 | Line Total: $19,200.00
+  - Data Warehouse ETL Migration Consulting | Qty: 1 | Unit Price: $11,200.00 | Line Total: $11,200.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 7 | Unit Price: $1,800.00 | Line Total: $12,600.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 3 | Unit Price: $18,500.00 | Line Total: $55,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $107,250.00
+ESTIMATED TAX (8.00%): $8,580.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $115,980.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 520146207
+Account Number: ****-****-8737
+Swift Code / BIC: EVERUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

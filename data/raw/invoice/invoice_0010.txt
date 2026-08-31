@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-36685
+INVOICE DATE: November 01, 2025
+PAYMENT DUE DATE: December 31, 2025
+PURCHASE ORDER REFERENCE: PO-REF-5325
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Acrobyte Cloud Systems
+Billing Address: 2542 Enterprise Way, Suite 478, New York, NY 10001
+Tax ID / EIN: 84-3484601
+Contact: billing@acrobyteclou.com | Tel: +1-640-555-3088
+
+BILLED TO / CUSTOMER:
+Starlight Media Group
+Billing Address: 785 Wall Street, Suite 140, Boston, MA 02108
+Shipping Address: 5962 Technology Parkway, Suite 355, Dallas, TX 75201
+Customer Account ID: CUST-97416
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 1 | Unit Price: $1,250.00 | Line Total: $1,250.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 1 | Unit Price: $8,500.00 | Line Total: $8,500.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 6 | Unit Price: $1,800.00 | Line Total: $10,800.00
+  - Annual ERP Software Subscription & Support | Qty: 3 | Unit Price: $24,000.00 | Line Total: $72,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $92,550.00
+ESTIMATED TAX (8.25%): $7,635.38
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $100,335.38
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 220123666
+Account Number: ****-****-2232
+Swift Code / BIC: ACROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

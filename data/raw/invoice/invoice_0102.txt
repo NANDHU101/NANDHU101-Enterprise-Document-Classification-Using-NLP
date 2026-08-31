@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-78116
+INVOICE DATE: January 26, 2023
+PAYMENT DUE DATE: March 27, 2023
+PURCHASE ORDER REFERENCE: PO-REF-8506
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Summit Biotech Labs
+Billing Address: 6375 Lexington Avenue, Suite 685, Denver, CO 80202
+Tax ID / EIN: 87-8936405
+Contact: billing@summitbiotec.com | Tel: +1-238-555-3821
+
+BILLED TO / CUSTOMER:
+Synergy Global Trading Ltd.
+Billing Address: 4612 Innovation Boulevard, Suite 733, Austin, TX 78701
+Shipping Address: 6681 Market Street, Suite 439, Atlanta, GA 30303
+Customer Account ID: CUST-41139
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 3 | Unit Price: $1,800.00 | Line Total: $5,400.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 10 | Unit Price: $3,200.00 | Line Total: $32,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $37,400.00
+ESTIMATED TAX (5.00%): $1,870.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $39,270.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 541189818
+Account Number: ****-****-5327
+Swift Code / BIC: SUMMUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

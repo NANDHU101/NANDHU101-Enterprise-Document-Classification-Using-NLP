@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-22478
+DATE OF ISSUE: December 13, 2026
+REQUIRED DELIVERY DATE: December 27, 2026
+REQUISITION ID: REQ-32373
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Pinnacle Industrial Supplies
+Corporate Procurement Division
+Address: 9292 Wall Street, Suite 893, Singapore, SG 018981
+Procurement Officer: Hannah Washington (hannah.washington@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Frontier Renewable Energies
+Commercial Sales & Fulfillment
+Address: 8132 Wall Street, Suite 827, Dallas, TX 75201
+Vendor Code: VEN-6710
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Pinnacle Industrial Supplies Logistics Facility, 8618 Technology Parkway, Suite 859, Los Angeles, CA 90012
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 10 | Unit Rate: $3,200.00 | Extended: $32,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 18 | Unit Rate: $18,500.00 | Extended: $333,000.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 18 | Unit Rate: $24,000.00 | Extended: $432,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 11 | Unit Rate: $1,800.00 | Extended: $19,800.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $816,800.00
+ESTIMATED TAX & SURCHARGES: $61,260.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $878,860.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-22478) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Hannah Washington
+Electronic Signature Verification ID: 0X2C751AD4
+Date Authorized: 2026-12-13

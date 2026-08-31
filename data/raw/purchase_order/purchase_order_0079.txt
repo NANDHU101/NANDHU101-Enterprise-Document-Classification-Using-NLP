@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-31890
+DATE OF ISSUE: October 18, 2023
+REQUIRED DELIVERY DATE: November 01, 2023
+REQUISITION ID: REQ-66747
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+BlueStone Capital Partners
+Corporate Procurement Division
+Address: 8381 Silicon Drive, Suite 365, Denver, CO 80202
+Procurement Officer: Marcus Gupta (marcus.gupta@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Paramount Financial Advisors
+Commercial Sales & Fulfillment
+Address: 4475 Silicon Drive, Suite 766, Dallas, TX 75201
+Vendor Code: VEN-9160
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: BlueStone Capital Partners Logistics Facility, 896 Market Street, Suite 298, Denver, CO 80202
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 12 | Unit Rate: $9,500.00 | Extended: $114,000.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 7 | Unit Rate: $24,000.00 | Extended: $168,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $282,000.00
+ESTIMATED TAX & SURCHARGES: $21,150.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $303,400.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-31890) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Marcus Gupta
+Electronic Signature Verification ID: 0XB48F93B4
+Date Authorized: 2023-10-18

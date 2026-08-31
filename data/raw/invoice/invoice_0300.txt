@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-33044
+INVOICE DATE: May 27, 2025
+PAYMENT DUE DATE: July 11, 2025
+PURCHASE ORDER REFERENCE: PO-REF-8517
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Paramount Financial Advisors
+Billing Address: 1568 Lexington Avenue, Suite 731, New York, NY 10001
+Tax ID / EIN: 62-2739382
+Contact: billing@paramountfin.com | Tel: +1-708-555-9924
+
+BILLED TO / CUSTOMER:
+Synergy Global Trading Ltd.
+Billing Address: 1733 Lexington Avenue, Suite 615, Denver, CO 80202
+Shipping Address: 9622 Silicon Drive, Suite 783, New York, NY 10001
+Customer Account ID: CUST-47998
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 9 | Unit Price: $9,500.00 | Line Total: $85,500.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 7 | Unit Price: $7,500.00 | Line Total: $52,500.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 7 | Unit Price: $3,200.00 | Line Total: $22,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $160,400.00
+ESTIMATED TAX (8.25%): $13,233.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $174,133.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 965371229
+Account Number: ****-****-2700
+Swift Code / BIC: PARAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

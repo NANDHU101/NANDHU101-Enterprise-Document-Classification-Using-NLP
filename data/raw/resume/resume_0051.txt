@@ -1,0 +1,43 @@
+CURRICULUM VITAE / RESUME
+================================================================================
+PRIYA GUPTA
+Atlanta, GA | Phone: +1 (757) 888-5362 | Email: priya.gupta@corporation.net
+LinkedIn: linkedin.com/in/priya-gupta-430 | GitHub: github.com/priyagupta | Portfolio: priyaguptadev.io
+
+PROFESSIONAL SUMMARY:
+Results-driven Senior DevOps & Site Reliability Engineer with over 6 years of experience architecting large-scale distributed systems, machine learning pipelines, and cloud-native infrastructure. Proven track record of optimizing system throughput, reducing latency, and delivering multi-million-dollar software initiatives.
+
+CORE TECHNICAL COMPETENCIES:
+* Languages & Frameworks: Python, Scikit-Learn, TensorFlow, NLP, PostgreSQL, Microservices, Git, Risk Assessment, Financial Modeling, Cross-functional Coordination
+* Tools & Infrastructure: Docker, Kubernetes, Terraform, Helm, Prometheus, Grafana, PostgreSQL, Redis, Apache Kafka
+* Methodologies: Agile/Scrum, Test-Driven Development (TDD), CI/CD, MLOps, Zero-Trust Architecture
+
+PROFESSIONAL WORK EXPERIENCE:
+
+BlueStone Capital Partners — Atlanta, GA
+Position: Lead / Staff Senior DevOps (2021 – Present)
+- Architected enterprise-grade microservices handling 77M daily requests with 99.99% uptime.
+- Spearheaded the design and deployment of automated end-to-end NLP and data processing pipelines, reducing operational latency by 38%.
+- Mentored a cross-functional engineering team of 12 developers and championed best practices in code quality and automated testing.
+- Partnered with executive leadership to define technical roadmaps, quarterly OKRs, and system scalability goals.
+
+Vanguard Software Solutions LLC — Remote / Hybrid
+Position: Senior Software / Data Engineer (2021 – 2021)
+- Built high-throughput ETL data streaming pipelines utilizing Apache Spark, Kafka, and Python to ingest 5TB+ daily telemetry.
+- Implemented automated monitoring, alerting, and automated rollback strategies using Prometheus and Kubernetes.
+- Improved database indexing and caching layers, cutting average API response times from 450ms to 65ms.
+
+Optima Communications Inc. — Atlanta, GA
+Position: Software Engineer (2019 – 2021)
+- Developed customer-facing REST APIs and reactive web interfaces using modern frameworks.
+- Authored comprehensive unit and integration test suites, increasing code coverage from 62% to 94%.
+
+EDUCATION:
+- Bachelor of Engineering in Information Technology | Harvard Business School (Class of 2019)
+- Juris Doctor (JD) in Corporate Law & Intellectual Property | Massachusetts Institute of Technology (MIT) (Class of 2016)
+
+CERTIFICATIONS & HONORS:
+- AWS Certified Solutions Architect – Professional (SAP-C02)
+- Certified Kubernetes Administrator (CKA) - Cloud Native Computing Foundation
+- First Place Winner: Enterprise Hackathon 2020
+- Published Co-author: "Scalable Text Classification for Enterprise Document Pipelines"

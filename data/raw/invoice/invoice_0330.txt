@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-75392
+INVOICE DATE: July 07, 2024
+PAYMENT DUE DATE: August 21, 2024
+PURCHASE ORDER REFERENCE: PO-REF-1553
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Trident Maritime Logistics
+Billing Address: 8824 Market Street, Suite 412, Dallas, TX 75201
+Tax ID / EIN: 14-6835191
+Contact: billing@tridentmarit.com | Tel: +1-226-555-6508
+
+BILLED TO / CUSTOMER:
+BlueStone Capital Partners
+Billing Address: 4401 Silicon Drive, Suite 705, Toronto, ON M5H 2N2
+Shipping Address: 3647 Silicon Drive, Suite 449, New York, NY 10001
+Customer Account ID: CUST-91465
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 8 | Unit Price: $24,000.00 | Line Total: $192,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 1 | Unit Price: $8,500.00 | Line Total: $8,500.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 7 | Unit Price: $1,250.00 | Line Total: $8,750.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 7 | Unit Price: $6,800.00 | Line Total: $47,600.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 8 | Unit Price: $1,800.00 | Line Total: $14,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $271,250.00
+ESTIMATED TAX (5.00%): $13,562.50
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $284,962.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 808589816
+Account Number: ****-****-8062
+Swift Code / BIC: TRIDUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

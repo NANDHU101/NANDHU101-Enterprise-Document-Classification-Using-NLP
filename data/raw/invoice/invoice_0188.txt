@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-32972
+INVOICE DATE: February 22, 2026
+PAYMENT DUE DATE: March 24, 2026
+PURCHASE ORDER REFERENCE: PO-REF-2097
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Vanguard Software Solutions LLC
+Billing Address: 4640 Market Street, Suite 481, San Francisco, CA 94105
+Tax ID / EIN: 54-8590191
+Contact: billing@vanguardsoft.com | Tel: +1-697-555-9215
+
+BILLED TO / CUSTOMER:
+Evergreen Asset Management
+Billing Address: 8729 Silicon Drive, Suite 581, San Francisco, CA 94105
+Shipping Address: 8814 Lexington Avenue, Suite 645, Singapore, SG 018981
+Customer Account ID: CUST-48307
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 2 | Unit Price: $11,200.00 | Line Total: $22,400.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 8 | Unit Price: $14,500.00 | Line Total: $116,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 10 | Unit Price: $9,500.00 | Line Total: $95,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $233,400.00
+ESTIMATED TAX (8.00%): $18,672.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $252,222.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 640699840
+Account Number: ****-****-7929
+Swift Code / BIC: VANGUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

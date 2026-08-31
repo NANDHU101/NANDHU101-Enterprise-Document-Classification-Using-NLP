@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-27383
+INVOICE DATE: August 01, 2025
+PAYMENT DUE DATE: August 16, 2025
+PURCHASE ORDER REFERENCE: PO-REF-5833
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Starlight Media Group
+Billing Address: 675 Enterprise Way, Suite 800, Austin, TX 78701
+Tax ID / EIN: 63-2820737
+Contact: billing@starlightmed.com | Tel: +1-286-555-3581
+
+BILLED TO / CUSTOMER:
+Pinnacle Industrial Supplies
+Billing Address: 3569 Market Street, Suite 525, Austin, TX 78701
+Shipping Address: 1876 Innovation Boulevard, Suite 816, Seattle, WA 98101
+Customer Account ID: CUST-31782
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 4 | Unit Price: $14,500.00 | Line Total: $58,000.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 6 | Unit Price: $7,500.00 | Line Total: $45,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 5 | Unit Price: $3,200.00 | Line Total: $16,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 7 | Unit Price: $1,250.00 | Line Total: $8,750.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 3 | Unit Price: $8,500.00 | Line Total: $25,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $153,250.00
+ESTIMATED TAX (5.00%): $7,662.50
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $161,062.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 284012669
+Account Number: ****-****-7136
+Swift Code / BIC: STARUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

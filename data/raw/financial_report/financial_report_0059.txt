@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Synergy Global Trading Ltd.
+REPORTING PERIOD: Q1 Fiscal Year 2025 (Ended November 13, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2025, Synergy Global Trading Ltd. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $98.06M, reflecting a 11.3% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $98.06M
+Cost of Goods Sold (COGS) & Hosting:               ($36.34M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $61.72M  (Gross Margin: 62.9%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $9.75M
+  - Sales & Marketing (S&M):                        $7.58M
+  - General & Administrative (G&A):                 $4.33M
+Total Operating Expenses:                          ($21.66M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $40.06M  (EBITDA Margin: 40.9%)
+Provision for Corporate Income Taxes:              ($7.21M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $28.92M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.71
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $56.62M
+  - Accounts Receivable (Net of Allowances):        $49.55M
+  - Short-Term Liquid Marketable Securities:        $35.39M
+Total Current Assets:                               $141.56M
+Property, Plant & Equipment, Goodwill, IP:          $521.75M
+TOTAL CONSOLIDATED ASSETS:                          $663.31M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $69.06M
+  - Long-Term Senior Secured Debt Notes:            $137.14M
+TOTAL LIABILITIES:                                  $206.20M
+TOTAL SHAREHOLDERS' EQUITY:                         $457.11M
+TOTAL LIABILITIES AND EQUITY:                       $663.31M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $35.26M. Free Cash Flow (FCF) reached $26.04M after accounting for capital expenditures of $9.21M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Mei Nakamura (mei.nakamura@globaltech.org)
+Date of Filing: 2025-11-13

@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-63580
+INVOICE DATE: September 12, 2023
+PAYMENT DUE DATE: November 11, 2023
+PURCHASE ORDER REFERENCE: PO-REF-1636
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Acrobyte Cloud Systems
+Billing Address: 665 Silicon Drive, Suite 746, Boston, MA 02108
+Tax ID / EIN: 96-1474058
+Contact: billing@acrobyteclou.com | Tel: +1-914-555-3422
+
+BILLED TO / CUSTOMER:
+Optima Communications Inc.
+Billing Address: 4381 Enterprise Way, Suite 797, Denver, CO 80202
+Shipping Address: 2514 Wall Street, Suite 716, Seattle, WA 98101
+Customer Account ID: CUST-85804
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 6 | Unit Price: $14,500.00 | Line Total: $87,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 9 | Unit Price: $1,800.00 | Line Total: $16,200.00
+  - Annual ERP Software Subscription & Support | Qty: 8 | Unit Price: $24,000.00 | Line Total: $192,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $295,200.00
+ESTIMATED TAX (8.25%): $24,354.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $319,554.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 360224411
+Account Number: ****-****-8827
+Swift Code / BIC: ACROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

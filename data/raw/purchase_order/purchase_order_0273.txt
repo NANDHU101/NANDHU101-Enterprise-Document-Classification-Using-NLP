@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-29086
+DATE OF ISSUE: December 04, 2023
+REQUIRED DELIVERY DATE: December 25, 2023
+REQUISITION ID: REQ-13828
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Starlight Media Group
+Corporate Procurement Division
+Address: 2191 Enterprise Way, Suite 174, New York, NY 10001
+Procurement Officer: Alexander Washington (alexander.washington@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Frontier Renewable Energies
+Commercial Sales & Fulfillment
+Address: 488 Wall Street, Suite 736, San Francisco, CA 94105
+Vendor Code: VEN-5713
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Starlight Media Group Logistics Facility, 5497 Technology Parkway, Suite 179, Chicago, IL 60601
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 13 | Unit Rate: $18,500.00 | Extended: $240,500.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 17 | Unit Rate: $6,800.00 | Extended: $115,600.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $356,100.00
+ESTIMATED TAX & SURCHARGES: $26,707.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $383,607.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-29086) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Alexander Washington
+Electronic Signature Verification ID: 0XACFEE5C9
+Date Authorized: 2023-12-04

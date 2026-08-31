@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-18392
+INVOICE DATE: February 13, 2023
+PAYMENT DUE DATE: March 15, 2023
+PURCHASE ORDER REFERENCE: PO-REF-6539
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+BlueStone Capital Partners
+Billing Address: 2267 Lexington Avenue, Suite 684, Sydney, NSW 2000
+Tax ID / EIN: 83-8930103
+Contact: billing@bluestonecap.com | Tel: +1-448-555-8749
+
+BILLED TO / CUSTOMER:
+Quantum Dynamics Corp.
+Billing Address: 6769 Technology Parkway, Suite 199, San Francisco, CA 94105
+Shipping Address: 7162 Wall Street, Suite 520, Atlanta, GA 30303
+Customer Account ID: CUST-71213
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 4 | Unit Price: $1,250.00 | Line Total: $5,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 2 | Unit Price: $8,500.00 | Line Total: $17,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 1 | Unit Price: $6,800.00 | Line Total: $6,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $28,800.00
+ESTIMATED TAX (8.25%): $2,376.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $31,176.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 330035022
+Account Number: ****-****-9834
+Swift Code / BIC: BLUEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

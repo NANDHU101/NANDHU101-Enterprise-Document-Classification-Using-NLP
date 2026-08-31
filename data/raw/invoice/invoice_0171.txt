@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-10110
+INVOICE DATE: August 13, 2023
+PAYMENT DUE DATE: September 27, 2023
+PURCHASE ORDER REFERENCE: PO-REF-6885
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Vanguard Software Solutions LLC
+Billing Address: 2941 Innovation Boulevard, Suite 292, Austin, TX 78701
+Tax ID / EIN: 81-7452434
+Contact: billing@vanguardsoft.com | Tel: +1-568-555-7835
+
+BILLED TO / CUSTOMER:
+Evergreen Asset Management
+Billing Address: 2627 Wall Street, Suite 786, Singapore, SG 018981
+Shipping Address: 2156 Technology Parkway, Suite 173, New York, NY 10001
+Customer Account ID: CUST-94985
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 10 | Unit Price: $14,500.00 | Line Total: $145,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 7 | Unit Price: $1,800.00 | Line Total: $12,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $157,600.00
+ESTIMATED TAX (8.25%): $13,002.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $171,102.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 685316847
+Account Number: ****-****-4460
+Swift Code / BIC: VANGUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

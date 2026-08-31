@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Starlight Media Group
+REPORTING PERIOD: Q3 Fiscal Year 2022 (Ended December 25, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2022, Starlight Media Group demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $332.83M, reflecting a 21.0% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $332.83M
+Cost of Goods Sold (COGS) & Hosting:               ($121.41M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $211.42M  (Gross Margin: 63.5%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $34.80M
+  - Sales & Marketing (S&M):                        $27.07M
+  - General & Administrative (G&A):                 $15.47M
+Total Operating Expenses:                          ($77.34M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $134.08M  (EBITDA Margin: 40.3%)
+Provision for Corporate Income Taxes:              ($24.13M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $108.90M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.30
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $49.09M
+  - Accounts Receivable (Net of Allowances):        $42.95M
+  - Short-Term Liquid Marketable Securities:        $30.68M
+Total Current Assets:                               $122.71M
+Property, Plant & Equipment, Goodwill, IP:          $299.68M
+TOTAL CONSOLIDATED ASSETS:                          $422.40M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $97.78M
+  - Long-Term Senior Secured Debt Notes:            $157.18M
+TOTAL LIABILITIES:                                  $254.95M
+TOTAL SHAREHOLDERS' EQUITY:                         $167.44M
+TOTAL LIABILITIES AND EQUITY:                       $422.40M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $117.99M. Free Cash Flow (FCF) reached $87.15M after accounting for capital expenditures of $30.84M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: David Dubois (david.dubois@globaltech.org)
+Date of Filing: 2023-12-25

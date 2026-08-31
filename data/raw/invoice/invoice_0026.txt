@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-22217
+INVOICE DATE: August 21, 2023
+PAYMENT DUE DATE: October 20, 2023
+PURCHASE ORDER REFERENCE: PO-REF-4681
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Apex Global Logistics Inc.
+Billing Address: 6384 Technology Parkway, Suite 713, Sydney, NSW 2000
+Tax ID / EIN: 75-3290229
+Contact: billing@apexgloballo.com | Tel: +1-271-555-5526
+
+BILLED TO / CUSTOMER:
+Crestline Retail Distribution
+Billing Address: 6898 Wall Street, Suite 619, Sydney, NSW 2000
+Shipping Address: 4477 Silicon Drive, Suite 389, New York, NY 10001
+Customer Account ID: CUST-49132
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - AI Model Fine-tuning & Production Deployment | Qty: 8 | Unit Price: $18,500.00 | Line Total: $148,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 5 | Unit Price: $3,200.00 | Line Total: $16,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $164,000.00
+ESTIMATED TAX (8.25%): $13,530.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $178,030.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 590470737
+Account Number: ****-****-3369
+Swift Code / BIC: APEXUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

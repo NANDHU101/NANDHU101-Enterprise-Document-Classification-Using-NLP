@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-87433
+INVOICE DATE: March 30, 2026
+PAYMENT DUE DATE: May 14, 2026
+PURCHASE ORDER REFERENCE: PO-REF-7742
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Frontier Renewable Energies
+Billing Address: 9606 Market Street, Suite 354, Dallas, TX 75201
+Tax ID / EIN: 26-1674548
+Contact: billing@frontierrene.com | Tel: +1-436-555-5095
+
+BILLED TO / CUSTOMER:
+OmniCorp International
+Billing Address: 862 Lexington Avenue, Suite 800, San Francisco, CA 94105
+Shipping Address: 6567 Technology Parkway, Suite 383, Seattle, WA 98101
+Customer Account ID: CUST-24760
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 5 | Unit Price: $14,500.00 | Line Total: $72,500.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 10 | Unit Price: $7,500.00 | Line Total: $75,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 8 | Unit Price: $8,500.00 | Line Total: $68,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 1 | Unit Price: $1,800.00 | Line Total: $1,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $217,300.00
+ESTIMATED TAX (5.00%): $10,865.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $228,665.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 719136728
+Account Number: ****-****-4020
+Swift Code / BIC: FRONUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

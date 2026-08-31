@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-13280
+INVOICE DATE: June 03, 2026
+PAYMENT DUE DATE: July 03, 2026
+PURCHASE ORDER REFERENCE: PO-REF-6374
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+BlueStone Capital Partners
+Billing Address: 1692 Technology Parkway, Suite 650, Sydney, NSW 2000
+Tax ID / EIN: 27-7520395
+Contact: billing@bluestonecap.com | Tel: +1-664-555-7078
+
+BILLED TO / CUSTOMER:
+Quantum Dynamics Corp.
+Billing Address: 8950 Innovation Boulevard, Suite 860, Miami, FL 33101
+Shipping Address: 2631 Innovation Boulevard, Suite 201, Dallas, TX 75201
+Customer Account ID: CUST-74139
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - AI Model Fine-tuning & Production Deployment | Qty: 5 | Unit Price: $18,500.00 | Line Total: $92,500.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 7 | Unit Price: $4,600.00 | Line Total: $32,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $124,700.00
+ESTIMATED TAX (5.00%): $6,235.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $131,085.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 628951656
+Account Number: ****-****-2902
+Swift Code / BIC: BLUEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

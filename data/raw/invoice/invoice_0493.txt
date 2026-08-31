@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-48408
+INVOICE DATE: October 20, 2024
+PAYMENT DUE DATE: November 04, 2024
+PURCHASE ORDER REFERENCE: PO-REF-2198
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Vanguard Software Solutions LLC
+Billing Address: 6501 Technology Parkway, Suite 831, New York, NY 10001
+Tax ID / EIN: 67-3344288
+Contact: billing@vanguardsoft.com | Tel: +1-943-555-7606
+
+BILLED TO / CUSTOMER:
+Acrobyte Cloud Systems
+Billing Address: 6844 Lexington Avenue, Suite 710, Austin, TX 78701
+Shipping Address: 2347 Wall Street, Suite 668, New York, NY 10001
+Customer Account ID: CUST-22067
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 7 | Unit Price: $1,800.00 | Line Total: $12,600.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 3 | Unit Price: $3,200.00 | Line Total: $9,600.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 1 | Unit Price: $9,500.00 | Line Total: $9,500.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 6 | Unit Price: $14,500.00 | Line Total: $87,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 4 | Unit Price: $4,600.00 | Line Total: $18,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $137,100.00
+ESTIMATED TAX (8.25%): $11,310.75
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $148,760.75
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 575340078
+Account Number: ****-****-5612
+Swift Code / BIC: VANGUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

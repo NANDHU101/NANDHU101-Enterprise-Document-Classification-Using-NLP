@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Trident Maritime Logistics
+REPORTING PERIOD: Q2 Fiscal Year 2022 (Ended October 20, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q2 FY2022, Trident Maritime Logistics demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $90.15M, reflecting a 18.0% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $90.15M
+Cost of Goods Sold (COGS) & Hosting:               ($46.60M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $43.55M  (Gross Margin: 48.3%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $10.72M
+  - Sales & Marketing (S&M):                        $8.34M
+  - General & Administrative (G&A):                 $4.77M
+Total Operating Expenses:                          ($23.83M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $19.72M  (EBITDA Margin: 21.9%)
+Provision for Corporate Income Taxes:              ($3.55M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $15.36M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.71
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $82.03M
+  - Accounts Receivable (Net of Allowances):        $71.77M
+  - Short-Term Liquid Marketable Securities:        $51.27M
+Total Current Assets:                               $205.07M
+Property, Plant & Equipment, Goodwill, IP:          $526.92M
+TOTAL CONSOLIDATED ASSETS:                          $731.99M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $107.14M
+  - Long-Term Senior Secured Debt Notes:            $244.65M
+TOTAL LIABILITIES:                                  $351.79M
+TOTAL SHAREHOLDERS' EQUITY:                         $380.20M
+TOTAL LIABILITIES AND EQUITY:                       $731.99M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $17.35M. Free Cash Flow (FCF) reached $12.82M after accounting for capital expenditures of $4.54M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Hannah Patel (hannah.patel@solutions.io)
+Date of Filing: 2025-10-20

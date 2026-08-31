@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-30876
+INVOICE DATE: January 22, 2026
+PAYMENT DUE DATE: February 21, 2026
+PURCHASE ORDER REFERENCE: PO-REF-2393
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Acrobyte Cloud Systems
+Billing Address: 823 Enterprise Way, Suite 102, New York, NY 10001
+Tax ID / EIN: 94-5383639
+Contact: billing@acrobyteclou.com | Tel: +1-451-555-7191
+
+BILLED TO / CUSTOMER:
+Synergy Global Trading Ltd.
+Billing Address: 5758 Lexington Avenue, Suite 190, Boston, MA 02108
+Shipping Address: 6022 Lexington Avenue, Suite 381, Los Angeles, CA 90012
+Customer Account ID: CUST-79472
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 3 | Unit Price: $24,000.00 | Line Total: $72,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 5 | Unit Price: $4,600.00 | Line Total: $23,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 9 | Unit Price: $9,500.00 | Line Total: $85,500.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 10 | Unit Price: $8,500.00 | Line Total: $85,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 1 | Unit Price: $3,200.00 | Line Total: $3,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $268,700.00
+ESTIMATED TAX (8.25%): $22,167.75
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $291,367.75
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 601773279
+Account Number: ****-****-1430
+Swift Code / BIC: ACROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

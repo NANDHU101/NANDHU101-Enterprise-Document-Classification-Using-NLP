@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-79366
+DATE OF ISSUE: September 13, 2023
+REQUIRED DELIVERY DATE: November 12, 2023
+REQUISITION ID: REQ-37960
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Vanguard Software Solutions LLC
+Corporate Procurement Division
+Address: 1437 Enterprise Way, Suite 507, London, UK EC1A 1BB
+Procurement Officer: Rachel Nakamura (rachel.nakamura@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Acrobyte Cloud Systems
+Commercial Sales & Fulfillment
+Address: 4809 Market Street, Suite 493, Denver, CO 80202
+Vendor Code: VEN-2034
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Vanguard Software Solutions LLC Logistics Facility, 3759 Silicon Drive, Suite 259, New York, NY 10001
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 6 | Unit Rate: $11,200.00 | Extended: $67,200.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 4 | Unit Rate: $1,800.00 | Extended: $7,200.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 18 | Unit Rate: $8,500.00 | Extended: $153,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 19 | Unit Rate: $3,200.00 | Extended: $60,800.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $288,200.00
+ESTIMATED TAX & SURCHARGES: $21,615.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $310,065.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-79366) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Rachel Nakamura
+Electronic Signature Verification ID: 0X408887F9
+Date Authorized: 2023-09-13

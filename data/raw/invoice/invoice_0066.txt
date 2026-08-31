@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-28777
+INVOICE DATE: March 28, 2024
+PAYMENT DUE DATE: May 27, 2024
+PURCHASE ORDER REFERENCE: PO-REF-9540
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Synergy Global Trading Ltd.
+Billing Address: 6267 Technology Parkway, Suite 650, Toronto, ON M5H 2N2
+Tax ID / EIN: 70-5042775
+Contact: billing@synergygloba.com | Tel: +1-430-555-5927
+
+BILLED TO / CUSTOMER:
+Pinnacle Industrial Supplies
+Billing Address: 2465 Silicon Drive, Suite 159, Denver, CO 80202
+Shipping Address: 9314 Innovation Boulevard, Suite 670, Atlanta, GA 30303
+Customer Account ID: CUST-79467
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 7 | Unit Price: $24,000.00 | Line Total: $168,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 9 | Unit Price: $1,250.00 | Line Total: $11,250.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 8 | Unit Price: $9,500.00 | Line Total: $76,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 1 | Unit Price: $3,200.00 | Line Total: $3,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $258,450.00
+ESTIMATED TAX (8.25%): $21,322.12
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $280,272.12
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 260221190
+Account Number: ****-****-5913
+Swift Code / BIC: SYNEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

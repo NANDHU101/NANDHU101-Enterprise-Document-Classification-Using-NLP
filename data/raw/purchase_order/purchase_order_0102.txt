@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-77307
+DATE OF ISSUE: March 27, 2023
+REQUIRED DELIVERY DATE: April 17, 2023
+REQUISITION ID: REQ-88415
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Vanguard Software Solutions LLC
+Corporate Procurement Division
+Address: 2574 Wall Street, Suite 701, San Francisco, CA 94105
+Procurement Officer: James Thornton (james.thornton@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+OmniCorp International
+Commercial Sales & Fulfillment
+Address: 4225 Lexington Avenue, Suite 282, Boston, MA 02108
+Vendor Code: VEN-6215
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Vanguard Software Solutions LLC Logistics Facility, 1892 Innovation Boulevard, Suite 276, San Francisco, CA 94105
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 16 | Unit Rate: $18,500.00 | Extended: $296,000.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 3 | Unit Rate: $8,500.00 | Extended: $25,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $321,500.00
+ESTIMATED TAX & SURCHARGES: $24,112.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $346,062.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-77307) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: James Thornton
+Electronic Signature Verification ID: 0X3CEDC1F9
+Date Authorized: 2023-03-27

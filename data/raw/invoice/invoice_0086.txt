@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-36928
+INVOICE DATE: May 27, 2026
+PAYMENT DUE DATE: June 26, 2026
+PURCHASE ORDER REFERENCE: PO-REF-9482
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Acrobyte Cloud Systems
+Billing Address: 6086 Enterprise Way, Suite 276, Dallas, TX 75201
+Tax ID / EIN: 70-2224599
+Contact: billing@acrobyteclou.com | Tel: +1-217-555-2106
+
+BILLED TO / CUSTOMER:
+Apex Global Logistics Inc.
+Billing Address: 325 Wall Street, Suite 140, Seattle, WA 98101
+Shipping Address: 1090 Silicon Drive, Suite 618, Atlanta, GA 30303
+Customer Account ID: CUST-47550
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 7 | Unit Price: $24,000.00 | Line Total: $168,000.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 2 | Unit Price: $18,500.00 | Line Total: $37,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 4 | Unit Price: $1,250.00 | Line Total: $5,000.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 8 | Unit Price: $14,500.00 | Line Total: $116,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 10 | Unit Price: $4,600.00 | Line Total: $46,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $372,000.00
+ESTIMATED TAX (5.00%): $18,600.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $390,600.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 515364404
+Account Number: ****-****-7895
+Swift Code / BIC: ACROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

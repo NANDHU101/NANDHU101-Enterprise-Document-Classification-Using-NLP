@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-94540
+INVOICE DATE: July 05, 2023
+PAYMENT DUE DATE: August 04, 2023
+PURCHASE ORDER REFERENCE: PO-REF-2007
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Evergreen Asset Management
+Billing Address: 5010 Enterprise Way, Suite 795, Toronto, ON M5H 2N2
+Tax ID / EIN: 48-8293509
+Contact: billing@evergreenass.com | Tel: +1-935-555-6640
+
+BILLED TO / CUSTOMER:
+Synergy Global Trading Ltd.
+Billing Address: 1562 Enterprise Way, Suite 726, New York, NY 10001
+Shipping Address: 8462 Innovation Boulevard, Suite 230, Singapore, SG 018981
+Customer Account ID: CUST-48559
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 3 | Unit Price: $7,500.00 | Line Total: $22,500.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 3 | Unit Price: $18,500.00 | Line Total: $55,500.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 8 | Unit Price: $1,250.00 | Line Total: $10,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $88,000.00
+ESTIMATED TAX (8.25%): $7,260.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $95,760.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 831773074
+Account Number: ****-****-6187
+Swift Code / BIC: EVERUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

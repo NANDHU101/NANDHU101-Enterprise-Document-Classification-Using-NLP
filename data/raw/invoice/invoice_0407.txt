@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-82987
+INVOICE DATE: October 21, 2023
+PAYMENT DUE DATE: December 05, 2023
+PURCHASE ORDER REFERENCE: PO-REF-3639
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Pinnacle Industrial Supplies
+Billing Address: 3928 Market Street, Suite 103, Atlanta, GA 30303
+Tax ID / EIN: 82-1980083
+Contact: billing@pinnacleindu.com | Tel: +1-596-555-2960
+
+BILLED TO / CUSTOMER:
+Summit Biotech Labs
+Billing Address: 3778 Silicon Drive, Suite 136, Dallas, TX 75201
+Shipping Address: 9334 Enterprise Way, Suite 120, San Francisco, CA 94105
+Customer Account ID: CUST-95047
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 2 | Unit Price: $8,500.00 | Line Total: $17,000.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 7 | Unit Price: $18,500.00 | Line Total: $129,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $146,500.00
+ESTIMATED TAX (5.00%): $7,325.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $153,975.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 254067429
+Account Number: ****-****-2700
+Swift Code / BIC: PINNUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

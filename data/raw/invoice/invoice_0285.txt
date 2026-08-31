@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-94877
+INVOICE DATE: February 13, 2023
+PAYMENT DUE DATE: March 30, 2023
+PURCHASE ORDER REFERENCE: PO-REF-5621
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Crestline Retail Distribution
+Billing Address: 2349 Lexington Avenue, Suite 112, Toronto, ON M5H 2N2
+Tax ID / EIN: 87-2673190
+Contact: billing@crestlineret.com | Tel: +1-586-555-7291
+
+BILLED TO / CUSTOMER:
+AeroTech Aerospace Industries
+Billing Address: 439 Market Street, Suite 113, Singapore, SG 018981
+Shipping Address: 816 Technology Parkway, Suite 888, Seattle, WA 98101
+Customer Account ID: CUST-20957
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 4 | Unit Price: $3,200.00 | Line Total: $12,800.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 2 | Unit Price: $1,800.00 | Line Total: $3,600.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 3 | Unit Price: $7,500.00 | Line Total: $22,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $38,900.00
+ESTIMATED TAX (5.00%): $1,945.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $41,345.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 207625222
+Account Number: ****-****-9630
+Swift Code / BIC: CRESUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

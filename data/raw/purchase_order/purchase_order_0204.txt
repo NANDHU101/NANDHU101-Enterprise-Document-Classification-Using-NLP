@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-62284
+DATE OF ISSUE: October 28, 2023
+REQUIRED DELIVERY DATE: November 11, 2023
+REQUISITION ID: REQ-93305
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Acrobyte Cloud Systems
+Corporate Procurement Division
+Address: 9005 Innovation Boulevard, Suite 133, Austin, TX 78701
+Procurement Officer: Chen Nakamura (chen.nakamura@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Vanguard Software Solutions LLC
+Commercial Sales & Fulfillment
+Address: 9790 Enterprise Way, Suite 545, Los Angeles, CA 90012
+Vendor Code: VEN-6361
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Acrobyte Cloud Systems Logistics Facility, 6387 Wall Street, Suite 860, Austin, TX 78701
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 11 | Unit Rate: $6,800.00 | Extended: $74,800.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 5 | Unit Rate: $7,500.00 | Extended: $37,500.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 2 | Unit Rate: $8,500.00 | Extended: $17,000.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 8 | Unit Rate: $14,500.00 | Extended: $116,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $245,300.00
+ESTIMATED TAX & SURCHARGES: $18,397.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $264,497.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-62284) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Chen Nakamura
+Electronic Signature Verification ID: 0XD931065A
+Date Authorized: 2023-10-28

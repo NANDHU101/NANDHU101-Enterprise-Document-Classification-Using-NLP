@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Optima Communications Inc.
+REPORTING PERIOD: Q1 Fiscal Year 2025 (Ended September 27, 2024)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2025, Optima Communications Inc. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $410.38M, reflecting a 17.9% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $410.38M
+Cost of Goods Sold (COGS) & Hosting:               ($180.90M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $229.47M  (Gross Margin: 55.9%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $54.61M
+  - Sales & Marketing (S&M):                        $42.48M
+  - General & Administrative (G&A):                 $24.27M
+Total Operating Expenses:                          ($121.36M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $108.11M  (EBITDA Margin: 26.3%)
+Provision for Corporate Income Taxes:              ($19.46M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $91.44M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.47
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $68.54M
+  - Accounts Receivable (Net of Allowances):        $59.97M
+  - Short-Term Liquid Marketable Securities:        $42.84M
+Total Current Assets:                               $171.35M
+Property, Plant & Equipment, Goodwill, IP:          $509.90M
+TOTAL CONSOLIDATED ASSETS:                          $681.25M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $74.16M
+  - Long-Term Senior Secured Debt Notes:            $120.12M
+TOTAL LIABILITIES:                                  $194.28M
+TOTAL SHAREHOLDERS' EQUITY:                         $486.96M
+TOTAL LIABILITIES AND EQUITY:                       $681.25M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $95.14M. Free Cash Flow (FCF) reached $70.27M after accounting for capital expenditures of $24.87M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Rachel Chen (rachel.chen@globaltech.org)
+Date of Filing: 2024-09-27

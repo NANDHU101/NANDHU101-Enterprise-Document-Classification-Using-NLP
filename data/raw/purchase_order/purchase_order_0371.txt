@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-12570
+DATE OF ISSUE: October 11, 2026
+REQUIRED DELIVERY DATE: December 10, 2026
+REQUISITION ID: REQ-94062
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Starlight Media Group
+Corporate Procurement Division
+Address: 8488 Wall Street, Suite 866, Chicago, IL 60601
+Procurement Officer: Rachel Novak (rachel.novak@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Crestline Retail Distribution
+Commercial Sales & Fulfillment
+Address: 6578 Market Street, Suite 674, Denver, CO 80202
+Vendor Code: VEN-1366
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Starlight Media Group Logistics Facility, 7972 Silicon Drive, Suite 184, Boston, MA 02108
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 7 | Unit Rate: $8,500.00 | Extended: $59,500.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 15 | Unit Rate: $3,200.00 | Extended: $48,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 10 | Unit Rate: $1,800.00 | Extended: $18,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $125,500.00
+ESTIMATED TAX & SURCHARGES: $9,412.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $135,162.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-12570) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Rachel Novak
+Electronic Signature Verification ID: 0XBA92E1D3
+Date Authorized: 2026-10-11

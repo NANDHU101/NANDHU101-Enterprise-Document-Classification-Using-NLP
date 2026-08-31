@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-91351
+INVOICE DATE: April 29, 2024
+PAYMENT DUE DATE: May 29, 2024
+PURCHASE ORDER REFERENCE: PO-REF-3532
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+BlueStone Capital Partners
+Billing Address: 3369 Silicon Drive, Suite 571, Sydney, NSW 2000
+Tax ID / EIN: 54-6120253
+Contact: billing@bluestonecap.com | Tel: +1-433-555-4652
+
+BILLED TO / CUSTOMER:
+Evergreen Asset Management
+Billing Address: 487 Lexington Avenue, Suite 508, Seattle, WA 98101
+Shipping Address: 5478 Wall Street, Suite 171, Singapore, SG 018981
+Customer Account ID: CUST-46585
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 6 | Unit Price: $1,800.00 | Line Total: $10,800.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 7 | Unit Price: $1,250.00 | Line Total: $8,750.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 4 | Unit Price: $3,200.00 | Line Total: $12,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $32,350.00
+ESTIMATED TAX (8.25%): $2,668.88
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $35,168.88
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 605399561
+Account Number: ****-****-4644
+Swift Code / BIC: BLUEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

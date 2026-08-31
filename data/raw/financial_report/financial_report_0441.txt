@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Evergreen Asset Management
+REPORTING PERIOD: Q2 Fiscal Year 2025 (Ended June 12, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q2 FY2025, Evergreen Asset Management demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $381.12M, reflecting a 17.8% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $381.12M
+Cost of Goods Sold (COGS) & Hosting:               ($136.60M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $244.52M  (Gross Margin: 64.2%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $36.62M
+  - Sales & Marketing (S&M):                        $28.48M
+  - General & Administrative (G&A):                 $16.27M
+Total Operating Expenses:                          ($81.37M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $163.16M  (EBITDA Margin: 42.8%)
+Provision for Corporate Income Taxes:              ($29.37M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $132.13M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.34
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $51.22M
+  - Accounts Receivable (Net of Allowances):        $44.81M
+  - Short-Term Liquid Marketable Securities:        $32.01M
+Total Current Assets:                               $128.04M
+Property, Plant & Equipment, Goodwill, IP:          $322.57M
+TOTAL CONSOLIDATED ASSETS:                          $450.61M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $64.77M
+  - Long-Term Senior Secured Debt Notes:            $270.76M
+TOTAL LIABILITIES:                                  $335.53M
+TOTAL SHAREHOLDERS' EQUITY:                         $115.08M
+TOTAL LIABILITIES AND EQUITY:                       $450.61M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $143.58M. Free Cash Flow (FCF) reached $106.05M after accounting for capital expenditures of $37.53M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: James Sinclair (james.sinclair@globaltech.org)
+Date of Filing: 2023-06-12

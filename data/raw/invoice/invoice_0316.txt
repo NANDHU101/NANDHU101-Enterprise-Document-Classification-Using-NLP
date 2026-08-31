@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-44774
+INVOICE DATE: November 09, 2024
+PAYMENT DUE DATE: January 08, 2025
+PURCHASE ORDER REFERENCE: PO-REF-6715
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Summit Biotech Labs
+Billing Address: 7740 Lexington Avenue, Suite 635, Austin, TX 78701
+Tax ID / EIN: 47-3728089
+Contact: billing@summitbiotec.com | Tel: +1-510-555-8976
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 4822 Market Street, Suite 401, Toronto, ON M5H 2N2
+Shipping Address: 355 Innovation Boulevard, Suite 322, New York, NY 10001
+Customer Account ID: CUST-47095
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 10 | Unit Price: $24,000.00 | Line Total: $240,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 2 | Unit Price: $6,800.00 | Line Total: $13,600.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 7 | Unit Price: $14,500.00 | Line Total: $101,500.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 8 | Unit Price: $1,250.00 | Line Total: $10,000.00
+  - Data Warehouse ETL Migration Consulting | Qty: 10 | Unit Price: $11,200.00 | Line Total: $112,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $477,100.00
+ESTIMATED TAX (8.25%): $39,360.75
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $516,810.75
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 836078695
+Account Number: ****-****-3410
+Swift Code / BIC: SUMMUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-32553
+INVOICE DATE: September 21, 2024
+PAYMENT DUE DATE: October 06, 2024
+PURCHASE ORDER REFERENCE: PO-REF-5936
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Apex Global Logistics Inc.
+Billing Address: 9108 Lexington Avenue, Suite 815, Atlanta, GA 30303
+Tax ID / EIN: 37-8923978
+Contact: billing@apexgloballo.com | Tel: +1-884-555-7165
+
+BILLED TO / CUSTOMER:
+Horizon Health Systems
+Billing Address: 7693 Lexington Avenue, Suite 881, Seattle, WA 98101
+Shipping Address: 1669 Innovation Boulevard, Suite 425, Austin, TX 78701
+Customer Account ID: CUST-27501
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 2 | Unit Price: $14,500.00 | Line Total: $29,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 4 | Unit Price: $6,800.00 | Line Total: $27,200.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 3 | Unit Price: $1,800.00 | Line Total: $5,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $61,600.00
+ESTIMATED TAX (8.25%): $5,082.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $66,682.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 207281279
+Account Number: ****-****-8713
+Swift Code / BIC: APEXUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

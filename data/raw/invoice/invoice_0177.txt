@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-99849
+INVOICE DATE: December 20, 2024
+PAYMENT DUE DATE: January 19, 2025
+PURCHASE ORDER REFERENCE: PO-REF-8306
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+BlueStone Capital Partners
+Billing Address: 1916 Lexington Avenue, Suite 359, Austin, TX 78701
+Tax ID / EIN: 47-8834214
+Contact: billing@bluestonecap.com | Tel: +1-876-555-2240
+
+BILLED TO / CUSTOMER:
+Summit Biotech Labs
+Billing Address: 7529 Wall Street, Suite 537, Toronto, ON M5H 2N2
+Shipping Address: 5398 Wall Street, Suite 899, Austin, TX 78701
+Customer Account ID: CUST-19698
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 10 | Unit Price: $24,000.00 | Line Total: $240,000.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 2 | Unit Price: $14,500.00 | Line Total: $29,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 1 | Unit Price: $1,250.00 | Line Total: $1,250.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 10 | Unit Price: $7,500.00 | Line Total: $75,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $345,250.00
+ESTIMATED TAX (8.00%): $27,620.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $372,870.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 503682299
+Account Number: ****-****-4027
+Swift Code / BIC: BLUEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

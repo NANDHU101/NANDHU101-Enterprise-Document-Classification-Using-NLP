@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-21239
+DATE OF ISSUE: June 14, 2025
+REQUIRED DELIVERY DATE: July 14, 2025
+REQUISITION ID: REQ-68857
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Acrobyte Cloud Systems
+Corporate Procurement Division
+Address: 740 Enterprise Way, Suite 220, Austin, TX 78701
+Procurement Officer: Elena Vance (elena.vance@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Optima Communications Inc.
+Commercial Sales & Fulfillment
+Address: 3770 Enterprise Way, Suite 520, Los Angeles, CA 90012
+Vendor Code: VEN-6219
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Acrobyte Cloud Systems Logistics Facility, 4594 Innovation Boulevard, Suite 251, Austin, TX 78701
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 8 | Unit Rate: $1,800.00 | Extended: $14,400.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 12 | Unit Rate: $7,500.00 | Extended: $90,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 9 | Unit Rate: $3,200.00 | Extended: $28,800.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $133,200.00
+ESTIMATED TAX & SURCHARGES: $9,990.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $143,640.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-21239) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Elena Vance
+Electronic Signature Verification ID: 0XC6E3F5D3
+Date Authorized: 2025-06-14

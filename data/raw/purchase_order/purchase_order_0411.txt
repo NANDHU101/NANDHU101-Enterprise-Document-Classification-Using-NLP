@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-58793
+DATE OF ISSUE: June 29, 2023
+REQUIRED DELIVERY DATE: July 20, 2023
+REQUISITION ID: REQ-24427
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 5558 Lexington Avenue, Suite 874, Denver, CO 80202
+Procurement Officer: Olivia Nakamura (olivia.nakamura@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Horizon Health Systems
+Commercial Sales & Fulfillment
+Address: 5245 Wall Street, Suite 224, Denver, CO 80202
+Vendor Code: VEN-7427
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 7181 Silicon Drive, Suite 277, Seattle, WA 98101
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 13 | Unit Rate: $9,500.00 | Extended: $123,500.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 2 | Unit Rate: $8,500.00 | Extended: $17,000.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 13 | Unit Rate: $7,500.00 | Extended: $97,500.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 9 | Unit Rate: $18,500.00 | Extended: $166,500.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 11 | Unit Rate: $14,500.00 | Extended: $159,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $564,000.00
+ESTIMATED TAX & SURCHARGES: $42,300.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $607,100.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-58793) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia Nakamura
+Electronic Signature Verification ID: 0X93D2863E
+Date Authorized: 2023-06-29

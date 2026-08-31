@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-61031
+INVOICE DATE: August 03, 2025
+PAYMENT DUE DATE: October 02, 2025
+PURCHASE ORDER REFERENCE: PO-REF-2561
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Paramount Financial Advisors
+Billing Address: 9884 Enterprise Way, Suite 113, Sydney, NSW 2000
+Tax ID / EIN: 41-7329894
+Contact: billing@paramountfin.com | Tel: +1-541-555-8737
+
+BILLED TO / CUSTOMER:
+AeroTech Aerospace Industries
+Billing Address: 8248 Wall Street, Suite 390, London, UK EC1A 1BB
+Shipping Address: 9866 Market Street, Suite 525, London, UK EC1A 1BB
+Customer Account ID: CUST-10402
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 4 | Unit Price: $1,250.00 | Line Total: $5,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 1 | Unit Price: $3,200.00 | Line Total: $3,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $8,200.00
+ESTIMATED TAX (5.00%): $410.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $8,610.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 690279296
+Account Number: ****-****-3095
+Swift Code / BIC: PARAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

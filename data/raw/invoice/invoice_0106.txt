@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-93964
+INVOICE DATE: July 21, 2024
+PAYMENT DUE DATE: September 04, 2024
+PURCHASE ORDER REFERENCE: PO-REF-6327
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Nexus Enterprise Technologies
+Billing Address: 6461 Lexington Avenue, Suite 697, New York, NY 10001
+Tax ID / EIN: 83-4186247
+Contact: billing@nexusenterpr.com | Tel: +1-551-555-4643
+
+BILLED TO / CUSTOMER:
+Frontier Renewable Energies
+Billing Address: 8859 Lexington Avenue, Suite 587, Toronto, ON M5H 2N2
+Shipping Address: 5973 Enterprise Way, Suite 274, Chicago, IL 60601
+Customer Account ID: CUST-96194
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 1 | Unit Price: $14,500.00 | Line Total: $14,500.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 10 | Unit Price: $3,200.00 | Line Total: $32,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 7 | Unit Price: $9,500.00 | Line Total: $66,500.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 6 | Unit Price: $6,800.00 | Line Total: $40,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $153,800.00
+ESTIMATED TAX (8.00%): $12,304.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $166,104.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 549431487
+Account Number: ****-****-7628
+Swift Code / BIC: NEXUUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

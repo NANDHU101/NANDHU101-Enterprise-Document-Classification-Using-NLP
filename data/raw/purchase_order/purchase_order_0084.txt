@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-44359
+DATE OF ISSUE: December 29, 2025
+REQUIRED DELIVERY DATE: January 28, 2026
+REQUISITION ID: REQ-43260
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Nexus Enterprise Technologies
+Corporate Procurement Division
+Address: 2622 Wall Street, Suite 786, Los Angeles, CA 90012
+Procurement Officer: Fatima Sinclair (fatima.sinclair@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Paramount Financial Advisors
+Commercial Sales & Fulfillment
+Address: 9374 Technology Parkway, Suite 780, London, UK EC1A 1BB
+Vendor Code: VEN-4016
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Nexus Enterprise Technologies Logistics Facility, 3026 Lexington Avenue, Suite 514, Boston, MA 02108
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 8 | Unit Rate: $4,600.00 | Extended: $36,800.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 8 | Unit Rate: $24,000.00 | Extended: $192,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 6 | Unit Rate: $3,200.00 | Extended: $19,200.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 6 | Unit Rate: $7,500.00 | Extended: $45,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $293,000.00
+ESTIMATED TAX & SURCHARGES: $21,975.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $315,225.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-44359) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Fatima Sinclair
+Electronic Signature Verification ID: 0X1EA20820
+Date Authorized: 2025-12-29

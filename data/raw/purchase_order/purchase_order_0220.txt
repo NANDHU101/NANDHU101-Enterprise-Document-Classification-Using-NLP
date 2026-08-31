@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-26901
+DATE OF ISSUE: January 03, 2024
+REQUIRED DELIVERY DATE: February 02, 2024
+REQUISITION ID: REQ-38022
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 1690 Lexington Avenue, Suite 427, Toronto, ON M5H 2N2
+Procurement Officer: Chen Kovacs (chen.kovacs@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Vanguard Software Solutions LLC
+Commercial Sales & Fulfillment
+Address: 7760 Enterprise Way, Suite 426, New York, NY 10001
+Vendor Code: VEN-8540
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 2117 Enterprise Way, Suite 852, Sydney, NSW 2000
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 16 | Unit Rate: $7,500.00 | Extended: $120,000.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 20 | Unit Rate: $11,200.00 | Extended: $224,000.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 10 | Unit Rate: $24,000.00 | Extended: $240,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $584,000.00
+ESTIMATED TAX & SURCHARGES: $43,800.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $628,050.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-26901) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Chen Kovacs
+Electronic Signature Verification ID: 0X2477BA83
+Date Authorized: 2024-01-03

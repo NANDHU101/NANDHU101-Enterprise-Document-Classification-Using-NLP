@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-59259
+INVOICE DATE: March 13, 2026
+PAYMENT DUE DATE: May 12, 2026
+PURCHASE ORDER REFERENCE: PO-REF-3592
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 1875 Innovation Boulevard, Suite 543, Toronto, ON M5H 2N2
+Tax ID / EIN: 35-7736395
+Contact: billing@omnicorpinte.com | Tel: +1-536-555-2056
+
+BILLED TO / CUSTOMER:
+BlueStone Capital Partners
+Billing Address: 5298 Wall Street, Suite 597, Miami, FL 33101
+Shipping Address: 3583 Lexington Avenue, Suite 587, London, UK EC1A 1BB
+Customer Account ID: CUST-24984
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 8 | Unit Price: $14,500.00 | Line Total: $116,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 2 | Unit Price: $1,800.00 | Line Total: $3,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $119,600.00
+ESTIMATED TAX (8.25%): $9,867.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $129,967.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 192151258
+Account Number: ****-****-3953
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

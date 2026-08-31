@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-81349
+DATE OF ISSUE: March 23, 2025
+REQUIRED DELIVERY DATE: April 06, 2025
+REQUISITION ID: REQ-37374
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Summit Biotech Labs
+Corporate Procurement Division
+Address: 9797 Silicon Drive, Suite 777, Miami, FL 33101
+Procurement Officer: Priya Vance (priya.vance@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Atlas Manufacturing Co.
+Commercial Sales & Fulfillment
+Address: 2258 Enterprise Way, Suite 583, Toronto, ON M5H 2N2
+Vendor Code: VEN-9593
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Summit Biotech Labs Logistics Facility, 8030 Technology Parkway, Suite 631, Sydney, NSW 2000
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 4 | Unit Rate: $3,200.00 | Extended: $12,800.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 17 | Unit Rate: $8,500.00 | Extended: $144,500.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 3 | Unit Rate: $14,500.00 | Extended: $43,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $200,800.00
+ESTIMATED TAX & SURCHARGES: $15,060.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $216,110.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-81349) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Priya Vance
+Electronic Signature Verification ID: 0X8F3F85CC
+Date Authorized: 2025-03-23

@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-71436
+DATE OF ISSUE: November 19, 2024
+REQUIRED DELIVERY DATE: January 18, 2025
+REQUISITION ID: REQ-84728
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 1595 Silicon Drive, Suite 493, Chicago, IL 60601
+Procurement Officer: Hannah Dubois (hannah.dubois@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Starlight Media Group
+Commercial Sales & Fulfillment
+Address: 4072 Lexington Avenue, Suite 523, Los Angeles, CA 90012
+Vendor Code: VEN-7346
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 4747 Lexington Avenue, Suite 345, Singapore, SG 018981
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 13 | Unit Rate: $24,000.00 | Extended: $312,000.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 17 | Unit Rate: $9,500.00 | Extended: $161,500.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 4 | Unit Rate: $18,500.00 | Extended: $74,000.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 7 | Unit Rate: $14,500.00 | Extended: $101,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $649,000.00
+ESTIMATED TAX & SURCHARGES: $48,675.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $697,925.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-71436) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Hannah Dubois
+Electronic Signature Verification ID: 0XDFF3BF72
+Date Authorized: 2024-11-19

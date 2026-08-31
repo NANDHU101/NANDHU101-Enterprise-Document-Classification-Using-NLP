@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-16187
+INVOICE DATE: February 27, 2025
+PAYMENT DUE DATE: March 29, 2025
+PURCHASE ORDER REFERENCE: PO-REF-5963
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Vanguard Software Solutions LLC
+Billing Address: 1295 Lexington Avenue, Suite 607, Seattle, WA 98101
+Tax ID / EIN: 36-1261602
+Contact: billing@vanguardsoft.com | Tel: +1-246-555-7250
+
+BILLED TO / CUSTOMER:
+Crestline Retail Distribution
+Billing Address: 3475 Lexington Avenue, Suite 397, San Francisco, CA 94105
+Shipping Address: 177 Technology Parkway, Suite 438, Dallas, TX 75201
+Customer Account ID: CUST-33207
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 9 | Unit Price: $9,500.00 | Line Total: $85,500.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 3 | Unit Price: $1,250.00 | Line Total: $3,750.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 9 | Unit Price: $1,800.00 | Line Total: $16,200.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 6 | Unit Price: $6,800.00 | Line Total: $40,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $146,250.00
+ESTIMATED TAX (5.00%): $7,312.50
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $153,712.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 337905905
+Account Number: ****-****-6247
+Swift Code / BIC: VANGUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

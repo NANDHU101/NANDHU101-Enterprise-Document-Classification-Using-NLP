@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-53877
+DATE OF ISSUE: January 01, 2026
+REQUIRED DELIVERY DATE: January 31, 2026
+REQUISITION ID: REQ-73780
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Trident Maritime Logistics
+Corporate Procurement Division
+Address: 6976 Technology Parkway, Suite 237, Atlanta, GA 30303
+Procurement Officer: Dmitri O'Connor (dmitri.o'connor@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Synergy Global Trading Ltd.
+Commercial Sales & Fulfillment
+Address: 8441 Silicon Drive, Suite 369, San Francisco, CA 94105
+Vendor Code: VEN-5246
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Trident Maritime Logistics Logistics Facility, 4533 Innovation Boulevard, Suite 641, San Francisco, CA 94105
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 19 | Unit Rate: $8,500.00 | Extended: $161,500.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 2 | Unit Rate: $1,250.00 | Extended: $2,500.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 6 | Unit Rate: $14,500.00 | Extended: $87,000.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 17 | Unit Rate: $9,500.00 | Extended: $161,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $412,500.00
+ESTIMATED TAX & SURCHARGES: $30,937.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $443,687.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-53877) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri O'Connor
+Electronic Signature Verification ID: 0XD1463A0A
+Date Authorized: 2026-01-01

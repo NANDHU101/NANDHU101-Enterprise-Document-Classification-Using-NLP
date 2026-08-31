@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-11673
+INVOICE DATE: August 07, 2023
+PAYMENT DUE DATE: August 22, 2023
+PURCHASE ORDER REFERENCE: PO-REF-9564
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Summit Biotech Labs
+Billing Address: 9295 Innovation Boulevard, Suite 623, Seattle, WA 98101
+Tax ID / EIN: 99-5825775
+Contact: billing@summitbiotec.com | Tel: +1-909-555-1769
+
+BILLED TO / CUSTOMER:
+Acrobyte Cloud Systems
+Billing Address: 6351 Innovation Boulevard, Suite 801, Atlanta, GA 30303
+Shipping Address: 5222 Enterprise Way, Suite 113, New York, NY 10001
+Customer Account ID: CUST-42943
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 3 | Unit Price: $3,200.00 | Line Total: $9,600.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 5 | Unit Price: $1,250.00 | Line Total: $6,250.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 5 | Unit Price: $18,500.00 | Line Total: $92,500.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 3 | Unit Price: $14,500.00 | Line Total: $43,500.00
+  - Annual ERP Software Subscription & Support | Qty: 1 | Unit Price: $24,000.00 | Line Total: $24,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $175,850.00
+ESTIMATED TAX (8.25%): $14,507.62
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $190,507.62
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 210037068
+Account Number: ****-****-4675
+Swift Code / BIC: SUMMUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

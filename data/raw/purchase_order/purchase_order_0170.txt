@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-69695
+DATE OF ISSUE: February 27, 2024
+REQUIRED DELIVERY DATE: March 19, 2024
+REQUISITION ID: REQ-74463
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Starlight Media Group
+Corporate Procurement Division
+Address: 1846 Innovation Boulevard, Suite 158, Austin, TX 78701
+Procurement Officer: Elena Chen (elena.chen@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Atlas Manufacturing Co.
+Commercial Sales & Fulfillment
+Address: 4925 Technology Parkway, Suite 656, Miami, FL 33101
+Vendor Code: VEN-7094
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Starlight Media Group Logistics Facility, 1968 Wall Street, Suite 665, Chicago, IL 60601
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 4 | Unit Rate: $4,600.00 | Extended: $18,400.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 16 | Unit Rate: $8,500.00 | Extended: $136,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 13 | Unit Rate: $18,500.00 | Extended: $240,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $394,900.00
+ESTIMATED TAX & SURCHARGES: $29,617.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $425,317.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-69695) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Elena Chen
+Electronic Signature Verification ID: 0X77764388
+Date Authorized: 2024-02-27

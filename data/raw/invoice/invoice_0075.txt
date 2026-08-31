@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-49378
+INVOICE DATE: May 20, 2026
+PAYMENT DUE DATE: June 19, 2026
+PURCHASE ORDER REFERENCE: PO-REF-6253
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Synergy Global Trading Ltd.
+Billing Address: 3047 Lexington Avenue, Suite 663, Toronto, ON M5H 2N2
+Tax ID / EIN: 13-8744735
+Contact: billing@synergygloba.com | Tel: +1-925-555-4434
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 7283 Silicon Drive, Suite 809, Chicago, IL 60601
+Shipping Address: 1233 Silicon Drive, Suite 518, Singapore, SG 018981
+Customer Account ID: CUST-98208
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 8 | Unit Price: $11,200.00 | Line Total: $89,600.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 10 | Unit Price: $3,200.00 | Line Total: $32,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 4 | Unit Price: $1,800.00 | Line Total: $7,200.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 6 | Unit Price: $6,800.00 | Line Total: $40,800.00
+  - Annual ERP Software Subscription & Support | Qty: 7 | Unit Price: $24,000.00 | Line Total: $168,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $337,600.00
+ESTIMATED TAX (8.25%): $27,852.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $365,952.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 735898931
+Account Number: ****-****-9939
+Swift Code / BIC: SYNEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

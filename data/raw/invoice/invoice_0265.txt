@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-59415
+INVOICE DATE: September 01, 2026
+PAYMENT DUE DATE: October 31, 2026
+PURCHASE ORDER REFERENCE: PO-REF-7252
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Crestline Retail Distribution
+Billing Address: 6329 Enterprise Way, Suite 101, London, UK EC1A 1BB
+Tax ID / EIN: 49-2038256
+Contact: billing@crestlineret.com | Tel: +1-804-555-9775
+
+BILLED TO / CUSTOMER:
+Nexus Enterprise Technologies
+Billing Address: 3210 Silicon Drive, Suite 533, Atlanta, GA 30303
+Shipping Address: 5337 Silicon Drive, Suite 795, Boston, MA 02108
+Customer Account ID: CUST-26555
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 5 | Unit Price: $14,500.00 | Line Total: $72,500.00
+  - Annual ERP Software Subscription & Support | Qty: 2 | Unit Price: $24,000.00 | Line Total: $48,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 2 | Unit Price: $8,500.00 | Line Total: $17,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $137,500.00
+ESTIMATED TAX (5.00%): $6,875.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $144,725.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 236813458
+Account Number: ****-****-6134
+Swift Code / BIC: CRESUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

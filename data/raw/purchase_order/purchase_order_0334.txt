@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-75997
+DATE OF ISSUE: April 05, 2024
+REQUIRED DELIVERY DATE: May 05, 2024
+REQUISITION ID: REQ-19140
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Acrobyte Cloud Systems
+Corporate Procurement Division
+Address: 9933 Lexington Avenue, Suite 288, London, UK EC1A 1BB
+Procurement Officer: Dmitri Nakamura (dmitri.nakamura@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Evergreen Asset Management
+Commercial Sales & Fulfillment
+Address: 5386 Enterprise Way, Suite 168, Sydney, NSW 2000
+Vendor Code: VEN-5162
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Acrobyte Cloud Systems Logistics Facility, 8186 Silicon Drive, Suite 283, Atlanta, GA 30303
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 6 | Unit Rate: $4,600.00 | Extended: $27,600.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 6 | Unit Rate: $24,000.00 | Extended: $144,000.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 12 | Unit Rate: $14,500.00 | Extended: $174,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $345,600.00
+ESTIMATED TAX & SURCHARGES: $25,920.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $371,970.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-75997) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri Nakamura
+Electronic Signature Verification ID: 0XF7941AB1
+Date Authorized: 2024-04-05

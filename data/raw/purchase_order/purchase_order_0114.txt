@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-55867
+DATE OF ISSUE: September 15, 2026
+REQUIRED DELIVERY DATE: November 14, 2026
+REQUISITION ID: REQ-90837
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Summit Biotech Labs
+Corporate Procurement Division
+Address: 8410 Enterprise Way, Suite 266, Miami, FL 33101
+Procurement Officer: Priya Sterling (priya.sterling@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Pinnacle Industrial Supplies
+Commercial Sales & Fulfillment
+Address: 5726 Wall Street, Suite 716, Seattle, WA 98101
+Vendor Code: VEN-5470
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Summit Biotech Labs Logistics Facility, 7229 Lexington Avenue, Suite 109, Dallas, TX 75201
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 7 | Unit Rate: $1,800.00 | Extended: $12,600.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 13 | Unit Rate: $11,200.00 | Extended: $145,600.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 20 | Unit Rate: $6,800.00 | Extended: $136,000.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 5 | Unit Rate: $9,500.00 | Extended: $47,500.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 6 | Unit Rate: $7,500.00 | Extended: $45,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $386,700.00
+ESTIMATED TAX & SURCHARGES: $29,002.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $416,152.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-55867) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Priya Sterling
+Electronic Signature Verification ID: 0XD395428A
+Date Authorized: 2026-09-15

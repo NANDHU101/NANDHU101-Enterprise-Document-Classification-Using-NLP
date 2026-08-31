@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-71558
+DATE OF ISSUE: July 12, 2023
+REQUIRED DELIVERY DATE: September 10, 2023
+REQUISITION ID: REQ-47692
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Frontier Renewable Energies
+Corporate Procurement Division
+Address: 4458 Market Street, Suite 729, New York, NY 10001
+Procurement Officer: Sophia Sinclair (sophia.sinclair@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Paramount Financial Advisors
+Commercial Sales & Fulfillment
+Address: 6107 Technology Parkway, Suite 388, Austin, TX 78701
+Vendor Code: VEN-3267
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Frontier Renewable Energies Logistics Facility, 6323 Lexington Avenue, Suite 473, London, UK EC1A 1BB
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 14 | Unit Rate: $11,200.00 | Extended: $156,800.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 16 | Unit Rate: $7,500.00 | Extended: $120,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 15 | Unit Rate: $1,800.00 | Extended: $27,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 11 | Unit Rate: $6,800.00 | Extended: $74,800.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 3 | Unit Rate: $18,500.00 | Extended: $55,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $434,100.00
+ESTIMATED TAX & SURCHARGES: $32,557.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $467,457.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-71558) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Sophia Sinclair
+Electronic Signature Verification ID: 0X423F2FFD
+Date Authorized: 2023-07-12

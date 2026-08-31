@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-52054
+DATE OF ISSUE: June 17, 2024
+REQUIRED DELIVERY DATE: July 17, 2024
+REQUISITION ID: REQ-96203
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Frontier Renewable Energies
+Corporate Procurement Division
+Address: 9173 Technology Parkway, Suite 204, London, UK EC1A 1BB
+Procurement Officer: Hannah O'Connor (hannah.o'connor@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Paramount Financial Advisors
+Commercial Sales & Fulfillment
+Address: 6530 Market Street, Suite 286, Los Angeles, CA 90012
+Vendor Code: VEN-8201
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Frontier Renewable Energies Logistics Facility, 2081 Lexington Avenue, Suite 279, Denver, CO 80202
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 3 | Unit Rate: $1,800.00 | Extended: $5,400.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 12 | Unit Rate: $3,200.00 | Extended: $38,400.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 6 | Unit Rate: $7,500.00 | Extended: $45,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $88,800.00
+ESTIMATED TAX & SURCHARGES: $6,660.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $96,260.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-52054) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Hannah O'Connor
+Electronic Signature Verification ID: 0X2035DDDA
+Date Authorized: 2024-06-17

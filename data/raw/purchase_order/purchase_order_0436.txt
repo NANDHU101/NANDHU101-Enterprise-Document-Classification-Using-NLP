@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-92285
+DATE OF ISSUE: June 12, 2025
+REQUIRED DELIVERY DATE: July 03, 2025
+REQUISITION ID: REQ-85681
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Atlas Manufacturing Co.
+Corporate Procurement Division
+Address: 1209 Lexington Avenue, Suite 851, Miami, FL 33101
+Procurement Officer: Dmitri Kim (dmitri.kim@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Quantum Dynamics Corp.
+Commercial Sales & Fulfillment
+Address: 3837 Lexington Avenue, Suite 451, Austin, TX 78701
+Vendor Code: VEN-3292
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Atlas Manufacturing Co. Logistics Facility, 8843 Technology Parkway, Suite 750, Sydney, NSW 2000
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 15 | Unit Rate: $18,500.00 | Extended: $277,500.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 16 | Unit Rate: $7,500.00 | Extended: $120,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 15 | Unit Rate: $6,800.00 | Extended: $102,000.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 10 | Unit Rate: $8,500.00 | Extended: $85,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $584,500.00
+ESTIMATED TAX & SURCHARGES: $43,837.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $628,587.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-92285) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri Kim
+Electronic Signature Verification ID: 0XDE172F75
+Date Authorized: 2025-06-12

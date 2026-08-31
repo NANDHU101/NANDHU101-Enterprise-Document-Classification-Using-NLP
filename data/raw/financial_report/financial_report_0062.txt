@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Trident Maritime Logistics
+REPORTING PERIOD: Q1 Fiscal Year 2024 (Ended March 26, 2024)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2024, Trident Maritime Logistics demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $166.01M, reflecting a 11.5% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $166.01M
+Cost of Goods Sold (COGS) & Hosting:               ($83.34M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $82.67M  (Gross Margin: 49.8%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $18.75M
+  - Sales & Marketing (S&M):                        $14.58M
+  - General & Administrative (G&A):                 $8.33M
+Total Operating Expenses:                          ($41.67M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $40.99M  (EBITDA Margin: 24.7%)
+Provision for Corporate Income Taxes:              ($7.38M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $30.51M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.58
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $84.51M
+  - Accounts Receivable (Net of Allowances):        $73.95M
+  - Short-Term Liquid Marketable Securities:        $52.82M
+Total Current Assets:                               $211.28M
+Property, Plant & Equipment, Goodwill, IP:          $363.31M
+TOTAL CONSOLIDATED ASSETS:                          $574.59M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $69.03M
+  - Long-Term Senior Secured Debt Notes:            $271.17M
+TOTAL LIABILITIES:                                  $340.20M
+TOTAL SHAREHOLDERS' EQUITY:                         $234.39M
+TOTAL LIABILITIES AND EQUITY:                       $574.59M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $36.08M. Free Cash Flow (FCF) reached $26.65M after accounting for capital expenditures of $9.43M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Hannah Moretti (hannah.moretti@globaltech.org)
+Date of Filing: 2024-03-26

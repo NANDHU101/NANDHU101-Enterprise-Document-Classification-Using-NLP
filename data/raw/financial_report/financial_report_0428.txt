@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Acrobyte Cloud Systems
+REPORTING PERIOD: Q2 Fiscal Year 2022 (Ended April 01, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q2 FY2022, Acrobyte Cloud Systems demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $421.68M, reflecting a 17.6% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $421.68M
+Cost of Goods Sold (COGS) & Hosting:               ($158.24M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $263.44M  (Gross Margin: 62.5%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $54.28M
+  - Sales & Marketing (S&M):                        $42.21M
+  - General & Administrative (G&A):                 $24.12M
+Total Operating Expenses:                          ($120.61M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $142.83M  (EBITDA Margin: 33.9%)
+Provision for Corporate Income Taxes:              ($25.71M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $117.36M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.80
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $54.81M
+  - Accounts Receivable (Net of Allowances):        $47.96M
+  - Short-Term Liquid Marketable Securities:        $34.26M
+Total Current Assets:                               $137.04M
+Property, Plant & Equipment, Goodwill, IP:          $563.36M
+TOTAL CONSOLIDATED ASSETS:                          $700.40M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $109.76M
+  - Long-Term Senior Secured Debt Notes:            $184.92M
+TOTAL LIABILITIES:                                  $294.67M
+TOTAL SHAREHOLDERS' EQUITY:                         $405.73M
+TOTAL LIABILITIES AND EQUITY:                       $700.40M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $125.69M. Free Cash Flow (FCF) reached $92.84M after accounting for capital expenditures of $32.85M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Liam Vance (liam.vance@enterprise.com)
+Date of Filing: 2023-04-01

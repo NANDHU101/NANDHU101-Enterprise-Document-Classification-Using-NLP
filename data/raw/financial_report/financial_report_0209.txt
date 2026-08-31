@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Pinnacle Industrial Supplies
+REPORTING PERIOD: Q3 Fiscal Year 2024 (Ended December 27, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2024, Pinnacle Industrial Supplies demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $266.01M, reflecting a 23.9% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $266.01M
+Cost of Goods Sold (COGS) & Hosting:               ($118.92M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $147.09M  (Gross Margin: 55.3%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $40.96M
+  - Sales & Marketing (S&M):                        $31.86M
+  - General & Administrative (G&A):                 $18.21M
+Total Operating Expenses:                          ($91.03M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $56.06M  (EBITDA Margin: 21.1%)
+Provision for Corporate Income Taxes:              ($10.09M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $44.82M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.49
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $86.72M
+  - Accounts Receivable (Net of Allowances):        $75.88M
+  - Short-Term Liquid Marketable Securities:        $54.20M
+Total Current Assets:                               $216.79M
+Property, Plant & Equipment, Goodwill, IP:          $530.01M
+TOTAL CONSOLIDATED ASSETS:                          $746.80M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $59.78M
+  - Long-Term Senior Secured Debt Notes:            $237.70M
+TOTAL LIABILITIES:                                  $297.48M
+TOTAL SHAREHOLDERS' EQUITY:                         $449.32M
+TOTAL LIABILITIES AND EQUITY:                       $746.80M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $49.34M. Free Cash Flow (FCF) reached $36.44M after accounting for capital expenditures of $12.89M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Mateo Al-Mansoor (mateo.al-mansoor@enterprise.com)
+Date of Filing: 2025-12-27

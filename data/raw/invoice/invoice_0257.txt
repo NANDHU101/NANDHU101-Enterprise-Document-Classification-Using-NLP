@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-26457
+INVOICE DATE: December 22, 2023
+PAYMENT DUE DATE: January 21, 2024
+PURCHASE ORDER REFERENCE: PO-REF-2503
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Vanguard Software Solutions LLC
+Billing Address: 9544 Innovation Boulevard, Suite 306, Dallas, TX 75201
+Tax ID / EIN: 44-9072704
+Contact: billing@vanguardsoft.com | Tel: +1-281-555-6891
+
+BILLED TO / CUSTOMER:
+Horizon Health Systems
+Billing Address: 6624 Innovation Boulevard, Suite 582, Austin, TX 78701
+Shipping Address: 7331 Innovation Boulevard, Suite 724, Los Angeles, CA 90012
+Customer Account ID: CUST-66810
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 8 | Unit Price: $9,500.00 | Line Total: $76,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 5 | Unit Price: $8,500.00 | Line Total: $42,500.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 3 | Unit Price: $1,800.00 | Line Total: $5,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $123,900.00
+ESTIMATED TAX (8.00%): $9,912.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $133,962.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 425451904
+Account Number: ****-****-5675
+Swift Code / BIC: VANGUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

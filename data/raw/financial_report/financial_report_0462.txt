@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: OmniCorp International
+REPORTING PERIOD: Q3 Fiscal Year 2025 (Ended December 01, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2025, OmniCorp International demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $355.66M, reflecting a 18.6% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $355.66M
+Cost of Goods Sold (COGS) & Hosting:               ($173.38M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $182.28M  (Gross Margin: 51.3%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $43.31M
+  - Sales & Marketing (S&M):                        $33.69M
+  - General & Administrative (G&A):                 $19.25M
+Total Operating Expenses:                          ($96.25M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $86.03M  (EBITDA Margin: 24.2%)
+Provision for Corporate Income Taxes:              ($15.49M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $64.80M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.22
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $66.46M
+  - Accounts Receivable (Net of Allowances):        $58.15M
+  - Short-Term Liquid Marketable Securities:        $41.54M
+Total Current Assets:                               $166.16M
+Property, Plant & Equipment, Goodwill, IP:          $375.96M
+TOTAL CONSOLIDATED ASSETS:                          $542.12M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $90.16M
+  - Long-Term Senior Secured Debt Notes:            $227.76M
+TOTAL LIABILITIES:                                  $317.92M
+TOTAL SHAREHOLDERS' EQUITY:                         $224.20M
+TOTAL LIABILITIES AND EQUITY:                       $542.12M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $75.71M. Free Cash Flow (FCF) reached $55.92M after accounting for capital expenditures of $19.79M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Alexander Dubois (alexander.dubois@enterprise.com)
+Date of Filing: 2026-12-01

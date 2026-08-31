@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-68001
+INVOICE DATE: November 05, 2025
+PAYMENT DUE DATE: November 20, 2025
+PURCHASE ORDER REFERENCE: PO-REF-4029
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Acrobyte Cloud Systems
+Billing Address: 2761 Innovation Boulevard, Suite 706, Dallas, TX 75201
+Tax ID / EIN: 47-7916943
+Contact: billing@acrobyteclou.com | Tel: +1-718-555-5676
+
+BILLED TO / CUSTOMER:
+Optima Communications Inc.
+Billing Address: 3675 Innovation Boulevard, Suite 453, Chicago, IL 60601
+Shipping Address: 4044 Enterprise Way, Suite 770, New York, NY 10001
+Customer Account ID: CUST-99591
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 5 | Unit Price: $3,200.00 | Line Total: $16,000.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 3 | Unit Price: $14,500.00 | Line Total: $43,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $59,500.00
+ESTIMATED TAX (8.00%): $4,760.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $64,260.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 445106468
+Account Number: ****-****-4730
+Swift Code / BIC: ACROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

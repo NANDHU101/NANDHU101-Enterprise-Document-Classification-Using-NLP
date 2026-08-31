@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-93634
+INVOICE DATE: May 18, 2024
+PAYMENT DUE DATE: July 02, 2024
+PURCHASE ORDER REFERENCE: PO-REF-6194
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Synergy Global Trading Ltd.
+Billing Address: 5012 Innovation Boulevard, Suite 126, New York, NY 10001
+Tax ID / EIN: 46-6498797
+Contact: billing@synergygloba.com | Tel: +1-389-555-2524
+
+BILLED TO / CUSTOMER:
+BlueStone Capital Partners
+Billing Address: 2351 Enterprise Way, Suite 713, Miami, FL 33101
+Shipping Address: 1740 Wall Street, Suite 197, San Francisco, CA 94105
+Customer Account ID: CUST-44629
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 3 | Unit Price: $24,000.00 | Line Total: $72,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 5 | Unit Price: $1,250.00 | Line Total: $6,250.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 7 | Unit Price: $8,500.00 | Line Total: $59,500.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 3 | Unit Price: $18,500.00 | Line Total: $55,500.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 5 | Unit Price: $6,800.00 | Line Total: $34,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $227,250.00
+ESTIMATED TAX (8.25%): $18,748.12
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $246,498.12
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 635031641
+Account Number: ****-****-6052
+Swift Code / BIC: SYNEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-26884
+DATE OF ISSUE: May 29, 2025
+REQUIRED DELIVERY DATE: June 19, 2025
+REQUISITION ID: REQ-10369
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Summit Biotech Labs
+Corporate Procurement Division
+Address: 3219 Lexington Avenue, Suite 799, Chicago, IL 60601
+Procurement Officer: Carlos Vance (carlos.vance@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Quantum Dynamics Corp.
+Commercial Sales & Fulfillment
+Address: 2432 Silicon Drive, Suite 381, Dallas, TX 75201
+Vendor Code: VEN-4235
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Summit Biotech Labs Logistics Facility, 7585 Wall Street, Suite 309, Toronto, ON M5H 2N2
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 6 | Unit Rate: $1,800.00 | Extended: $10,800.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 6 | Unit Rate: $1,250.00 | Extended: $7,500.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 9 | Unit Rate: $4,600.00 | Extended: $41,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $59,700.00
+ESTIMATED TAX & SURCHARGES: $4,477.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $64,627.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-26884) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Carlos Vance
+Electronic Signature Verification ID: 0XA30659AD
+Date Authorized: 2025-05-29

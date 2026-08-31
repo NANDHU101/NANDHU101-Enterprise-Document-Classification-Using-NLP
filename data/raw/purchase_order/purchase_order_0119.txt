@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-80957
+DATE OF ISSUE: September 23, 2026
+REQUIRED DELIVERY DATE: October 23, 2026
+REQUISITION ID: REQ-26105
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 879 Technology Parkway, Suite 402, Chicago, IL 60601
+Procurement Officer: Dmitri Moretti (dmitri.moretti@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Starlight Media Group
+Commercial Sales & Fulfillment
+Address: 5064 Wall Street, Suite 715, Austin, TX 78701
+Vendor Code: VEN-1708
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 6545 Innovation Boulevard, Suite 781, Chicago, IL 60601
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 7 | Unit Rate: $6,800.00 | Extended: $47,600.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 15 | Unit Rate: $1,250.00 | Extended: $18,750.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 3 | Unit Rate: $8,500.00 | Extended: $25,500.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 2 | Unit Rate: $9,500.00 | Extended: $19,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 5 | Unit Rate: $4,600.00 | Extended: $23,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $133,850.00
+ESTIMATED TAX & SURCHARGES: $10,038.75
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $144,688.75
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-80957) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri Moretti
+Electronic Signature Verification ID: 0X67CB2F2E
+Date Authorized: 2026-09-23

@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Optima Communications Inc.
+REPORTING PERIOD: Q2 Fiscal Year 2023 (Ended January 07, 2024)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q2 FY2023, Optima Communications Inc. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $177.90M, reflecting a 19.2% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $177.90M
+Cost of Goods Sold (COGS) & Hosting:               ($68.60M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $109.30M  (Gross Margin: 61.4%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $26.52M
+  - Sales & Marketing (S&M):                        $20.63M
+  - General & Administrative (G&A):                 $11.79M
+Total Operating Expenses:                          ($58.94M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $50.36M  (EBITDA Margin: 28.3%)
+Provision for Corporate Income Taxes:              ($9.06M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $37.17M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.68
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $109.70M
+  - Accounts Receivable (Net of Allowances):        $95.99M
+  - Short-Term Liquid Marketable Securities:        $68.56M
+Total Current Assets:                               $274.25M
+Property, Plant & Equipment, Goodwill, IP:          $259.58M
+TOTAL CONSOLIDATED ASSETS:                          $533.83M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $91.96M
+  - Long-Term Senior Secured Debt Notes:            $177.78M
+TOTAL LIABILITIES:                                  $269.74M
+TOTAL SHAREHOLDERS' EQUITY:                         $264.09M
+TOTAL LIABILITIES AND EQUITY:                       $533.83M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $44.31M. Free Cash Flow (FCF) reached $32.73M after accounting for capital expenditures of $11.58M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Marcus Gupta (marcus.gupta@corporation.net)
+Date of Filing: 2024-01-07

@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-43060
+DATE OF ISSUE: July 27, 2024
+REQUIRED DELIVERY DATE: September 25, 2024
+REQUISITION ID: REQ-88484
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+OmniCorp International
+Corporate Procurement Division
+Address: 5105 Market Street, Suite 617, Austin, TX 78701
+Procurement Officer: Alexander Johansson (alexander.johansson@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Pinnacle Industrial Supplies
+Commercial Sales & Fulfillment
+Address: 5730 Technology Parkway, Suite 832, Denver, CO 80202
+Vendor Code: VEN-1795
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: OmniCorp International Logistics Facility, 640 Silicon Drive, Suite 371, Atlanta, GA 30303
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 13 | Unit Rate: $7,500.00 | Extended: $97,500.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 6 | Unit Rate: $24,000.00 | Extended: $144,000.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 8 | Unit Rate: $14,500.00 | Extended: $116,000.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 12 | Unit Rate: $1,250.00 | Extended: $15,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 16 | Unit Rate: $1,800.00 | Extended: $28,800.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $401,300.00
+ESTIMATED TAX & SURCHARGES: $30,097.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $432,197.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-43060) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Alexander Johansson
+Electronic Signature Verification ID: 0X50F99662
+Date Authorized: 2024-07-27

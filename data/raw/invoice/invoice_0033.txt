@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-14288
+INVOICE DATE: March 20, 2024
+PAYMENT DUE DATE: May 19, 2024
+PURCHASE ORDER REFERENCE: PO-REF-7070
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Optima Communications Inc.
+Billing Address: 4090 Technology Parkway, Suite 678, Toronto, ON M5H 2N2
+Tax ID / EIN: 36-2151087
+Contact: billing@optimacommun.com | Tel: +1-983-555-4394
+
+BILLED TO / CUSTOMER:
+Atlas Manufacturing Co.
+Billing Address: 9707 Technology Parkway, Suite 338, Singapore, SG 018981
+Shipping Address: 5483 Silicon Drive, Suite 710, Austin, TX 78701
+Customer Account ID: CUST-10371
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 1 | Unit Price: $14,500.00 | Line Total: $14,500.00
+  - Data Warehouse ETL Migration Consulting | Qty: 7 | Unit Price: $11,200.00 | Line Total: $78,400.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 5 | Unit Price: $8,500.00 | Line Total: $42,500.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 4 | Unit Price: $18,500.00 | Line Total: $74,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 2 | Unit Price: $9,500.00 | Line Total: $19,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $228,400.00
+ESTIMATED TAX (10.00%): $22,840.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $251,240.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 944814262
+Account Number: ****-****-6464
+Swift Code / BIC: OPTIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

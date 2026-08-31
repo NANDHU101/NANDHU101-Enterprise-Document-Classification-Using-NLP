@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-29655
+INVOICE DATE: February 26, 2023
+PAYMENT DUE DATE: March 28, 2023
+PURCHASE ORDER REFERENCE: PO-REF-4144
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Evergreen Asset Management
+Billing Address: 791 Lexington Avenue, Suite 120, Denver, CO 80202
+Tax ID / EIN: 17-2408104
+Contact: billing@evergreenass.com | Tel: +1-521-555-5882
+
+BILLED TO / CUSTOMER:
+Pinnacle Industrial Supplies
+Billing Address: 1141 Innovation Boulevard, Suite 472, Sydney, NSW 2000
+Shipping Address: 1579 Innovation Boulevard, Suite 841, Singapore, SG 018981
+Customer Account ID: CUST-28423
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 7 | Unit Price: $4,600.00 | Line Total: $32,200.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 1 | Unit Price: $6,800.00 | Line Total: $6,800.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 4 | Unit Price: $9,500.00 | Line Total: $38,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 3 | Unit Price: $1,800.00 | Line Total: $5,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $82,400.00
+ESTIMATED TAX (8.25%): $6,798.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $89,348.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 807242295
+Account Number: ****-****-3883
+Swift Code / BIC: EVERUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

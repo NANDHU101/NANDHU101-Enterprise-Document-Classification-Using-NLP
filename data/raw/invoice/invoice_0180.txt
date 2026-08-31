@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-21123
+INVOICE DATE: January 24, 2024
+PAYMENT DUE DATE: February 23, 2024
+PURCHASE ORDER REFERENCE: PO-REF-8175
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+BlueStone Capital Partners
+Billing Address: 368 Market Street, Suite 157, Boston, MA 02108
+Tax ID / EIN: 53-1718308
+Contact: billing@bluestonecap.com | Tel: +1-615-555-2936
+
+BILLED TO / CUSTOMER:
+Evergreen Asset Management
+Billing Address: 3568 Silicon Drive, Suite 783, Dallas, TX 75201
+Shipping Address: 8670 Innovation Boulevard, Suite 649, Dallas, TX 75201
+Customer Account ID: CUST-29523
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 10 | Unit Price: $14,500.00 | Line Total: $145,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 4 | Unit Price: $1,250.00 | Line Total: $5,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $150,000.00
+ESTIMATED TAX (10.00%): $15,000.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $165,500.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 673313757
+Account Number: ****-****-8361
+Swift Code / BIC: BLUEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

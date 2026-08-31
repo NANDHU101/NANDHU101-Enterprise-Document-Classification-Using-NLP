@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Atlas Manufacturing Co.
+REPORTING PERIOD: Q2 Fiscal Year 2025 (Ended September 27, 2024)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q2 FY2025, Atlas Manufacturing Co. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $327.62M, reflecting a 16.4% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $327.62M
+Cost of Goods Sold (COGS) & Hosting:               ($163.26M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $164.36M  (Gross Margin: 50.2%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $47.90M
+  - Sales & Marketing (S&M):                        $37.25M
+  - General & Administrative (G&A):                 $21.29M
+Total Operating Expenses:                          ($106.43M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $57.92M  (EBITDA Margin: 17.7%)
+Provision for Corporate Income Taxes:              ($10.43M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $43.76M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.62
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $112.61M
+  - Accounts Receivable (Net of Allowances):        $98.53M
+  - Short-Term Liquid Marketable Securities:        $70.38M
+Total Current Assets:                               $281.53M
+Property, Plant & Equipment, Goodwill, IP:          $562.86M
+TOTAL CONSOLIDATED ASSETS:                          $844.39M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $105.71M
+  - Long-Term Senior Secured Debt Notes:            $257.45M
+TOTAL LIABILITIES:                                  $363.16M
+TOTAL SHAREHOLDERS' EQUITY:                         $481.23M
+TOTAL LIABILITIES AND EQUITY:                       $844.39M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $50.97M. Free Cash Flow (FCF) reached $37.65M after accounting for capital expenditures of $13.32M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Mateo Dubois (mateo.dubois@corporation.net)
+Date of Filing: 2024-09-27

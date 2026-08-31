@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-89023
+DATE OF ISSUE: July 18, 2025
+REQUIRED DELIVERY DATE: August 01, 2025
+REQUISITION ID: REQ-60067
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Apex Global Logistics Inc.
+Corporate Procurement Division
+Address: 178 Wall Street, Suite 501, San Francisco, CA 94105
+Procurement Officer: Kavita Sinclair (kavita.sinclair@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Quantum Dynamics Corp.
+Commercial Sales & Fulfillment
+Address: 4251 Enterprise Way, Suite 337, Toronto, ON M5H 2N2
+Vendor Code: VEN-6255
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Apex Global Logistics Inc. Logistics Facility, 3521 Technology Parkway, Suite 494, Denver, CO 80202
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 15 | Unit Rate: $6,800.00 | Extended: $102,000.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 18 | Unit Rate: $1,250.00 | Extended: $22,500.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 16 | Unit Rate: $14,500.00 | Extended: $232,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 3 | Unit Rate: $18,500.00 | Extended: $55,500.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 20 | Unit Rate: $11,200.00 | Extended: $224,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $636,000.00
+ESTIMATED TAX & SURCHARGES: $47,700.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $684,150.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-89023) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Kavita Sinclair
+Electronic Signature Verification ID: 0X9F016E18
+Date Authorized: 2025-07-18

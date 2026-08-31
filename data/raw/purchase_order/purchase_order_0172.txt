@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-35430
+DATE OF ISSUE: July 01, 2025
+REQUIRED DELIVERY DATE: July 15, 2025
+REQUISITION ID: REQ-67746
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Starlight Media Group
+Corporate Procurement Division
+Address: 2719 Enterprise Way, Suite 554, Chicago, IL 60601
+Procurement Officer: Olivia Sterling (olivia.sterling@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Nexus Enterprise Technologies
+Commercial Sales & Fulfillment
+Address: 7198 Technology Parkway, Suite 668, Sydney, NSW 2000
+Vendor Code: VEN-1087
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Starlight Media Group Logistics Facility, 8946 Technology Parkway, Suite 133, Miami, FL 33101
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 15 | Unit Rate: $7,500.00 | Extended: $112,500.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 16 | Unit Rate: $14,500.00 | Extended: $232,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 7 | Unit Rate: $18,500.00 | Extended: $129,500.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 10 | Unit Rate: $3,200.00 | Extended: $32,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $506,000.00
+ESTIMATED TAX & SURCHARGES: $37,950.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $544,400.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-35430) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia Sterling
+Electronic Signature Verification ID: 0XCDCE8C96
+Date Authorized: 2025-07-01

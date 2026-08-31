@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Nexus Enterprise Technologies
+REPORTING PERIOD: Q2 Fiscal Year 2024 (Ended July 25, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q2 FY2024, Nexus Enterprise Technologies demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $146.01M, reflecting a 23.9% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $146.01M
+Cost of Goods Sold (COGS) & Hosting:               ($67.01M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $79.00M  (Gross Margin: 54.1%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $15.02M
+  - Sales & Marketing (S&M):                        $11.68M
+  - General & Administrative (G&A):                 $6.67M
+Total Operating Expenses:                          ($33.37M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $45.62M  (EBITDA Margin: 31.2%)
+Provision for Corporate Income Taxes:              ($8.21M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $38.01M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.75
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $62.04M
+  - Accounts Receivable (Net of Allowances):        $54.29M
+  - Short-Term Liquid Marketable Securities:        $38.78M
+Total Current Assets:                               $155.11M
+Property, Plant & Equipment, Goodwill, IP:          $255.33M
+TOTAL CONSOLIDATED ASSETS:                          $410.43M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $85.60M
+  - Long-Term Senior Secured Debt Notes:            $184.45M
+TOTAL LIABILITIES:                                  $270.05M
+TOTAL SHAREHOLDERS' EQUITY:                         $140.38M
+TOTAL LIABILITIES AND EQUITY:                       $410.43M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $40.15M. Free Cash Flow (FCF) reached $29.66M after accounting for capital expenditures of $10.49M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Marcus Al-Mansoor (marcus.al-mansoor@globaltech.org)
+Date of Filing: 2023-07-25

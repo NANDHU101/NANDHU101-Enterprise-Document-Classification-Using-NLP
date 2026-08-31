@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-39762
+INVOICE DATE: June 01, 2024
+PAYMENT DUE DATE: July 31, 2024
+PURCHASE ORDER REFERENCE: PO-REF-8193
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Pinnacle Industrial Supplies
+Billing Address: 7200 Market Street, Suite 401, Miami, FL 33101
+Tax ID / EIN: 55-9599355
+Contact: billing@pinnacleindu.com | Tel: +1-764-555-8816
+
+BILLED TO / CUSTOMER:
+OmniCorp International
+Billing Address: 763 Silicon Drive, Suite 590, Singapore, SG 018981
+Shipping Address: 1210 Wall Street, Suite 298, Boston, MA 02108
+Customer Account ID: CUST-50677
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 3 | Unit Price: $4,600.00 | Line Total: $13,800.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 7 | Unit Price: $6,800.00 | Line Total: $47,600.00
+  - Data Warehouse ETL Migration Consulting | Qty: 1 | Unit Price: $11,200.00 | Line Total: $11,200.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 4 | Unit Price: $14,500.00 | Line Total: $58,000.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 3 | Unit Price: $18,500.00 | Line Total: $55,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $186,100.00
+ESTIMATED TAX (5.00%): $9,305.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $195,755.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 599385959
+Account Number: ****-****-7333
+Swift Code / BIC: PINNUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

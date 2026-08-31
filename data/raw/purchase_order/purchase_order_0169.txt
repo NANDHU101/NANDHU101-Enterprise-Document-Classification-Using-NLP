@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-52909
+DATE OF ISSUE: May 05, 2026
+REQUIRED DELIVERY DATE: July 04, 2026
+REQUISITION ID: REQ-55123
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 4272 Technology Parkway, Suite 178, Atlanta, GA 30303
+Procurement Officer: Dmitri O'Connor (dmitri.o'connor@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Atlas Manufacturing Co.
+Commercial Sales & Fulfillment
+Address: 9712 Lexington Avenue, Suite 128, Singapore, SG 018981
+Vendor Code: VEN-4952
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 8733 Wall Street, Suite 285, Austin, TX 78701
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 16 | Unit Rate: $14,500.00 | Extended: $232,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 3 | Unit Rate: $18,500.00 | Extended: $55,500.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 17 | Unit Rate: $11,200.00 | Extended: $190,400.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 18 | Unit Rate: $1,800.00 | Extended: $32,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $510,300.00
+ESTIMATED TAX & SURCHARGES: $38,272.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $549,372.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-52909) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri O'Connor
+Electronic Signature Verification ID: 0X8A134ADA
+Date Authorized: 2026-05-05

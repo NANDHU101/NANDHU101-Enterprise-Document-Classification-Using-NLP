@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Atlas Manufacturing Co.
+REPORTING PERIOD: Q4 Fiscal Year 2023 (Ended November 23, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2023, Atlas Manufacturing Co. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $238.16M, reflecting a 12.0% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $238.16M
+Cost of Goods Sold (COGS) & Hosting:               ($116.97M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $121.19M  (Gross Margin: 50.9%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $23.48M
+  - Sales & Marketing (S&M):                        $18.27M
+  - General & Administrative (G&A):                 $10.44M
+Total Operating Expenses:                          ($52.19M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $69.00M  (EBITDA Margin: 29.0%)
+Provision for Corporate Income Taxes:              ($12.42M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $54.79M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.95
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $80.76M
+  - Accounts Receivable (Net of Allowances):        $70.66M
+  - Short-Term Liquid Marketable Securities:        $50.47M
+Total Current Assets:                               $201.90M
+Property, Plant & Equipment, Goodwill, IP:          $290.80M
+TOTAL CONSOLIDATED ASSETS:                          $492.70M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $71.95M
+  - Long-Term Senior Secured Debt Notes:            $268.29M
+TOTAL LIABILITIES:                                  $340.24M
+TOTAL SHAREHOLDERS' EQUITY:                         $152.46M
+TOTAL LIABILITIES AND EQUITY:                       $492.70M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $60.72M. Free Cash Flow (FCF) reached $44.85M after accounting for capital expenditures of $15.87M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Liam Sterling (liam.sterling@globaltech.org)
+Date of Filing: 2025-11-23

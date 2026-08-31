@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-16259
+INVOICE DATE: August 05, 2026
+PAYMENT DUE DATE: August 20, 2026
+PURCHASE ORDER REFERENCE: PO-REF-9566
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Summit Biotech Labs
+Billing Address: 5623 Silicon Drive, Suite 796, Seattle, WA 98101
+Tax ID / EIN: 95-2059841
+Contact: billing@summitbiotec.com | Tel: +1-425-555-2582
+
+BILLED TO / CUSTOMER:
+Starlight Media Group
+Billing Address: 2850 Lexington Avenue, Suite 145, Austin, TX 78701
+Shipping Address: 6910 Enterprise Way, Suite 434, San Francisco, CA 94105
+Customer Account ID: CUST-52294
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 1 | Unit Price: $6,800.00 | Line Total: $6,800.00
+  - Annual ERP Software Subscription & Support | Qty: 7 | Unit Price: $24,000.00 | Line Total: $168,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 4 | Unit Price: $4,600.00 | Line Total: $18,400.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 4 | Unit Price: $1,250.00 | Line Total: $5,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 6 | Unit Price: $9,500.00 | Line Total: $57,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $255,200.00
+ESTIMATED TAX (8.00%): $20,416.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $275,766.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 130004816
+Account Number: ****-****-1238
+Swift Code / BIC: SUMMUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

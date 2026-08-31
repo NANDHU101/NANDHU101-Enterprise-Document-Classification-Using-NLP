@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-43422
+INVOICE DATE: November 07, 2024
+PAYMENT DUE DATE: November 22, 2024
+PURCHASE ORDER REFERENCE: PO-REF-4331
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 351 Technology Parkway, Suite 294, Sydney, NSW 2000
+Tax ID / EIN: 25-9034958
+Contact: billing@omnicorpinte.com | Tel: +1-448-555-4350
+
+BILLED TO / CUSTOMER:
+Atlas Manufacturing Co.
+Billing Address: 6598 Technology Parkway, Suite 429, Los Angeles, CA 90012
+Shipping Address: 4737 Innovation Boulevard, Suite 646, Denver, CO 80202
+Customer Account ID: CUST-95029
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 5 | Unit Price: $11,200.00 | Line Total: $56,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 7 | Unit Price: $8,500.00 | Line Total: $59,500.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 10 | Unit Price: $9,500.00 | Line Total: $95,000.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 10 | Unit Price: $14,500.00 | Line Total: $145,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 1 | Unit Price: $1,250.00 | Line Total: $1,250.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $356,750.00
+ESTIMATED TAX (5.00%): $17,837.50
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $374,737.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 457517705
+Account Number: ****-****-5967
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

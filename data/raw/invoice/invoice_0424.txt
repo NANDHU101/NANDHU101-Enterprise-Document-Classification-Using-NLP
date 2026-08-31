@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-94124
+INVOICE DATE: November 23, 2026
+PAYMENT DUE DATE: December 23, 2026
+PURCHASE ORDER REFERENCE: PO-REF-7487
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Summit Biotech Labs
+Billing Address: 7942 Market Street, Suite 324, New York, NY 10001
+Tax ID / EIN: 39-3560718
+Contact: billing@summitbiotec.com | Tel: +1-340-555-9201
+
+BILLED TO / CUSTOMER:
+Vanguard Software Solutions LLC
+Billing Address: 5334 Wall Street, Suite 874, Atlanta, GA 30303
+Shipping Address: 6584 Market Street, Suite 883, Los Angeles, CA 90012
+Customer Account ID: CUST-47963
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 3 | Unit Price: $14,500.00 | Line Total: $43,500.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 2 | Unit Price: $4,600.00 | Line Total: $9,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $52,700.00
+ESTIMATED TAX (8.25%): $4,347.75
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $57,197.75
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 156353302
+Account Number: ****-****-4694
+Swift Code / BIC: SUMMUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

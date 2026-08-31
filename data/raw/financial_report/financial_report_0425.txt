@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Quantum Dynamics Corp.
+REPORTING PERIOD: Q3 Fiscal Year 2022 (Ended November 03, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2022, Quantum Dynamics Corp. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $364.15M, reflecting a 16.1% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $364.15M
+Cost of Goods Sold (COGS) & Hosting:               ($165.07M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $199.08M  (Gross Margin: 54.7%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $32.87M
+  - Sales & Marketing (S&M):                        $25.57M
+  - General & Administrative (G&A):                 $14.61M
+Total Operating Expenses:                          ($73.05M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $126.03M  (EBITDA Margin: 34.6%)
+Provision for Corporate Income Taxes:              ($22.69M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $95.80M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.30
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $107.07M
+  - Accounts Receivable (Net of Allowances):        $93.69M
+  - Short-Term Liquid Marketable Securities:        $66.92M
+Total Current Assets:                               $267.69M
+Property, Plant & Equipment, Goodwill, IP:          $447.28M
+TOTAL CONSOLIDATED ASSETS:                          $714.97M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $76.14M
+  - Long-Term Senior Secured Debt Notes:            $253.96M
+TOTAL LIABILITIES:                                  $330.10M
+TOTAL SHAREHOLDERS' EQUITY:                         $384.87M
+TOTAL LIABILITIES AND EQUITY:                       $714.97M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $110.91M. Free Cash Flow (FCF) reached $81.92M after accounting for capital expenditures of $28.99M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Elena O'Connor (elena.o'connor@solutions.io)
+Date of Filing: 2025-11-03

@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-48918
+INVOICE DATE: January 01, 2026
+PAYMENT DUE DATE: January 31, 2026
+PURCHASE ORDER REFERENCE: PO-REF-4175
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Horizon Health Systems
+Billing Address: 1620 Market Street, Suite 470, Denver, CO 80202
+Tax ID / EIN: 36-7556539
+Contact: billing@horizonhealt.com | Tel: +1-303-555-9045
+
+BILLED TO / CUSTOMER:
+Quantum Dynamics Corp.
+Billing Address: 459 Innovation Boulevard, Suite 598, San Francisco, CA 94105
+Shipping Address: 1350 Technology Parkway, Suite 529, Dallas, TX 75201
+Customer Account ID: CUST-59185
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 3 | Unit Price: $24,000.00 | Line Total: $72,000.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 1 | Unit Price: $18,500.00 | Line Total: $18,500.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 10 | Unit Price: $1,250.00 | Line Total: $12,500.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 2 | Unit Price: $6,800.00 | Line Total: $13,600.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 2 | Unit Price: $8,500.00 | Line Total: $17,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $133,600.00
+ESTIMATED TAX (10.00%): $13,360.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $146,960.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 381314639
+Account Number: ****-****-3959
+Swift Code / BIC: HORIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

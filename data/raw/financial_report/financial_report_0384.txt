@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Frontier Renewable Energies
+REPORTING PERIOD: Q4 Fiscal Year 2025 (Ended November 14, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2025, Frontier Renewable Energies demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $255.61M, reflecting a 18.4% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $255.61M
+Cost of Goods Sold (COGS) & Hosting:               ($104.23M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $151.38M  (Gross Margin: 59.2%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $34.56M
+  - Sales & Marketing (S&M):                        $26.88M
+  - General & Administrative (G&A):                 $15.36M
+Total Operating Expenses:                          ($76.79M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $74.59M  (EBITDA Margin: 29.2%)
+Provision for Corporate Income Taxes:              ($13.43M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $54.90M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.60
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $80.11M
+  - Accounts Receivable (Net of Allowances):        $70.09M
+  - Short-Term Liquid Marketable Securities:        $50.07M
+Total Current Assets:                               $200.26M
+Property, Plant & Equipment, Goodwill, IP:          $322.77M
+TOTAL CONSOLIDATED ASSETS:                          $523.04M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $90.23M
+  - Long-Term Senior Secured Debt Notes:            $182.25M
+TOTAL LIABILITIES:                                  $272.48M
+TOTAL SHAREHOLDERS' EQUITY:                         $250.56M
+TOTAL LIABILITIES AND EQUITY:                       $523.04M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $65.64M. Free Cash Flow (FCF) reached $48.49M after accounting for capital expenditures of $17.16M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Olivia Sinclair (olivia.sinclair@enterprise.com)
+Date of Filing: 2025-11-14

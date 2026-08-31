@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-57951
+DATE OF ISSUE: October 01, 2026
+REQUIRED DELIVERY DATE: November 30, 2026
+REQUISITION ID: REQ-57250
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Pinnacle Industrial Supplies
+Corporate Procurement Division
+Address: 4030 Innovation Boulevard, Suite 677, Boston, MA 02108
+Procurement Officer: Fatima Sterling (fatima.sterling@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Nexus Enterprise Technologies
+Commercial Sales & Fulfillment
+Address: 7836 Silicon Drive, Suite 502, Chicago, IL 60601
+Vendor Code: VEN-7335
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Pinnacle Industrial Supplies Logistics Facility, 9842 Silicon Drive, Suite 491, Los Angeles, CA 90012
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 17 | Unit Rate: $11,200.00 | Extended: $190,400.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 12 | Unit Rate: $4,600.00 | Extended: $55,200.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 16 | Unit Rate: $1,800.00 | Extended: $28,800.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 14 | Unit Rate: $24,000.00 | Extended: $336,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $610,400.00
+ESTIMATED TAX & SURCHARGES: $45,780.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $656,980.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-57951) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Fatima Sterling
+Electronic Signature Verification ID: 0XDE908EE8
+Date Authorized: 2026-10-01

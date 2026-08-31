@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: BlueStone Capital Partners
+REPORTING PERIOD: Q2 Fiscal Year 2025 (Ended April 19, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q2 FY2025, BlueStone Capital Partners demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $313.88M, reflecting a 20.2% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $313.88M
+Cost of Goods Sold (COGS) & Hosting:               ($159.29M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $154.59M  (Gross Margin: 49.3%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $31.29M
+  - Sales & Marketing (S&M):                        $24.34M
+  - General & Administrative (G&A):                 $13.91M
+Total Operating Expenses:                          ($69.53M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $85.06M  (EBITDA Margin: 27.1%)
+Provision for Corporate Income Taxes:              ($15.31M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $62.35M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.72
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $65.90M
+  - Accounts Receivable (Net of Allowances):        $57.66M
+  - Short-Term Liquid Marketable Securities:        $41.19M
+Total Current Assets:                               $164.75M
+Property, Plant & Equipment, Goodwill, IP:          $495.96M
+TOTAL CONSOLIDATED ASSETS:                          $660.71M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $76.40M
+  - Long-Term Senior Secured Debt Notes:            $200.91M
+TOTAL LIABILITIES:                                  $277.31M
+TOTAL SHAREHOLDERS' EQUITY:                         $383.39M
+TOTAL LIABILITIES AND EQUITY:                       $660.71M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $74.85M. Free Cash Flow (FCF) reached $55.29M after accounting for capital expenditures of $19.56M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Liam Sterling (liam.sterling@globaltech.org)
+Date of Filing: 2026-04-19

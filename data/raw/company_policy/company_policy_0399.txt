@@ -1,0 +1,35 @@
+CRESTLINE RETAIL DISTRIBUTION — OFFICIAL CORPORATE POLICY
+================================================================================
+POLICY TITLE: TRAVEL, ENTERTAINMENT, AND CORPORATE EXPENSE REIMBURSEMENT POLICY
+POLICY REFERENCE NUMBER: POL-CORP-653-V1.0
+GOVERNING DEPARTMENT: Finance & Internal Audit
+EFFECTIVE DATE: May 21, 2024
+MANDATORY ANNUAL REVIEW DATE: May 21, 2025
+TARGET SCOPE & APPLICABILITY: All staff incurring authorized travel and business expenditures
+
+1. PURPOSE AND INTENT
+This policy establishes mandatory operational guidelines, compliance standards, and ethical boundaries for Crestline Retail Distribution. The primary objective is to safeguard organizational assets, maintain data integrity, protect stakeholder confidentiality, and comply with all applicable statutory regulations.
+
+2. POLICY STATEMENTS & OBLIGATIONS
+2.1 System Access and Authentication:
+All staff members must utilize corporate Multi-Factor Authentication (MFA) and approved single sign-on credentials. Passwords must meet minimum complexity guidelines and must not be shared or stored in plaintext.
+
+2.2 Data Handling and Confidentiality:
+Enterprise data classified as 'Confidential' or 'Restricted' must be stored strictly within encrypted storage repositories and shared only via authorized access channels. Storing company confidential information on personal unsecured hardware is strictly forbidden.
+
+2.3 Professional Conduct and Integrity:
+Employees are expected to execute their responsibilities with utmost transparency, objectivity, and compliance with anti-bribery regulations, fair labor practices, and non-discrimination mandates.
+
+3. EXCEPTION HANDLING PROCESS
+Exceptions to this policy require written submission to the Finance & Internal Audit with documented risk mitigation rationale. All approved waivers shall be logged and expire after 180 days unless re-certified.
+
+4. COMPLIANCE AUDITING AND ENFORCEMENT
+Internal Audit and Compliance shall perform periodic random audits to evaluate adherence. Non-compliance with the directives of this policy constitutes a serious violation and may result in disciplinary action up to and including termination of employment and legal prosecution.
+
+5. INCIDENT REPORTING & WHISTLEBLOWER PROTECTION
+Any observed or suspected violation of this policy should be reported promptly to compliance@crestliner.org or through the anonymous enterprise hotline at 1-800-555-ETHICS. Retaliation against whistleblowers is strictly prohibited.
+
+DOCUMENT APPROVAL AND CONTROL:
+Authorized By: Marcus Nakamura
+Title: Vice President of Finance
+Signature Verification: APPROVED_V742

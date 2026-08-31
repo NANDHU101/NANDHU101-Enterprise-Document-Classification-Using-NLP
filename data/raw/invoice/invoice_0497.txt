@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-65839
+INVOICE DATE: January 09, 2026
+PAYMENT DUE DATE: February 08, 2026
+PURCHASE ORDER REFERENCE: PO-REF-4795
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Optima Communications Inc.
+Billing Address: 8174 Silicon Drive, Suite 702, London, UK EC1A 1BB
+Tax ID / EIN: 79-8192211
+Contact: billing@optimacommun.com | Tel: +1-612-555-2949
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 7531 Innovation Boulevard, Suite 162, London, UK EC1A 1BB
+Shipping Address: 6697 Silicon Drive, Suite 341, Denver, CO 80202
+Customer Account ID: CUST-63095
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 9 | Unit Price: $9,500.00 | Line Total: $85,500.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 6 | Unit Price: $3,200.00 | Line Total: $19,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $104,700.00
+ESTIMATED TAX (10.00%): $10,470.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $115,170.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 893264863
+Account Number: ****-****-1375
+Swift Code / BIC: OPTIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

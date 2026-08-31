@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-11111
+INVOICE DATE: August 01, 2024
+PAYMENT DUE DATE: September 30, 2024
+PURCHASE ORDER REFERENCE: PO-REF-6843
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Synergy Global Trading Ltd.
+Billing Address: 4853 Technology Parkway, Suite 798, Austin, TX 78701
+Tax ID / EIN: 69-2321253
+Contact: billing@synergygloba.com | Tel: +1-840-555-2528
+
+BILLED TO / CUSTOMER:
+Nexus Enterprise Technologies
+Billing Address: 3894 Technology Parkway, Suite 797, Toronto, ON M5H 2N2
+Shipping Address: 2407 Silicon Drive, Suite 264, London, UK EC1A 1BB
+Customer Account ID: CUST-75748
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 3 | Unit Price: $11,200.00 | Line Total: $33,600.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 2 | Unit Price: $1,800.00 | Line Total: $3,600.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 6 | Unit Price: $6,800.00 | Line Total: $40,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $78,000.00
+ESTIMATED TAX (10.00%): $7,800.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $85,800.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 612124417
+Account Number: ****-****-1612
+Swift Code / BIC: SYNEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

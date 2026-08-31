@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: OmniCorp International
+REPORTING PERIOD: Q1 Fiscal Year 2022 (Ended February 14, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2022, OmniCorp International demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $151.14M, reflecting a 15.4% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $151.14M
+Cost of Goods Sold (COGS) & Hosting:               ($65.47M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $85.67M  (Gross Margin: 56.7%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $20.99M
+  - Sales & Marketing (S&M):                        $16.32M
+  - General & Administrative (G&A):                 $9.33M
+Total Operating Expenses:                          ($46.64M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $39.03M  (EBITDA Margin: 25.8%)
+Provision for Corporate Income Taxes:              ($7.03M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $29.05M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.82
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $108.07M
+  - Accounts Receivable (Net of Allowances):        $94.56M
+  - Short-Term Liquid Marketable Securities:        $67.54M
+Total Current Assets:                               $270.18M
+Property, Plant & Equipment, Goodwill, IP:          $421.48M
+TOTAL CONSOLIDATED ASSETS:                          $691.66M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $41.36M
+  - Long-Term Senior Secured Debt Notes:            $220.64M
+TOTAL LIABILITIES:                                  $262.00M
+TOTAL SHAREHOLDERS' EQUITY:                         $429.66M
+TOTAL LIABILITIES AND EQUITY:                       $691.66M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $34.35M. Free Cash Flow (FCF) reached $25.37M after accounting for capital expenditures of $8.98M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Liam Chen (liam.chen@globaltech.org)
+Date of Filing: 2026-02-14

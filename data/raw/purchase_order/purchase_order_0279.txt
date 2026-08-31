@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-34093
+DATE OF ISSUE: November 14, 2026
+REQUIRED DELIVERY DATE: November 28, 2026
+REQUISITION ID: REQ-99718
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+OmniCorp International
+Corporate Procurement Division
+Address: 4044 Enterprise Way, Suite 515, Austin, TX 78701
+Procurement Officer: Rachel Chen (rachel.chen@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Trident Maritime Logistics
+Commercial Sales & Fulfillment
+Address: 6366 Enterprise Way, Suite 586, Seattle, WA 98101
+Vendor Code: VEN-1081
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: OmniCorp International Logistics Facility, 6591 Technology Parkway, Suite 463, Austin, TX 78701
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 2 | Unit Rate: $24,000.00 | Extended: $48,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 11 | Unit Rate: $3,200.00 | Extended: $35,200.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 4 | Unit Rate: $7,500.00 | Extended: $30,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 15 | Unit Rate: $18,500.00 | Extended: $277,500.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 16 | Unit Rate: $9,500.00 | Extended: $152,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $542,700.00
+ESTIMATED TAX & SURCHARGES: $40,702.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $584,202.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-34093) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Rachel Chen
+Electronic Signature Verification ID: 0XD063E4ED
+Date Authorized: 2026-11-14

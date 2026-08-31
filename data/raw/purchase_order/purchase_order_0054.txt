@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-10378
+DATE OF ISSUE: March 29, 2026
+REQUIRED DELIVERY DATE: April 19, 2026
+REQUISITION ID: REQ-63740
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Atlas Manufacturing Co.
+Corporate Procurement Division
+Address: 4607 Market Street, Suite 275, Denver, CO 80202
+Procurement Officer: David Gupta (david.gupta@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Summit Biotech Labs
+Commercial Sales & Fulfillment
+Address: 3561 Silicon Drive, Suite 385, Austin, TX 78701
+Vendor Code: VEN-8700
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Atlas Manufacturing Co. Logistics Facility, 3010 Enterprise Way, Suite 673, Austin, TX 78701
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 2 | Unit Rate: $6,800.00 | Extended: $13,600.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 3 | Unit Rate: $7,500.00 | Extended: $22,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $36,100.00
+ESTIMATED TAX & SURCHARGES: $2,707.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $39,057.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-10378) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: David Gupta
+Electronic Signature Verification ID: 0XAC6C3C4E
+Date Authorized: 2026-03-29

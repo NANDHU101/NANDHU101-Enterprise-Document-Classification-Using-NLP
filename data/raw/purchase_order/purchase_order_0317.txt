@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-64490
+DATE OF ISSUE: July 22, 2025
+REQUIRED DELIVERY DATE: August 12, 2025
+REQUISITION ID: REQ-77331
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Horizon Health Systems
+Corporate Procurement Division
+Address: 4319 Enterprise Way, Suite 623, San Francisco, CA 94105
+Procurement Officer: Amina Moretti (amina.moretti@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Crestline Retail Distribution
+Commercial Sales & Fulfillment
+Address: 7342 Innovation Boulevard, Suite 114, Austin, TX 78701
+Vendor Code: VEN-1970
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Horizon Health Systems Logistics Facility, 7045 Enterprise Way, Suite 185, Seattle, WA 98101
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 13 | Unit Rate: $8,500.00 | Extended: $110,500.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 15 | Unit Rate: $3,200.00 | Extended: $48,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 7 | Unit Rate: $6,800.00 | Extended: $47,600.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 15 | Unit Rate: $11,200.00 | Extended: $168,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 10 | Unit Rate: $4,600.00 | Extended: $46,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $420,100.00
+ESTIMATED TAX & SURCHARGES: $31,507.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $451,857.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-64490) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Amina Moretti
+Electronic Signature Verification ID: 0XAA7F7500
+Date Authorized: 2025-07-22

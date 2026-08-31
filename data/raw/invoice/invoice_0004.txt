@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-16175
+INVOICE DATE: November 10, 2023
+PAYMENT DUE DATE: December 10, 2023
+PURCHASE ORDER REFERENCE: PO-REF-2796
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Paramount Financial Advisors
+Billing Address: 153 Lexington Avenue, Suite 836, Sydney, NSW 2000
+Tax ID / EIN: 43-9398441
+Contact: billing@paramountfin.com | Tel: +1-980-555-3927
+
+BILLED TO / CUSTOMER:
+AeroTech Aerospace Industries
+Billing Address: 8417 Market Street, Suite 740, Singapore, SG 018981
+Shipping Address: 4989 Silicon Drive, Suite 619, Dallas, TX 75201
+Customer Account ID: CUST-89818
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 9 | Unit Price: $7,500.00 | Line Total: $67,500.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 5 | Unit Price: $8,500.00 | Line Total: $42,500.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 9 | Unit Price: $1,800.00 | Line Total: $16,200.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 1 | Unit Price: $6,800.00 | Line Total: $6,800.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 2 | Unit Price: $4,600.00 | Line Total: $9,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $142,200.00
+ESTIMATED TAX (8.25%): $11,731.50
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $154,281.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 269820594
+Account Number: ****-****-8433
+Swift Code / BIC: PARAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-32577
+DATE OF ISSUE: July 25, 2024
+REQUIRED DELIVERY DATE: August 24, 2024
+REQUISITION ID: REQ-12040
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Nexus Enterprise Technologies
+Corporate Procurement Division
+Address: 5351 Technology Parkway, Suite 710, Dallas, TX 75201
+Procurement Officer: Liam Gupta (liam.gupta@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Trident Maritime Logistics
+Commercial Sales & Fulfillment
+Address: 2120 Technology Parkway, Suite 567, Los Angeles, CA 90012
+Vendor Code: VEN-9230
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Nexus Enterprise Technologies Logistics Facility, 8496 Lexington Avenue, Suite 651, Chicago, IL 60601
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 19 | Unit Rate: $1,800.00 | Extended: $34,200.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 13 | Unit Rate: $1,250.00 | Extended: $16,250.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 4 | Unit Rate: $9,500.00 | Extended: $38,000.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 17 | Unit Rate: $14,500.00 | Extended: $246,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $334,950.00
+ESTIMATED TAX & SURCHARGES: $25,121.25
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $360,871.25
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-32577) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Liam Gupta
+Electronic Signature Verification ID: 0XCC3F512E
+Date Authorized: 2024-07-25

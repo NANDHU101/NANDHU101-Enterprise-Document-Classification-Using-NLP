@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-93681
+INVOICE DATE: August 16, 2023
+PAYMENT DUE DATE: September 30, 2023
+PURCHASE ORDER REFERENCE: PO-REF-7489
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Starlight Media Group
+Billing Address: 132 Innovation Boulevard, Suite 789, Dallas, TX 75201
+Tax ID / EIN: 93-1870113
+Contact: billing@starlightmed.com | Tel: +1-530-555-8086
+
+BILLED TO / CUSTOMER:
+Apex Global Logistics Inc.
+Billing Address: 6766 Wall Street, Suite 796, San Francisco, CA 94105
+Shipping Address: 8591 Innovation Boulevard, Suite 470, Denver, CO 80202
+Customer Account ID: CUST-77797
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 10 | Unit Price: $3,200.00 | Line Total: $32,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 3 | Unit Price: $9,500.00 | Line Total: $28,500.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 2 | Unit Price: $14,500.00 | Line Total: $29,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 3 | Unit Price: $6,800.00 | Line Total: $20,400.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 5 | Unit Price: $8,500.00 | Line Total: $42,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $152,400.00
+ESTIMATED TAX (8.00%): $12,192.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $164,942.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 830874965
+Account Number: ****-****-8437
+Swift Code / BIC: STARUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

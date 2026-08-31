@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Crestline Retail Distribution
+REPORTING PERIOD: Q4 Fiscal Year 2025 (Ended December 06, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2025, Crestline Retail Distribution demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $329.85M, reflecting a 11.9% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $329.85M
+Cost of Goods Sold (COGS) & Hosting:               ($169.49M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $160.36M  (Gross Margin: 48.6%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $38.30M
+  - Sales & Marketing (S&M):                        $29.79M
+  - General & Administrative (G&A):                 $17.02M
+Total Operating Expenses:                          ($85.10M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $75.26M  (EBITDA Margin: 22.8%)
+Provision for Corporate Income Taxes:              ($13.55M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $58.91M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.10
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $101.91M
+  - Accounts Receivable (Net of Allowances):        $89.17M
+  - Short-Term Liquid Marketable Securities:        $63.69M
+Total Current Assets:                               $254.77M
+Property, Plant & Equipment, Goodwill, IP:          $446.28M
+TOTAL CONSOLIDATED ASSETS:                          $701.05M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $64.39M
+  - Long-Term Senior Secured Debt Notes:            $258.46M
+TOTAL LIABILITIES:                                  $322.86M
+TOTAL SHAREHOLDERS' EQUITY:                         $378.19M
+TOTAL LIABILITIES AND EQUITY:                       $701.05M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $66.23M. Free Cash Flow (FCF) reached $48.92M after accounting for capital expenditures of $17.31M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Lucas Patel (lucas.patel@globaltech.org)
+Date of Filing: 2026-12-06

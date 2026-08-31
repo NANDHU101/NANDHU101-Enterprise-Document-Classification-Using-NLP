@@ -1,0 +1,43 @@
+CURRICULUM VITAE / RESUME
+================================================================================
+OLIVIA CHEN
+Boston, MA | Phone: +1 (837) 655-8510 | Email: olivia.chen@globaltech.org
+LinkedIn: linkedin.com/in/olivia-chen-507 | GitHub: github.com/oliviachen | Portfolio: oliviachendev.io
+
+PROFESSIONAL SUMMARY:
+Results-driven Principal Full Stack Cloud Developer with over 6 years of experience architecting large-scale distributed systems, machine learning pipelines, and cloud-native infrastructure. Proven track record of optimizing system throughput, reducing latency, and delivering multi-million-dollar software initiatives.
+
+CORE TECHNICAL COMPETENCIES:
+* Languages & Frameworks: React, FastAPI, Kubernetes, System Design, AWS, Git, SQL, Stakeholder Communication, Agile Leadership, Cross-functional Coordination
+* Tools & Infrastructure: Docker, Kubernetes, Terraform, Helm, Prometheus, Grafana, PostgreSQL, Redis, Apache Kafka
+* Methodologies: Agile/Scrum, Test-Driven Development (TDD), CI/CD, MLOps, Zero-Trust Architecture
+
+PROFESSIONAL WORK EXPERIENCE:
+
+Vanguard Software Solutions LLC — Boston, MA
+Position: Lead / Staff Principal Full Stack Cloud Developer (2021 – Present)
+- Architected enterprise-grade microservices handling 20M daily requests with 99.99% uptime.
+- Spearheaded the design and deployment of automated end-to-end NLP and data processing pipelines, reducing operational latency by 35%.
+- Mentored a cross-functional engineering team of 10 developers and championed best practices in code quality and automated testing.
+- Partnered with executive leadership to define technical roadmaps, quarterly OKRs, and system scalability goals.
+
+Pinnacle Industrial Supplies — Remote / Hybrid
+Position: Senior Software / Data Engineer (2020 – 2021)
+- Built high-throughput ETL data streaming pipelines utilizing Apache Spark, Kafka, and Python to ingest 5TB+ daily telemetry.
+- Implemented automated monitoring, alerting, and automated rollback strategies using Prometheus and Kubernetes.
+- Improved database indexing and caching layers, cutting average API response times from 450ms to 65ms.
+
+BlueStone Capital Partners — Boston, MA
+Position: Software Engineer (2018 – 2020)
+- Developed customer-facing REST APIs and reactive web interfaces using modern frameworks.
+- Authored comprehensive unit and integration test suites, increasing code coverage from 62% to 94%.
+
+EDUCATION:
+- Juris Doctor (JD) in Corporate Law & Intellectual Property | National University of Singapore (Class of 2018)
+- Bachelor of Science in Computer Science | Columbia University (Class of 2015)
+
+CERTIFICATIONS & HONORS:
+- AWS Certified Solutions Architect – Professional (SAP-C02)
+- Certified Kubernetes Administrator (CKA) - Cloud Native Computing Foundation
+- First Place Winner: Enterprise Hackathon 2021
+- Published Co-author: "Scalable Text Classification for Enterprise Document Pipelines"

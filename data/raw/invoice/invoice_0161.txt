@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-67917
+INVOICE DATE: May 16, 2026
+PAYMENT DUE DATE: May 31, 2026
+PURCHASE ORDER REFERENCE: PO-REF-2300
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+AeroTech Aerospace Industries
+Billing Address: 9571 Silicon Drive, Suite 405, Miami, FL 33101
+Tax ID / EIN: 52-2471406
+Contact: billing@aerotechaero.com | Tel: +1-250-555-2784
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 6931 Technology Parkway, Suite 788, Austin, TX 78701
+Shipping Address: 4759 Enterprise Way, Suite 808, Dallas, TX 75201
+Customer Account ID: CUST-87983
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 9 | Unit Price: $9,500.00 | Line Total: $85,500.00
+  - Annual ERP Software Subscription & Support | Qty: 4 | Unit Price: $24,000.00 | Line Total: $96,000.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 1 | Unit Price: $7,500.00 | Line Total: $7,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $189,000.00
+ESTIMATED TAX (8.00%): $15,120.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $204,270.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 256094585
+Account Number: ****-****-1531
+Swift Code / BIC: AEROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

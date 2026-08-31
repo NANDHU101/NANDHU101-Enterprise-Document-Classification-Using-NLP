@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-57852
+INVOICE DATE: February 09, 2025
+PAYMENT DUE DATE: March 11, 2025
+PURCHASE ORDER REFERENCE: PO-REF-1036
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Paramount Financial Advisors
+Billing Address: 343 Silicon Drive, Suite 652, Boston, MA 02108
+Tax ID / EIN: 67-2759945
+Contact: billing@paramountfin.com | Tel: +1-903-555-5340
+
+BILLED TO / CUSTOMER:
+OmniCorp International
+Billing Address: 6734 Enterprise Way, Suite 850, Austin, TX 78701
+Shipping Address: 1293 Enterprise Way, Suite 888, Dallas, TX 75201
+Customer Account ID: CUST-32834
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - AI Model Fine-tuning & Production Deployment | Qty: 3 | Unit Price: $18,500.00 | Line Total: $55,500.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 4 | Unit Price: $3,200.00 | Line Total: $12,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $68,300.00
+ESTIMATED TAX (8.25%): $5,634.75
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $74,284.75
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 828799173
+Account Number: ****-****-6997
+Swift Code / BIC: PARAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

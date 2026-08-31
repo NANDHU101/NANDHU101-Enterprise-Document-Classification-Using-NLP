@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-17724
+INVOICE DATE: May 31, 2024
+PAYMENT DUE DATE: July 30, 2024
+PURCHASE ORDER REFERENCE: PO-REF-9084
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+AeroTech Aerospace Industries
+Billing Address: 5372 Innovation Boulevard, Suite 594, London, UK EC1A 1BB
+Tax ID / EIN: 75-2366240
+Contact: billing@aerotechaero.com | Tel: +1-307-555-7974
+
+BILLED TO / CUSTOMER:
+Summit Biotech Labs
+Billing Address: 1369 Innovation Boulevard, Suite 875, Austin, TX 78701
+Shipping Address: 323 Technology Parkway, Suite 866, Los Angeles, CA 90012
+Customer Account ID: CUST-25922
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 6 | Unit Price: $6,800.00 | Line Total: $40,800.00
+  - Data Warehouse ETL Migration Consulting | Qty: 10 | Unit Price: $11,200.00 | Line Total: $112,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 10 | Unit Price: $3,200.00 | Line Total: $32,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 7 | Unit Price: $1,250.00 | Line Total: $8,750.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $193,550.00
+ESTIMATED TAX (5.00%): $9,677.50
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $203,577.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 436098559
+Account Number: ****-****-4862
+Swift Code / BIC: AEROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

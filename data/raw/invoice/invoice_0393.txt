@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-85448
+INVOICE DATE: August 29, 2023
+PAYMENT DUE DATE: September 28, 2023
+PURCHASE ORDER REFERENCE: PO-REF-2555
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Vanguard Software Solutions LLC
+Billing Address: 495 Lexington Avenue, Suite 201, Boston, MA 02108
+Tax ID / EIN: 47-7914627
+Contact: billing@vanguardsoft.com | Tel: +1-229-555-8481
+
+BILLED TO / CUSTOMER:
+OmniCorp International
+Billing Address: 4253 Wall Street, Suite 799, Singapore, SG 018981
+Shipping Address: 5736 Wall Street, Suite 383, Seattle, WA 98101
+Customer Account ID: CUST-68459
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 7 | Unit Price: $7,500.00 | Line Total: $52,500.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 1 | Unit Price: $18,500.00 | Line Total: $18,500.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 6 | Unit Price: $6,800.00 | Line Total: $40,800.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 8 | Unit Price: $1,800.00 | Line Total: $14,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $126,200.00
+ESTIMATED TAX (10.00%): $12,620.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $138,820.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 331970687
+Account Number: ****-****-3961
+Swift Code / BIC: VANGUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

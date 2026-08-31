@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-47261
+INVOICE DATE: March 18, 2025
+PAYMENT DUE DATE: May 02, 2025
+PURCHASE ORDER REFERENCE: PO-REF-2998
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+BlueStone Capital Partners
+Billing Address: 7523 Wall Street, Suite 851, London, UK EC1A 1BB
+Tax ID / EIN: 82-3169632
+Contact: billing@bluestonecap.com | Tel: +1-416-555-1797
+
+BILLED TO / CUSTOMER:
+Frontier Renewable Energies
+Billing Address: 4735 Wall Street, Suite 156, Toronto, ON M5H 2N2
+Shipping Address: 1258 Enterprise Way, Suite 490, Miami, FL 33101
+Customer Account ID: CUST-22130
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 1 | Unit Price: $11,200.00 | Line Total: $11,200.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 2 | Unit Price: $3,200.00 | Line Total: $6,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $17,600.00
+ESTIMATED TAX (10.00%): $1,760.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $19,860.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 453719460
+Account Number: ****-****-1718
+Swift Code / BIC: BLUEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

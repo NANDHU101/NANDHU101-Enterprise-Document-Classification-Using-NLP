@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-10046
+INVOICE DATE: May 29, 2024
+PAYMENT DUE DATE: July 13, 2024
+PURCHASE ORDER REFERENCE: PO-REF-2226
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Synergy Global Trading Ltd.
+Billing Address: 6965 Innovation Boulevard, Suite 298, Miami, FL 33101
+Tax ID / EIN: 41-6878859
+Contact: billing@synergygloba.com | Tel: +1-272-555-4707
+
+BILLED TO / CUSTOMER:
+OmniCorp International
+Billing Address: 4625 Technology Parkway, Suite 511, Sydney, NSW 2000
+Shipping Address: 2122 Lexington Avenue, Suite 699, London, UK EC1A 1BB
+Customer Account ID: CUST-98121
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 2 | Unit Price: $6,800.00 | Line Total: $13,600.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 1 | Unit Price: $7,500.00 | Line Total: $7,500.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 7 | Unit Price: $18,500.00 | Line Total: $129,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $150,600.00
+ESTIMATED TAX (8.00%): $12,048.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $162,798.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 520088892
+Account Number: ****-****-3612
+Swift Code / BIC: SYNEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

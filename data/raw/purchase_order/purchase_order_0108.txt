@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-50054
+DATE OF ISSUE: October 01, 2023
+REQUIRED DELIVERY DATE: October 15, 2023
+REQUISITION ID: REQ-88091
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Vanguard Software Solutions LLC
+Corporate Procurement Division
+Address: 7232 Lexington Avenue, Suite 322, Austin, TX 78701
+Procurement Officer: Elena Johansson (elena.johansson@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Atlas Manufacturing Co.
+Commercial Sales & Fulfillment
+Address: 4952 Lexington Avenue, Suite 214, Austin, TX 78701
+Vendor Code: VEN-3308
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Vanguard Software Solutions LLC Logistics Facility, 7245 Silicon Drive, Suite 283, Austin, TX 78701
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 12 | Unit Rate: $4,600.00 | Extended: $55,200.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 18 | Unit Rate: $18,500.00 | Extended: $333,000.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 12 | Unit Rate: $9,500.00 | Extended: $114,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 14 | Unit Rate: $6,800.00 | Extended: $95,200.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 14 | Unit Rate: $14,500.00 | Extended: $203,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $800,400.00
+ESTIMATED TAX & SURCHARGES: $60,030.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $860,880.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-50054) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Elena Johansson
+Electronic Signature Verification ID: 0X2339FF4A
+Date Authorized: 2023-10-01

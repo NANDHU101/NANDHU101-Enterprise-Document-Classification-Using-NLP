@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-98291
+INVOICE DATE: August 31, 2023
+PAYMENT DUE DATE: September 30, 2023
+PURCHASE ORDER REFERENCE: PO-REF-9096
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Paramount Financial Advisors
+Billing Address: 6793 Silicon Drive, Suite 129, Austin, TX 78701
+Tax ID / EIN: 47-5392266
+Contact: billing@paramountfin.com | Tel: +1-441-555-8388
+
+BILLED TO / CUSTOMER:
+Atlas Manufacturing Co.
+Billing Address: 4168 Wall Street, Suite 800, Miami, FL 33101
+Shipping Address: 7606 Market Street, Suite 580, New York, NY 10001
+Customer Account ID: CUST-27459
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 8 | Unit Price: $14,500.00 | Line Total: $116,000.00
+  - Annual ERP Software Subscription & Support | Qty: 7 | Unit Price: $24,000.00 | Line Total: $168,000.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 3 | Unit Price: $18,500.00 | Line Total: $55,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $339,500.00
+ESTIMATED TAX (10.00%): $33,950.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $373,600.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 549179485
+Account Number: ****-****-3955
+Swift Code / BIC: PARAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-85637
+INVOICE DATE: November 24, 2026
+PAYMENT DUE DATE: January 08, 2027
+PURCHASE ORDER REFERENCE: PO-REF-9035
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Summit Biotech Labs
+Billing Address: 9795 Wall Street, Suite 231, Chicago, IL 60601
+Tax ID / EIN: 89-8080237
+Contact: billing@summitbiotec.com | Tel: +1-276-555-5177
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 4370 Innovation Boulevard, Suite 267, Dallas, TX 75201
+Shipping Address: 6654 Innovation Boulevard, Suite 360, San Francisco, CA 94105
+Customer Account ID: CUST-98673
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 2 | Unit Price: $7,500.00 | Line Total: $15,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 1 | Unit Price: $9,500.00 | Line Total: $9,500.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 4 | Unit Price: $18,500.00 | Line Total: $74,000.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 1 | Unit Price: $14,500.00 | Line Total: $14,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $113,000.00
+ESTIMATED TAX (8.00%): $9,040.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $122,190.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 746547614
+Account Number: ****-****-4539
+Swift Code / BIC: SUMMUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

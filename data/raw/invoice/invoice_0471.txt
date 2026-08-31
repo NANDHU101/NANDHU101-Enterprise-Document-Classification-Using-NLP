@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-10191
+INVOICE DATE: February 01, 2024
+PAYMENT DUE DATE: March 02, 2024
+PURCHASE ORDER REFERENCE: PO-REF-8881
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Atlas Manufacturing Co.
+Billing Address: 3315 Technology Parkway, Suite 146, Boston, MA 02108
+Tax ID / EIN: 53-6987463
+Contact: billing@atlasmanufac.com | Tel: +1-682-555-4951
+
+BILLED TO / CUSTOMER:
+Optima Communications Inc.
+Billing Address: 8824 Wall Street, Suite 333, Denver, CO 80202
+Shipping Address: 7158 Enterprise Way, Suite 806, New York, NY 10001
+Customer Account ID: CUST-19996
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 7 | Unit Price: $6,800.00 | Line Total: $47,600.00
+  - Annual ERP Software Subscription & Support | Qty: 5 | Unit Price: $24,000.00 | Line Total: $120,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $167,600.00
+ESTIMATED TAX (8.25%): $13,827.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $181,577.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 507937618
+Account Number: ****-****-8730
+Swift Code / BIC: ATLAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

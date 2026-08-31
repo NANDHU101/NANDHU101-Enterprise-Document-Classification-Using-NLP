@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Optima Communications Inc.
+REPORTING PERIOD: Q3 Fiscal Year 2024 (Ended May 11, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2024, Optima Communications Inc. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $112.28M, reflecting a 20.9% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $112.28M
+Cost of Goods Sold (COGS) & Hosting:               ($54.33M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $57.94M  (Gross Margin: 51.6%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $12.53M
+  - Sales & Marketing (S&M):                        $9.74M
+  - General & Administrative (G&A):                 $5.57M
+Total Operating Expenses:                          ($27.84M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $30.11M  (EBITDA Margin: 26.8%)
+Provision for Corporate Income Taxes:              ($5.42M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $21.56M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.42
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $56.01M
+  - Accounts Receivable (Net of Allowances):        $49.01M
+  - Short-Term Liquid Marketable Securities:        $35.00M
+Total Current Assets:                               $140.02M
+Property, Plant & Equipment, Goodwill, IP:          $276.17M
+TOTAL CONSOLIDATED ASSETS:                          $416.19M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $67.86M
+  - Long-Term Senior Secured Debt Notes:            $272.02M
+TOTAL LIABILITIES:                                  $339.88M
+TOTAL SHAREHOLDERS' EQUITY:                         $76.30M
+TOTAL LIABILITIES AND EQUITY:                       $416.19M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $26.49M. Free Cash Flow (FCF) reached $19.57M after accounting for capital expenditures of $6.92M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Mei Al-Mansoor (mei.al-mansoor@corporation.net)
+Date of Filing: 2025-05-11

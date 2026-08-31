@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-62756
+DATE OF ISSUE: May 06, 2026
+REQUIRED DELIVERY DATE: May 20, 2026
+REQUISITION ID: REQ-84244
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Trident Maritime Logistics
+Corporate Procurement Division
+Address: 900 Lexington Avenue, Suite 467, Chicago, IL 60601
+Procurement Officer: Olivia Novak (olivia.novak@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Quantum Dynamics Corp.
+Commercial Sales & Fulfillment
+Address: 2610 Enterprise Way, Suite 656, Miami, FL 33101
+Vendor Code: VEN-8031
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Trident Maritime Logistics Logistics Facility, 342 Innovation Boulevard, Suite 845, San Francisco, CA 94105
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 2 | Unit Rate: $4,600.00 | Extended: $9,200.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 19 | Unit Rate: $11,200.00 | Extended: $212,800.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 10 | Unit Rate: $7,500.00 | Extended: $75,000.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 7 | Unit Rate: $24,000.00 | Extended: $168,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $465,000.00
+ESTIMATED TAX & SURCHARGES: $34,875.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $500,675.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-62756) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia Novak
+Electronic Signature Verification ID: 0X1C689763
+Date Authorized: 2026-05-06

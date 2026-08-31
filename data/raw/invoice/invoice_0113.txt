@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-30892
+INVOICE DATE: May 02, 2025
+PAYMENT DUE DATE: July 01, 2025
+PURCHASE ORDER REFERENCE: PO-REF-2699
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+BlueStone Capital Partners
+Billing Address: 9547 Lexington Avenue, Suite 329, Miami, FL 33101
+Tax ID / EIN: 95-6675742
+Contact: billing@bluestonecap.com | Tel: +1-731-555-9570
+
+BILLED TO / CUSTOMER:
+Horizon Health Systems
+Billing Address: 1660 Innovation Boulevard, Suite 844, Dallas, TX 75201
+Shipping Address: 4172 Innovation Boulevard, Suite 779, Boston, MA 02108
+Customer Account ID: CUST-98643
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 3 | Unit Price: $3,200.00 | Line Total: $9,600.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 8 | Unit Price: $7,500.00 | Line Total: $60,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 8 | Unit Price: $1,800.00 | Line Total: $14,400.00
+  - Data Warehouse ETL Migration Consulting | Qty: 2 | Unit Price: $11,200.00 | Line Total: $22,400.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 7 | Unit Price: $1,250.00 | Line Total: $8,750.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $115,150.00
+ESTIMATED TAX (10.00%): $11,515.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $126,665.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 113271672
+Account Number: ****-****-9598
+Swift Code / BIC: BLUEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

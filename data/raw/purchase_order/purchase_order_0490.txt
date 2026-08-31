@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-55212
+DATE OF ISSUE: April 29, 2023
+REQUIRED DELIVERY DATE: June 28, 2023
+REQUISITION ID: REQ-96787
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Paramount Financial Advisors
+Corporate Procurement Division
+Address: 8250 Lexington Avenue, Suite 845, Los Angeles, CA 90012
+Procurement Officer: Rachel Gupta (rachel.gupta@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+AeroTech Aerospace Industries
+Commercial Sales & Fulfillment
+Address: 1358 Market Street, Suite 787, Dallas, TX 75201
+Vendor Code: VEN-1898
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Paramount Financial Advisors Logistics Facility, 5268 Silicon Drive, Suite 806, Sydney, NSW 2000
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 9 | Unit Rate: $6,800.00 | Extended: $61,200.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 4 | Unit Rate: $18,500.00 | Extended: $74,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 14 | Unit Rate: $4,600.00 | Extended: $64,400.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 8 | Unit Rate: $3,200.00 | Extended: $25,600.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $225,200.00
+ESTIMATED TAX & SURCHARGES: $16,890.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $242,340.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-55212) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Rachel Gupta
+Electronic Signature Verification ID: 0XD14A81A5
+Date Authorized: 2023-04-29

@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-83565
+DATE OF ISSUE: August 08, 2025
+REQUIRED DELIVERY DATE: October 07, 2025
+REQUISITION ID: REQ-53335
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Apex Global Logistics Inc.
+Corporate Procurement Division
+Address: 641 Market Street, Suite 350, Atlanta, GA 30303
+Procurement Officer: Chen Al-Mansoor (chen.al-mansoor@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Horizon Health Systems
+Commercial Sales & Fulfillment
+Address: 5883 Wall Street, Suite 325, London, UK EC1A 1BB
+Vendor Code: VEN-8704
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Apex Global Logistics Inc. Logistics Facility, 3363 Market Street, Suite 856, Miami, FL 33101
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 11 | Unit Rate: $1,800.00 | Extended: $19,800.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 4 | Unit Rate: $24,000.00 | Extended: $96,000.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 15 | Unit Rate: $7,500.00 | Extended: $112,500.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 8 | Unit Rate: $4,600.00 | Extended: $36,800.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 14 | Unit Rate: $9,500.00 | Extended: $133,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $398,100.00
+ESTIMATED TAX & SURCHARGES: $29,857.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $428,407.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-83565) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Chen Al-Mansoor
+Electronic Signature Verification ID: 0X72D8D220
+Date Authorized: 2025-08-08

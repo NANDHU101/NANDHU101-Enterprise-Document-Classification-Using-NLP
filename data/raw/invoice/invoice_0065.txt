@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-96533
+INVOICE DATE: June 13, 2026
+PAYMENT DUE DATE: June 28, 2026
+PURCHASE ORDER REFERENCE: PO-REF-7868
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Starlight Media Group
+Billing Address: 3659 Silicon Drive, Suite 894, Singapore, SG 018981
+Tax ID / EIN: 17-3351084
+Contact: billing@starlightmed.com | Tel: +1-715-555-5739
+
+BILLED TO / CUSTOMER:
+BlueStone Capital Partners
+Billing Address: 3936 Silicon Drive, Suite 849, Sydney, NSW 2000
+Shipping Address: 9538 Wall Street, Suite 712, Miami, FL 33101
+Customer Account ID: CUST-98150
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 10 | Unit Price: $14,500.00 | Line Total: $145,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 1 | Unit Price: $8,500.00 | Line Total: $8,500.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 8 | Unit Price: $18,500.00 | Line Total: $148,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $301,500.00
+ESTIMATED TAX (5.00%): $15,075.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $316,725.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 351619881
+Account Number: ****-****-9843
+Swift Code / BIC: STARUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

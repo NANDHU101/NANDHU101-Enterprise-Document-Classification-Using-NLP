@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-62342
+DATE OF ISSUE: May 08, 2024
+REQUIRED DELIVERY DATE: May 29, 2024
+REQUISITION ID: REQ-98882
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Vanguard Software Solutions LLC
+Corporate Procurement Division
+Address: 214 Innovation Boulevard, Suite 379, Denver, CO 80202
+Procurement Officer: Sophia Patel (sophia.patel@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Frontier Renewable Energies
+Commercial Sales & Fulfillment
+Address: 6053 Lexington Avenue, Suite 403, Chicago, IL 60601
+Vendor Code: VEN-8868
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Vanguard Software Solutions LLC Logistics Facility, 1029 Silicon Drive, Suite 795, Los Angeles, CA 90012
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 7 | Unit Rate: $24,000.00 | Extended: $168,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 6 | Unit Rate: $4,600.00 | Extended: $27,600.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $195,600.00
+ESTIMATED TAX & SURCHARGES: $14,670.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $210,520.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-62342) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Sophia Patel
+Electronic Signature Verification ID: 0XF447450C
+Date Authorized: 2024-05-08

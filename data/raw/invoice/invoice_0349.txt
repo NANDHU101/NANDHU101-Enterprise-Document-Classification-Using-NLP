@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-27739
+INVOICE DATE: December 09, 2025
+PAYMENT DUE DATE: February 07, 2026
+PURCHASE ORDER REFERENCE: PO-REF-3690
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Trident Maritime Logistics
+Billing Address: 8910 Innovation Boulevard, Suite 196, Boston, MA 02108
+Tax ID / EIN: 17-8863382
+Contact: billing@tridentmarit.com | Tel: +1-808-555-3563
+
+BILLED TO / CUSTOMER:
+Starlight Media Group
+Billing Address: 1193 Wall Street, Suite 672, Dallas, TX 75201
+Shipping Address: 3803 Wall Street, Suite 114, Dallas, TX 75201
+Customer Account ID: CUST-35249
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 3 | Unit Price: $11,200.00 | Line Total: $33,600.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 3 | Unit Price: $1,800.00 | Line Total: $5,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $39,000.00
+ESTIMATED TAX (10.00%): $3,900.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $42,900.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 313961999
+Account Number: ****-****-2537
+Swift Code / BIC: TRIDUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

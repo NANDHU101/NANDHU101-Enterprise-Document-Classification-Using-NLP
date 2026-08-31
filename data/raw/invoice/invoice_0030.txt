@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-85341
+INVOICE DATE: December 03, 2026
+PAYMENT DUE DATE: January 17, 2027
+PURCHASE ORDER REFERENCE: PO-REF-5847
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Pinnacle Industrial Supplies
+Billing Address: 4206 Lexington Avenue, Suite 838, Toronto, ON M5H 2N2
+Tax ID / EIN: 94-3294774
+Contact: billing@pinnacleindu.com | Tel: +1-843-555-2591
+
+BILLED TO / CUSTOMER:
+Atlas Manufacturing Co.
+Billing Address: 745 Wall Street, Suite 551, Toronto, ON M5H 2N2
+Shipping Address: 646 Enterprise Way, Suite 849, Boston, MA 02108
+Customer Account ID: CUST-27224
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - AI Model Fine-tuning & Production Deployment | Qty: 5 | Unit Price: $18,500.00 | Line Total: $92,500.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 1 | Unit Price: $1,800.00 | Line Total: $1,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $94,300.00
+ESTIMATED TAX (5.00%): $4,715.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $99,515.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 335154329
+Account Number: ****-****-4115
+Swift Code / BIC: PINNUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

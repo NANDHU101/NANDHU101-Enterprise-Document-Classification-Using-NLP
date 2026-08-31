@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Frontier Renewable Energies
+REPORTING PERIOD: Q3 Fiscal Year 2025 (Ended December 22, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2025, Frontier Renewable Energies demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $166.20M, reflecting a 21.7% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $166.20M
+Cost of Goods Sold (COGS) & Hosting:               ($83.61M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $82.59M  (Gross Margin: 49.7%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $21.64M
+  - Sales & Marketing (S&M):                        $16.83M
+  - General & Administrative (G&A):                 $9.62M
+Total Operating Expenses:                          ($48.08M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $34.51M  (EBITDA Margin: 20.8%)
+Provision for Corporate Income Taxes:              ($6.21M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $28.24M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.36
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $88.92M
+  - Accounts Receivable (Net of Allowances):        $77.80M
+  - Short-Term Liquid Marketable Securities:        $55.57M
+Total Current Assets:                               $222.29M
+Property, Plant & Equipment, Goodwill, IP:          $483.31M
+TOTAL CONSOLIDATED ASSETS:                          $705.61M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $75.90M
+  - Long-Term Senior Secured Debt Notes:            $193.14M
+TOTAL LIABILITIES:                                  $269.04M
+TOTAL SHAREHOLDERS' EQUITY:                         $436.57M
+TOTAL LIABILITIES AND EQUITY:                       $705.61M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $30.36M. Free Cash Flow (FCF) reached $22.43M after accounting for capital expenditures of $7.94M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Olivia Gupta (olivia.gupta@corporation.net)
+Date of Filing: 2023-12-22

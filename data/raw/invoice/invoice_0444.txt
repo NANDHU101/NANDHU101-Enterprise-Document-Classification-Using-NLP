@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-76526
+INVOICE DATE: June 24, 2025
+PAYMENT DUE DATE: July 24, 2025
+PURCHASE ORDER REFERENCE: PO-REF-7355
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Synergy Global Trading Ltd.
+Billing Address: 3882 Innovation Boulevard, Suite 580, Miami, FL 33101
+Tax ID / EIN: 13-5094863
+Contact: billing@synergygloba.com | Tel: +1-860-555-2059
+
+BILLED TO / CUSTOMER:
+Apex Global Logistics Inc.
+Billing Address: 7509 Lexington Avenue, Suite 122, Toronto, ON M5H 2N2
+Shipping Address: 6471 Enterprise Way, Suite 468, Boston, MA 02108
+Customer Account ID: CUST-59934
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 3 | Unit Price: $3,200.00 | Line Total: $9,600.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 7 | Unit Price: $8,500.00 | Line Total: $59,500.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 4 | Unit Price: $7,500.00 | Line Total: $30,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 4 | Unit Price: $1,800.00 | Line Total: $7,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $106,300.00
+ESTIMATED TAX (8.25%): $8,769.75
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $115,419.75
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 867654308
+Account Number: ****-****-5762
+Swift Code / BIC: SYNEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

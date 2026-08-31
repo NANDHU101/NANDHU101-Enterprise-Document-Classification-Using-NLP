@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-53036
+INVOICE DATE: November 21, 2026
+PAYMENT DUE DATE: December 21, 2026
+PURCHASE ORDER REFERENCE: PO-REF-6008
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Synergy Global Trading Ltd.
+Billing Address: 5977 Silicon Drive, Suite 598, Chicago, IL 60601
+Tax ID / EIN: 80-2825908
+Contact: billing@synergygloba.com | Tel: +1-379-555-2343
+
+BILLED TO / CUSTOMER:
+Paramount Financial Advisors
+Billing Address: 4697 Silicon Drive, Suite 243, Singapore, SG 018981
+Shipping Address: 8924 Technology Parkway, Suite 851, Chicago, IL 60601
+Customer Account ID: CUST-92132
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 6 | Unit Price: $11,200.00 | Line Total: $67,200.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 4 | Unit Price: $1,800.00 | Line Total: $7,200.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 4 | Unit Price: $3,200.00 | Line Total: $12,800.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 7 | Unit Price: $1,250.00 | Line Total: $8,750.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $95,950.00
+ESTIMATED TAX (8.25%): $7,915.88
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $104,215.88
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 596979657
+Account Number: ****-****-8296
+Swift Code / BIC: SYNEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

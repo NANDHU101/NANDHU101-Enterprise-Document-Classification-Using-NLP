@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Quantum Dynamics Corp.
+REPORTING PERIOD: Q2 Fiscal Year 2023 (Ended February 26, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q2 FY2023, Quantum Dynamics Corp. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $208.51M, reflecting a 21.8% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $208.51M
+Cost of Goods Sold (COGS) & Hosting:               ($84.05M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $124.46M  (Gross Margin: 59.7%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $31.71M
+  - Sales & Marketing (S&M):                        $24.66M
+  - General & Administrative (G&A):                 $14.09M
+Total Operating Expenses:                          ($70.47M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $53.99M  (EBITDA Margin: 25.9%)
+Provision for Corporate Income Taxes:              ($9.72M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $44.46M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.43
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $70.63M
+  - Accounts Receivable (Net of Allowances):        $61.80M
+  - Short-Term Liquid Marketable Securities:        $44.14M
+Total Current Assets:                               $176.56M
+Property, Plant & Equipment, Goodwill, IP:          $483.11M
+TOTAL CONSOLIDATED ASSETS:                          $659.67M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $82.55M
+  - Long-Term Senior Secured Debt Notes:            $218.14M
+TOTAL LIABILITIES:                                  $300.69M
+TOTAL SHAREHOLDERS' EQUITY:                         $358.98M
+TOTAL LIABILITIES AND EQUITY:                       $659.67M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $47.51M. Free Cash Flow (FCF) reached $35.10M after accounting for capital expenditures of $12.42M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Sophia Sinclair (sophia.sinclair@globaltech.org)
+Date of Filing: 2025-02-26

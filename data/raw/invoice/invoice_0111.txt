@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-24943
+INVOICE DATE: October 16, 2025
+PAYMENT DUE DATE: November 15, 2025
+PURCHASE ORDER REFERENCE: PO-REF-2741
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Optima Communications Inc.
+Billing Address: 144 Market Street, Suite 191, Dallas, TX 75201
+Tax ID / EIN: 24-9289690
+Contact: billing@optimacommun.com | Tel: +1-352-555-2475
+
+BILLED TO / CUSTOMER:
+BlueStone Capital Partners
+Billing Address: 8483 Market Street, Suite 840, London, UK EC1A 1BB
+Shipping Address: 1759 Wall Street, Suite 336, Dallas, TX 75201
+Customer Account ID: CUST-69867
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 6 | Unit Price: $24,000.00 | Line Total: $144,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 7 | Unit Price: $9,500.00 | Line Total: $66,500.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 5 | Unit Price: $14,500.00 | Line Total: $72,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $283,000.00
+ESTIMATED TAX (8.00%): $22,640.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $305,640.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 454982932
+Account Number: ****-****-4842
+Swift Code / BIC: OPTIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

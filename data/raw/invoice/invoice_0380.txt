@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-28385
+INVOICE DATE: August 08, 2026
+PAYMENT DUE DATE: October 07, 2026
+PURCHASE ORDER REFERENCE: PO-REF-2952
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Quantum Dynamics Corp.
+Billing Address: 1337 Enterprise Way, Suite 671, San Francisco, CA 94105
+Tax ID / EIN: 24-9921493
+Contact: billing@quantumdynam.com | Tel: +1-362-555-9413
+
+BILLED TO / CUSTOMER:
+Acrobyte Cloud Systems
+Billing Address: 1537 Enterprise Way, Suite 579, Sydney, NSW 2000
+Shipping Address: 3227 Silicon Drive, Suite 885, San Francisco, CA 94105
+Customer Account ID: CUST-99647
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 9 | Unit Price: $1,800.00 | Line Total: $16,200.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 6 | Unit Price: $4,600.00 | Line Total: $27,600.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 1 | Unit Price: $1,250.00 | Line Total: $1,250.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 10 | Unit Price: $9,500.00 | Line Total: $95,000.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 7 | Unit Price: $7,500.00 | Line Total: $52,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $192,550.00
+ESTIMATED TAX (5.00%): $9,627.50
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $202,527.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 781153731
+Account Number: ****-****-2099
+Swift Code / BIC: QUANUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

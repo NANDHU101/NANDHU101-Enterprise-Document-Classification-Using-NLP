@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-54740
+INVOICE DATE: January 29, 2026
+PAYMENT DUE DATE: February 28, 2026
+PURCHASE ORDER REFERENCE: PO-REF-1490
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 7078 Market Street, Suite 802, Dallas, TX 75201
+Tax ID / EIN: 28-4192479
+Contact: billing@omnicorpinte.com | Tel: +1-741-555-6139
+
+BILLED TO / CUSTOMER:
+Optima Communications Inc.
+Billing Address: 9463 Wall Street, Suite 868, Sydney, NSW 2000
+Shipping Address: 2069 Wall Street, Suite 296, Singapore, SG 018981
+Customer Account ID: CUST-45002
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 5 | Unit Price: $7,500.00 | Line Total: $37,500.00
+  - Data Warehouse ETL Migration Consulting | Qty: 2 | Unit Price: $11,200.00 | Line Total: $22,400.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 9 | Unit Price: $9,500.00 | Line Total: $85,500.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 7 | Unit Price: $3,200.00 | Line Total: $22,400.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 10 | Unit Price: $1,800.00 | Line Total: $18,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $185,800.00
+ESTIMATED TAX (10.00%): $18,580.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $204,730.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 116034290
+Account Number: ****-****-8895
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

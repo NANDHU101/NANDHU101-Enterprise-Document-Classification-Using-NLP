@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-93230
+DATE OF ISSUE: August 22, 2023
+REQUIRED DELIVERY DATE: October 21, 2023
+REQUISITION ID: REQ-30323
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Nexus Enterprise Technologies
+Corporate Procurement Division
+Address: 8387 Silicon Drive, Suite 305, Austin, TX 78701
+Procurement Officer: Priya Johansson (priya.johansson@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Summit Biotech Labs
+Commercial Sales & Fulfillment
+Address: 3796 Lexington Avenue, Suite 256, Miami, FL 33101
+Vendor Code: VEN-2624
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Nexus Enterprise Technologies Logistics Facility, 8956 Silicon Drive, Suite 848, Los Angeles, CA 90012
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 19 | Unit Rate: $14,500.00 | Extended: $275,500.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 11 | Unit Rate: $1,800.00 | Extended: $19,800.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $295,300.00
+ESTIMATED TAX & SURCHARGES: $22,147.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $317,697.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-93230) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Priya Johansson
+Electronic Signature Verification ID: 0X494B5576
+Date Authorized: 2023-08-22

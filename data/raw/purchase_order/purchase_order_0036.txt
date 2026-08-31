@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-81554
+DATE OF ISSUE: May 14, 2025
+REQUIRED DELIVERY DATE: June 04, 2025
+REQUISITION ID: REQ-26268
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Evergreen Asset Management
+Corporate Procurement Division
+Address: 2308 Lexington Avenue, Suite 795, Miami, FL 33101
+Procurement Officer: Lucas Johansson (lucas.johansson@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Atlas Manufacturing Co.
+Commercial Sales & Fulfillment
+Address: 3058 Market Street, Suite 803, Singapore, SG 018981
+Vendor Code: VEN-8827
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Evergreen Asset Management Logistics Facility, 6019 Technology Parkway, Suite 490, London, UK EC1A 1BB
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 4 | Unit Rate: $9,500.00 | Extended: $38,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 12 | Unit Rate: $1,800.00 | Extended: $21,600.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 12 | Unit Rate: $7,500.00 | Extended: $90,000.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 20 | Unit Rate: $24,000.00 | Extended: $480,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $629,600.00
+ESTIMATED TAX & SURCHARGES: $47,220.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $677,270.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-81554) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Lucas Johansson
+Electronic Signature Verification ID: 0XF39F95A1
+Date Authorized: 2025-05-14

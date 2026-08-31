@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-94323
+INVOICE DATE: May 05, 2023
+PAYMENT DUE DATE: July 04, 2023
+PURCHASE ORDER REFERENCE: PO-REF-1510
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Paramount Financial Advisors
+Billing Address: 4931 Innovation Boulevard, Suite 719, Los Angeles, CA 90012
+Tax ID / EIN: 65-2663938
+Contact: billing@paramountfin.com | Tel: +1-918-555-2874
+
+BILLED TO / CUSTOMER:
+Acrobyte Cloud Systems
+Billing Address: 9133 Lexington Avenue, Suite 320, Singapore, SG 018981
+Shipping Address: 7146 Innovation Boulevard, Suite 333, Sydney, NSW 2000
+Customer Account ID: CUST-64239
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 2 | Unit Price: $1,800.00 | Line Total: $3,600.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 2 | Unit Price: $18,500.00 | Line Total: $37,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 6 | Unit Price: $8,500.00 | Line Total: $51,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 10 | Unit Price: $4,600.00 | Line Total: $46,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 3 | Unit Price: $9,500.00 | Line Total: $28,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $166,100.00
+ESTIMATED TAX (5.00%): $8,305.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $174,555.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 741444618
+Account Number: ****-****-9692
+Swift Code / BIC: PARAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

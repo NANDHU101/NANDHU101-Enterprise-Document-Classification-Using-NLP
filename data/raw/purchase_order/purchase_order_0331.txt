@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-95459
+DATE OF ISSUE: April 20, 2023
+REQUIRED DELIVERY DATE: June 19, 2023
+REQUISITION ID: REQ-54007
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Trident Maritime Logistics
+Corporate Procurement Division
+Address: 6940 Wall Street, Suite 855, Los Angeles, CA 90012
+Procurement Officer: Olivia Moretti (olivia.moretti@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Optima Communications Inc.
+Commercial Sales & Fulfillment
+Address: 1655 Enterprise Way, Suite 647, Miami, FL 33101
+Vendor Code: VEN-2671
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Trident Maritime Logistics Logistics Facility, 254 Innovation Boulevard, Suite 604, San Francisco, CA 94105
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 12 | Unit Rate: $24,000.00 | Extended: $288,000.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 7 | Unit Rate: $7,500.00 | Extended: $52,500.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 6 | Unit Rate: $18,500.00 | Extended: $111,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 5 | Unit Rate: $4,600.00 | Extended: $23,000.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 17 | Unit Rate: $1,250.00 | Extended: $21,250.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $495,750.00
+ESTIMATED TAX & SURCHARGES: $37,181.25
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $533,181.25
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-95459) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia Moretti
+Electronic Signature Verification ID: 0X46151724
+Date Authorized: 2023-04-20

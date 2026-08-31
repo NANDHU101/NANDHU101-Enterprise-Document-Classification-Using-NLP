@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-79246
+INVOICE DATE: May 14, 2025
+PAYMENT DUE DATE: June 28, 2025
+PURCHASE ORDER REFERENCE: PO-REF-1311
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+AeroTech Aerospace Industries
+Billing Address: 4818 Lexington Avenue, Suite 580, Seattle, WA 98101
+Tax ID / EIN: 54-8350277
+Contact: billing@aerotechaero.com | Tel: +1-437-555-9317
+
+BILLED TO / CUSTOMER:
+Pinnacle Industrial Supplies
+Billing Address: 3699 Enterprise Way, Suite 801, Sydney, NSW 2000
+Shipping Address: 5656 Enterprise Way, Suite 832, Singapore, SG 018981
+Customer Account ID: CUST-96108
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 7 | Unit Price: $24,000.00 | Line Total: $168,000.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 8 | Unit Price: $18,500.00 | Line Total: $148,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $316,000.00
+ESTIMATED TAX (5.00%): $15,800.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $332,300.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 122341268
+Account Number: ****-****-3643
+Swift Code / BIC: AEROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

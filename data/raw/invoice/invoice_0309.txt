@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-13838
+INVOICE DATE: April 08, 2023
+PAYMENT DUE DATE: April 23, 2023
+PURCHASE ORDER REFERENCE: PO-REF-4670
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+BlueStone Capital Partners
+Billing Address: 1915 Market Street, Suite 176, Chicago, IL 60601
+Tax ID / EIN: 43-6525223
+Contact: billing@bluestonecap.com | Tel: +1-904-555-7218
+
+BILLED TO / CUSTOMER:
+Evergreen Asset Management
+Billing Address: 4522 Lexington Avenue, Suite 241, Austin, TX 78701
+Shipping Address: 9659 Innovation Boulevard, Suite 229, San Francisco, CA 94105
+Customer Account ID: CUST-51855
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 4 | Unit Price: $8,500.00 | Line Total: $34,000.00
+  - Data Warehouse ETL Migration Consulting | Qty: 3 | Unit Price: $11,200.00 | Line Total: $33,600.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 2 | Unit Price: $1,800.00 | Line Total: $3,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $71,200.00
+ESTIMATED TAX (8.00%): $5,696.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $77,246.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 942827240
+Account Number: ****-****-1705
+Swift Code / BIC: BLUEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

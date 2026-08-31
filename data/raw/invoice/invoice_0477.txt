@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-31578
+INVOICE DATE: November 22, 2024
+PAYMENT DUE DATE: December 07, 2024
+PURCHASE ORDER REFERENCE: PO-REF-5527
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Nexus Enterprise Technologies
+Billing Address: 7977 Silicon Drive, Suite 549, San Francisco, CA 94105
+Tax ID / EIN: 78-7233398
+Contact: billing@nexusenterpr.com | Tel: +1-258-555-1423
+
+BILLED TO / CUSTOMER:
+Frontier Renewable Energies
+Billing Address: 2553 Wall Street, Suite 488, Boston, MA 02108
+Shipping Address: 1986 Silicon Drive, Suite 616, Sydney, NSW 2000
+Customer Account ID: CUST-94621
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 1 | Unit Price: $1,250.00 | Line Total: $1,250.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 1 | Unit Price: $6,800.00 | Line Total: $6,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $8,050.00
+ESTIMATED TAX (5.00%): $402.50
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $8,802.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 838687565
+Account Number: ****-****-4119
+Swift Code / BIC: NEXUUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

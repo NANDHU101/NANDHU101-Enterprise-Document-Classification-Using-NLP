@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Quantum Dynamics Corp.
+REPORTING PERIOD: Q3 Fiscal Year 2023 (Ended April 03, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2023, Quantum Dynamics Corp. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $256.24M, reflecting a 9.0% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $256.24M
+Cost of Goods Sold (COGS) & Hosting:               ($93.71M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $162.53M  (Gross Margin: 63.4%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $31.98M
+  - Sales & Marketing (S&M):                        $24.87M
+  - General & Administrative (G&A):                 $14.21M
+Total Operating Expenses:                          ($71.07M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $91.46M  (EBITDA Margin: 35.7%)
+Provision for Corporate Income Taxes:              ($16.46M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $72.37M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.33
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $115.23M
+  - Accounts Receivable (Net of Allowances):        $100.83M
+  - Short-Term Liquid Marketable Securities:        $72.02M
+Total Current Assets:                               $288.07M
+Property, Plant & Equipment, Goodwill, IP:          $592.06M
+TOTAL CONSOLIDATED ASSETS:                          $880.13M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $50.49M
+  - Long-Term Senior Secured Debt Notes:            $114.18M
+TOTAL LIABILITIES:                                  $164.67M
+TOTAL SHAREHOLDERS' EQUITY:                         $715.46M
+TOTAL LIABILITIES AND EQUITY:                       $880.13M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $80.49M. Free Cash Flow (FCF) reached $59.45M after accounting for capital expenditures of $21.04M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Sophia Thornton (sophia.thornton@solutions.io)
+Date of Filing: 2023-04-03

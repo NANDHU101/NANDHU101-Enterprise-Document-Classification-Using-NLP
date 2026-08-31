@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-18050
+INVOICE DATE: March 30, 2026
+PAYMENT DUE DATE: April 29, 2026
+PURCHASE ORDER REFERENCE: PO-REF-8752
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Vanguard Software Solutions LLC
+Billing Address: 4229 Technology Parkway, Suite 387, Miami, FL 33101
+Tax ID / EIN: 45-5311001
+Contact: billing@vanguardsoft.com | Tel: +1-214-555-2827
+
+BILLED TO / CUSTOMER:
+Synergy Global Trading Ltd.
+Billing Address: 9993 Technology Parkway, Suite 705, Sydney, NSW 2000
+Shipping Address: 2576 Lexington Avenue, Suite 478, Denver, CO 80202
+Customer Account ID: CUST-32989
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - AI Model Fine-tuning & Production Deployment | Qty: 10 | Unit Price: $18,500.00 | Line Total: $185,000.00
+  - Annual ERP Software Subscription & Support | Qty: 1 | Unit Price: $24,000.00 | Line Total: $24,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $209,000.00
+ESTIMATED TAX (8.25%): $17,242.50
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $226,742.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 941558920
+Account Number: ****-****-5552
+Swift Code / BIC: VANGUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

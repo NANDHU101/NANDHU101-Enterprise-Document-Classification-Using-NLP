@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Synergy Global Trading Ltd.
+REPORTING PERIOD: Q2 Fiscal Year 2022 (Ended September 23, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q2 FY2022, Synergy Global Trading Ltd. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $325.35M, reflecting a 17.7% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $325.35M
+Cost of Goods Sold (COGS) & Hosting:               ($131.65M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $193.70M  (Gross Margin: 59.5%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $32.78M
+  - Sales & Marketing (S&M):                        $25.50M
+  - General & Administrative (G&A):                 $14.57M
+Total Operating Expenses:                          ($72.85M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $120.85M  (EBITDA Margin: 37.1%)
+Provision for Corporate Income Taxes:              ($21.75M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $98.75M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.06
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $111.05M
+  - Accounts Receivable (Net of Allowances):        $97.17M
+  - Short-Term Liquid Marketable Securities:        $69.41M
+Total Current Assets:                               $277.63M
+Property, Plant & Equipment, Goodwill, IP:          $516.33M
+TOTAL CONSOLIDATED ASSETS:                          $793.96M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $67.85M
+  - Long-Term Senior Secured Debt Notes:            $119.26M
+TOTAL LIABILITIES:                                  $187.11M
+TOTAL SHAREHOLDERS' EQUITY:                         $606.84M
+TOTAL LIABILITIES AND EQUITY:                       $793.96M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $106.34M. Free Cash Flow (FCF) reached $78.55M after accounting for capital expenditures of $27.79M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Mei Vance (mei.vance@solutions.io)
+Date of Filing: 2026-09-23

@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-89705
+DATE OF ISSUE: January 19, 2023
+REQUIRED DELIVERY DATE: March 20, 2023
+REQUISITION ID: REQ-26294
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 582 Market Street, Suite 502, London, UK EC1A 1BB
+Procurement Officer: Olivia Novak (olivia.novak@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Paramount Financial Advisors
+Commercial Sales & Fulfillment
+Address: 4758 Technology Parkway, Suite 789, Seattle, WA 98101
+Vendor Code: VEN-3535
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 3119 Silicon Drive, Suite 542, Toronto, ON M5H 2N2
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 3 | Unit Rate: $24,000.00 | Extended: $72,000.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 16 | Unit Rate: $11,200.00 | Extended: $179,200.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 12 | Unit Rate: $3,200.00 | Extended: $38,400.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 15 | Unit Rate: $1,800.00 | Extended: $27,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $316,600.00
+ESTIMATED TAX & SURCHARGES: $23,745.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $341,145.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-89705) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia Novak
+Electronic Signature Verification ID: 0XB01B50F6
+Date Authorized: 2023-01-19

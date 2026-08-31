@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-94246
+INVOICE DATE: October 05, 2023
+PAYMENT DUE DATE: December 04, 2023
+PURCHASE ORDER REFERENCE: PO-REF-8022
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Crestline Retail Distribution
+Billing Address: 7805 Market Street, Suite 652, London, UK EC1A 1BB
+Tax ID / EIN: 16-6871360
+Contact: billing@crestlineret.com | Tel: +1-429-555-2124
+
+BILLED TO / CUSTOMER:
+Apex Global Logistics Inc.
+Billing Address: 759 Silicon Drive, Suite 353, New York, NY 10001
+Shipping Address: 3366 Silicon Drive, Suite 736, New York, NY 10001
+Customer Account ID: CUST-29973
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 6 | Unit Price: $1,250.00 | Line Total: $7,500.00
+  - Annual ERP Software Subscription & Support | Qty: 4 | Unit Price: $24,000.00 | Line Total: $96,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 8 | Unit Price: $1,800.00 | Line Total: $14,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $117,900.00
+ESTIMATED TAX (8.25%): $9,726.75
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $127,976.75
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 370874491
+Account Number: ****-****-2341
+Swift Code / BIC: CRESUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-58816
+INVOICE DATE: November 22, 2024
+PAYMENT DUE DATE: January 06, 2025
+PURCHASE ORDER REFERENCE: PO-REF-1331
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Vanguard Software Solutions LLC
+Billing Address: 8037 Silicon Drive, Suite 482, Los Angeles, CA 90012
+Tax ID / EIN: 17-9644791
+Contact: billing@vanguardsoft.com | Tel: +1-362-555-2075
+
+BILLED TO / CUSTOMER:
+Paramount Financial Advisors
+Billing Address: 5197 Lexington Avenue, Suite 513, Los Angeles, CA 90012
+Shipping Address: 2322 Silicon Drive, Suite 636, Singapore, SG 018981
+Customer Account ID: CUST-84537
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 3 | Unit Price: $24,000.00 | Line Total: $72,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 5 | Unit Price: $4,600.00 | Line Total: $23,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 8 | Unit Price: $8,500.00 | Line Total: $68,000.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 6 | Unit Price: $14,500.00 | Line Total: $87,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $250,000.00
+ESTIMATED TAX (8.25%): $20,625.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $271,125.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 326978821
+Account Number: ****-****-7671
+Swift Code / BIC: VANGUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

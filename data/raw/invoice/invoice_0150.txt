@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-88087
+INVOICE DATE: November 26, 2025
+PAYMENT DUE DATE: December 26, 2025
+PURCHASE ORDER REFERENCE: PO-REF-1267
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Apex Global Logistics Inc.
+Billing Address: 4441 Wall Street, Suite 696, Sydney, NSW 2000
+Tax ID / EIN: 41-4908993
+Contact: billing@apexgloballo.com | Tel: +1-462-555-5920
+
+BILLED TO / CUSTOMER:
+Nexus Enterprise Technologies
+Billing Address: 1605 Enterprise Way, Suite 682, Atlanta, GA 30303
+Shipping Address: 3662 Lexington Avenue, Suite 840, San Francisco, CA 94105
+Customer Account ID: CUST-52558
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 6 | Unit Price: $1,250.00 | Line Total: $7,500.00
+  - Annual ERP Software Subscription & Support | Qty: 1 | Unit Price: $24,000.00 | Line Total: $24,000.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 5 | Unit Price: $14,500.00 | Line Total: $72,500.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 9 | Unit Price: $7,500.00 | Line Total: $67,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $171,500.00
+ESTIMATED TAX (8.00%): $13,720.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $185,220.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 267618731
+Account Number: ****-****-3267
+Swift Code / BIC: APEXUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Quantum Dynamics Corp.
+REPORTING PERIOD: Q4 Fiscal Year 2024 (Ended April 10, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2024, Quantum Dynamics Corp. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $103.99M, reflecting a 9.1% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $103.99M
+Cost of Goods Sold (COGS) & Hosting:               ($53.46M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $50.53M  (Gross Margin: 48.6%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $10.88M
+  - Sales & Marketing (S&M):                        $8.46M
+  - General & Administrative (G&A):                 $4.83M
+Total Operating Expenses:                          ($24.17M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $26.36M  (EBITDA Margin: 25.3%)
+Provision for Corporate Income Taxes:              ($4.74M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $22.08M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.39
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $89.09M
+  - Accounts Receivable (Net of Allowances):        $77.96M
+  - Short-Term Liquid Marketable Securities:        $55.68M
+Total Current Assets:                               $222.73M
+Property, Plant & Equipment, Goodwill, IP:          $484.03M
+TOTAL CONSOLIDATED ASSETS:                          $706.76M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $53.74M
+  - Long-Term Senior Secured Debt Notes:            $163.21M
+TOTAL LIABILITIES:                                  $216.95M
+TOTAL SHAREHOLDERS' EQUITY:                         $489.81M
+TOTAL LIABILITIES AND EQUITY:                       $706.76M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $23.20M. Free Cash Flow (FCF) reached $17.13M after accounting for capital expenditures of $6.06M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Marcus Kim (marcus.kim@globaltech.org)
+Date of Filing: 2026-04-10

@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-85527
+INVOICE DATE: May 04, 2026
+PAYMENT DUE DATE: June 18, 2026
+PURCHASE ORDER REFERENCE: PO-REF-2562
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+AeroTech Aerospace Industries
+Billing Address: 9968 Market Street, Suite 896, Dallas, TX 75201
+Tax ID / EIN: 90-7417066
+Contact: billing@aerotechaero.com | Tel: +1-255-555-5993
+
+BILLED TO / CUSTOMER:
+Horizon Health Systems
+Billing Address: 8691 Market Street, Suite 652, Boston, MA 02108
+Shipping Address: 9355 Technology Parkway, Suite 614, Boston, MA 02108
+Customer Account ID: CUST-38940
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 7 | Unit Price: $6,800.00 | Line Total: $47,600.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 2 | Unit Price: $7,500.00 | Line Total: $15,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $62,600.00
+ESTIMATED TAX (5.00%): $3,130.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $66,080.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 229429404
+Account Number: ****-****-4714
+Swift Code / BIC: AEROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

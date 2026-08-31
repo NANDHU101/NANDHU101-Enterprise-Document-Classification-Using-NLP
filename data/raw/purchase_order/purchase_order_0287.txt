@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-85837
+DATE OF ISSUE: September 23, 2023
+REQUIRED DELIVERY DATE: November 22, 2023
+REQUISITION ID: REQ-33504
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Synergy Global Trading Ltd.
+Corporate Procurement Division
+Address: 9885 Technology Parkway, Suite 427, London, UK EC1A 1BB
+Procurement Officer: Olivia Johansson (olivia.johansson@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Apex Global Logistics Inc.
+Commercial Sales & Fulfillment
+Address: 456 Enterprise Way, Suite 698, Denver, CO 80202
+Vendor Code: VEN-4530
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Synergy Global Trading Ltd. Logistics Facility, 4317 Lexington Avenue, Suite 375, Sydney, NSW 2000
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 3 | Unit Rate: $3,200.00 | Extended: $9,600.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 15 | Unit Rate: $18,500.00 | Extended: $277,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $287,100.00
+ESTIMATED TAX & SURCHARGES: $21,532.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $308,882.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-85837) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia Johansson
+Electronic Signature Verification ID: 0XEDD12868
+Date Authorized: 2023-09-23

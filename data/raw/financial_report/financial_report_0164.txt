@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: BlueStone Capital Partners
+REPORTING PERIOD: Q1 Fiscal Year 2022 (Ended August 09, 2024)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2022, BlueStone Capital Partners demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $230.68M, reflecting a 19.0% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $230.68M
+Cost of Goods Sold (COGS) & Hosting:               ($103.12M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $127.56M  (Gross Margin: 55.3%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $28.10M
+  - Sales & Marketing (S&M):                        $21.86M
+  - General & Administrative (G&A):                 $12.49M
+Total Operating Expenses:                          ($62.45M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $65.11M  (EBITDA Margin: 28.2%)
+Provision for Corporate Income Taxes:              ($11.72M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $46.98M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.39
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $50.91M
+  - Accounts Receivable (Net of Allowances):        $44.55M
+  - Short-Term Liquid Marketable Securities:        $31.82M
+Total Current Assets:                               $127.28M
+Property, Plant & Equipment, Goodwill, IP:          $271.16M
+TOTAL CONSOLIDATED ASSETS:                          $398.44M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $59.91M
+  - Long-Term Senior Secured Debt Notes:            $177.69M
+TOTAL LIABILITIES:                                  $237.60M
+TOTAL SHAREHOLDERS' EQUITY:                         $160.84M
+TOTAL LIABILITIES AND EQUITY:                       $398.44M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $57.30M. Free Cash Flow (FCF) reached $42.32M after accounting for capital expenditures of $14.97M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Chen Chen (chen.chen@globaltech.org)
+Date of Filing: 2024-08-09

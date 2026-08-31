@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-67423
+INVOICE DATE: June 24, 2025
+PAYMENT DUE DATE: July 09, 2025
+PURCHASE ORDER REFERENCE: PO-REF-3338
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Pinnacle Industrial Supplies
+Billing Address: 6511 Innovation Boulevard, Suite 398, Austin, TX 78701
+Tax ID / EIN: 74-2067859
+Contact: billing@pinnacleindu.com | Tel: +1-430-555-4014
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 3284 Wall Street, Suite 838, Dallas, TX 75201
+Shipping Address: 7290 Market Street, Suite 551, Singapore, SG 018981
+Customer Account ID: CUST-19094
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 10 | Unit Price: $14,500.00 | Line Total: $145,000.00
+  - Data Warehouse ETL Migration Consulting | Qty: 1 | Unit Price: $11,200.00 | Line Total: $11,200.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 3 | Unit Price: $1,250.00 | Line Total: $3,750.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $159,950.00
+ESTIMATED TAX (8.25%): $13,195.88
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $173,495.88
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 315445536
+Account Number: ****-****-1924
+Swift Code / BIC: PINNUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

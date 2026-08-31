@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-80972
+INVOICE DATE: September 14, 2025
+PAYMENT DUE DATE: October 29, 2025
+PURCHASE ORDER REFERENCE: PO-REF-1692
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Nexus Enterprise Technologies
+Billing Address: 8332 Wall Street, Suite 802, Atlanta, GA 30303
+Tax ID / EIN: 32-8670476
+Contact: billing@nexusenterpr.com | Tel: +1-323-555-9490
+
+BILLED TO / CUSTOMER:
+Paramount Financial Advisors
+Billing Address: 7637 Wall Street, Suite 108, London, UK EC1A 1BB
+Shipping Address: 293 Lexington Avenue, Suite 488, Seattle, WA 98101
+Customer Account ID: CUST-86153
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 3 | Unit Price: $4,600.00 | Line Total: $13,800.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 9 | Unit Price: $7,500.00 | Line Total: $67,500.00
+  - Annual ERP Software Subscription & Support | Qty: 5 | Unit Price: $24,000.00 | Line Total: $120,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 7 | Unit Price: $6,800.00 | Line Total: $47,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $248,900.00
+ESTIMATED TAX (8.00%): $19,912.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $268,962.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 680645164
+Account Number: ****-****-1533
+Swift Code / BIC: NEXUUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

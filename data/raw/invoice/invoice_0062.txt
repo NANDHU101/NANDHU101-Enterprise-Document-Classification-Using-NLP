@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-40972
+INVOICE DATE: September 29, 2026
+PAYMENT DUE DATE: October 14, 2026
+PURCHASE ORDER REFERENCE: PO-REF-2017
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Apex Global Logistics Inc.
+Billing Address: 6913 Lexington Avenue, Suite 582, Los Angeles, CA 90012
+Tax ID / EIN: 78-4664338
+Contact: billing@apexgloballo.com | Tel: +1-980-555-5054
+
+BILLED TO / CUSTOMER:
+Acrobyte Cloud Systems
+Billing Address: 9861 Silicon Drive, Suite 183, Toronto, ON M5H 2N2
+Shipping Address: 8709 Innovation Boulevard, Suite 820, Los Angeles, CA 90012
+Customer Account ID: CUST-57419
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 2 | Unit Price: $24,000.00 | Line Total: $48,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 5 | Unit Price: $3,200.00 | Line Total: $16,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 6 | Unit Price: $1,800.00 | Line Total: $10,800.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 10 | Unit Price: $9,500.00 | Line Total: $95,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 4 | Unit Price: $6,800.00 | Line Total: $27,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $197,000.00
+ESTIMATED TAX (8.00%): $15,760.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $212,910.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 902874167
+Account Number: ****-****-7121
+Swift Code / BIC: APEXUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

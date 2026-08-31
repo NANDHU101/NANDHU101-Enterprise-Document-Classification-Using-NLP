@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-97235
+INVOICE DATE: December 05, 2024
+PAYMENT DUE DATE: January 04, 2025
+PURCHASE ORDER REFERENCE: PO-REF-6192
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Starlight Media Group
+Billing Address: 8413 Wall Street, Suite 822, Dallas, TX 75201
+Tax ID / EIN: 47-8950901
+Contact: billing@starlightmed.com | Tel: +1-496-555-3409
+
+BILLED TO / CUSTOMER:
+Crestline Retail Distribution
+Billing Address: 9360 Lexington Avenue, Suite 552, Sydney, NSW 2000
+Shipping Address: 5649 Lexington Avenue, Suite 849, San Francisco, CA 94105
+Customer Account ID: CUST-72781
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 5 | Unit Price: $4,600.00 | Line Total: $23,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 2 | Unit Price: $9,500.00 | Line Total: $19,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 1 | Unit Price: $3,200.00 | Line Total: $3,200.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 7 | Unit Price: $18,500.00 | Line Total: $129,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $174,700.00
+ESTIMATED TAX (10.00%): $17,470.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $192,320.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 104610971
+Account Number: ****-****-9948
+Swift Code / BIC: STARUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

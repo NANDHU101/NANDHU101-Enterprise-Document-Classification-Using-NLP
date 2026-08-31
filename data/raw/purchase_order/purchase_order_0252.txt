@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-20969
+DATE OF ISSUE: February 04, 2025
+REQUIRED DELIVERY DATE: April 05, 2025
+REQUISITION ID: REQ-11058
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Frontier Renewable Energies
+Corporate Procurement Division
+Address: 4843 Market Street, Suite 429, Miami, FL 33101
+Procurement Officer: Chen Dubois (chen.dubois@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Quantum Dynamics Corp.
+Commercial Sales & Fulfillment
+Address: 4776 Technology Parkway, Suite 607, Denver, CO 80202
+Vendor Code: VEN-8134
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Frontier Renewable Energies Logistics Facility, 7061 Market Street, Suite 298, Los Angeles, CA 90012
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 18 | Unit Rate: $8,500.00 | Extended: $153,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 18 | Unit Rate: $6,800.00 | Extended: $122,400.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 16 | Unit Rate: $24,000.00 | Extended: $384,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 20 | Unit Rate: $4,600.00 | Extended: $92,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $751,400.00
+ESTIMATED TAX & SURCHARGES: $56,355.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $808,205.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-20969) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Chen Dubois
+Electronic Signature Verification ID: 0X1D40A2EA
+Date Authorized: 2025-02-04

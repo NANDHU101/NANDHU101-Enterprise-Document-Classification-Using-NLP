@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-22359
+DATE OF ISSUE: April 21, 2024
+REQUIRED DELIVERY DATE: May 05, 2024
+REQUISITION ID: REQ-15179
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Trident Maritime Logistics
+Corporate Procurement Division
+Address: 4392 Market Street, Suite 274, Dallas, TX 75201
+Procurement Officer: Mei Sterling (mei.sterling@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Apex Global Logistics Inc.
+Commercial Sales & Fulfillment
+Address: 3911 Market Street, Suite 135, Miami, FL 33101
+Vendor Code: VEN-6834
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Trident Maritime Logistics Logistics Facility, 7476 Innovation Boulevard, Suite 107, Austin, TX 78701
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 7 | Unit Rate: $14,500.00 | Extended: $101,500.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 19 | Unit Rate: $9,500.00 | Extended: $180,500.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 6 | Unit Rate: $1,800.00 | Extended: $10,800.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 14 | Unit Rate: $1,250.00 | Extended: $17,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $310,300.00
+ESTIMATED TAX & SURCHARGES: $23,272.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $333,822.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-22359) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mei Sterling
+Electronic Signature Verification ID: 0X54BE71B9
+Date Authorized: 2024-04-21

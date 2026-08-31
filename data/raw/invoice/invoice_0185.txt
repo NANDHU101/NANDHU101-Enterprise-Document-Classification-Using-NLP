@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-58953
+INVOICE DATE: July 26, 2025
+PAYMENT DUE DATE: August 25, 2025
+PURCHASE ORDER REFERENCE: PO-REF-3234
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Trident Maritime Logistics
+Billing Address: 3702 Wall Street, Suite 260, Miami, FL 33101
+Tax ID / EIN: 91-3851044
+Contact: billing@tridentmarit.com | Tel: +1-791-555-4763
+
+BILLED TO / CUSTOMER:
+Horizon Health Systems
+Billing Address: 1516 Innovation Boulevard, Suite 634, Singapore, SG 018981
+Shipping Address: 8115 Silicon Drive, Suite 705, Seattle, WA 98101
+Customer Account ID: CUST-72061
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 1 | Unit Price: $24,000.00 | Line Total: $24,000.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 10 | Unit Price: $14,500.00 | Line Total: $145,000.00
+  - Data Warehouse ETL Migration Consulting | Qty: 1 | Unit Price: $11,200.00 | Line Total: $11,200.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 5 | Unit Price: $3,200.00 | Line Total: $16,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $196,200.00
+ESTIMATED TAX (8.00%): $15,696.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $211,896.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 283826012
+Account Number: ****-****-6629
+Swift Code / BIC: TRIDUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

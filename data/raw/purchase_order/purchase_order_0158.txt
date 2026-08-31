@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-87945
+DATE OF ISSUE: July 03, 2025
+REQUIRED DELIVERY DATE: July 17, 2025
+REQUISITION ID: REQ-22963
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Vanguard Software Solutions LLC
+Corporate Procurement Division
+Address: 9761 Silicon Drive, Suite 880, Denver, CO 80202
+Procurement Officer: Marcus Kovacs (marcus.kovacs@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Pinnacle Industrial Supplies
+Commercial Sales & Fulfillment
+Address: 9189 Innovation Boulevard, Suite 899, New York, NY 10001
+Vendor Code: VEN-2719
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Vanguard Software Solutions LLC Logistics Facility, 6456 Technology Parkway, Suite 463, Toronto, ON M5H 2N2
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 11 | Unit Rate: $1,250.00 | Extended: $13,750.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 17 | Unit Rate: $14,500.00 | Extended: $246,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $260,250.00
+ESTIMATED TAX & SURCHARGES: $19,518.75
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $280,018.75
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-87945) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Marcus Kovacs
+Electronic Signature Verification ID: 0XBF09C66E
+Date Authorized: 2025-07-03

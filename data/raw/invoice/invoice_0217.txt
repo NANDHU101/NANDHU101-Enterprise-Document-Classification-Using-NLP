@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-41467
+INVOICE DATE: July 02, 2023
+PAYMENT DUE DATE: July 17, 2023
+PURCHASE ORDER REFERENCE: PO-REF-7535
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Evergreen Asset Management
+Billing Address: 6120 Enterprise Way, Suite 601, Seattle, WA 98101
+Tax ID / EIN: 67-7511061
+Contact: billing@evergreenass.com | Tel: +1-687-555-5398
+
+BILLED TO / CUSTOMER:
+Quantum Dynamics Corp.
+Billing Address: 9325 Enterprise Way, Suite 192, Atlanta, GA 30303
+Shipping Address: 7022 Silicon Drive, Suite 728, Boston, MA 02108
+Customer Account ID: CUST-34426
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 5 | Unit Price: $3,200.00 | Line Total: $16,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 3 | Unit Price: $1,800.00 | Line Total: $5,400.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 2 | Unit Price: $18,500.00 | Line Total: $37,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $58,400.00
+ESTIMATED TAX (8.25%): $4,818.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $63,718.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 485520835
+Account Number: ****-****-2574
+Swift Code / BIC: EVERUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

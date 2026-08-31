@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-28803
+DATE OF ISSUE: May 27, 2023
+REQUIRED DELIVERY DATE: July 26, 2023
+REQUISITION ID: REQ-44431
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 5485 Silicon Drive, Suite 372, San Francisco, CA 94105
+Procurement Officer: Lucas Moretti (lucas.moretti@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Vanguard Software Solutions LLC
+Commercial Sales & Fulfillment
+Address: 3476 Innovation Boulevard, Suite 878, Denver, CO 80202
+Vendor Code: VEN-3619
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 8670 Innovation Boulevard, Suite 207, Los Angeles, CA 90012
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 8 | Unit Rate: $24,000.00 | Extended: $192,000.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 16 | Unit Rate: $9,500.00 | Extended: $152,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 4 | Unit Rate: $18,500.00 | Extended: $74,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $418,000.00
+ESTIMATED TAX & SURCHARGES: $31,350.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $449,800.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-28803) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Lucas Moretti
+Electronic Signature Verification ID: 0X253F7FEE
+Date Authorized: 2023-05-27

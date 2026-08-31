@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Crestline Retail Distribution
+REPORTING PERIOD: Q1 Fiscal Year 2022 (Ended August 16, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2022, Crestline Retail Distribution demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $137.03M, reflecting a 9.4% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $137.03M
+Cost of Goods Sold (COGS) & Hosting:               ($50.92M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $86.11M  (Gross Margin: 62.8%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $14.43M
+  - Sales & Marketing (S&M):                        $11.22M
+  - General & Administrative (G&A):                 $6.41M
+Total Operating Expenses:                          ($32.06M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $54.05M  (EBITDA Margin: 39.4%)
+Provision for Corporate Income Taxes:              ($9.73M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $42.34M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.63
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $74.55M
+  - Accounts Receivable (Net of Allowances):        $65.23M
+  - Short-Term Liquid Marketable Securities:        $46.60M
+Total Current Assets:                               $186.38M
+Property, Plant & Equipment, Goodwill, IP:          $354.14M
+TOTAL CONSOLIDATED ASSETS:                          $540.52M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $78.08M
+  - Long-Term Senior Secured Debt Notes:            $256.30M
+TOTAL LIABILITIES:                                  $334.38M
+TOTAL SHAREHOLDERS' EQUITY:                         $206.14M
+TOTAL LIABILITIES AND EQUITY:                       $540.52M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $47.57M. Free Cash Flow (FCF) reached $35.13M after accounting for capital expenditures of $12.43M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Mei Al-Mansoor (mei.al-mansoor@enterprise.com)
+Date of Filing: 2026-08-16

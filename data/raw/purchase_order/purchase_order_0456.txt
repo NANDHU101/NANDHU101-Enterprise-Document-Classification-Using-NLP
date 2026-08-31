@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-19652
+DATE OF ISSUE: February 03, 2024
+REQUIRED DELIVERY DATE: April 03, 2024
+REQUISITION ID: REQ-98735
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+BlueStone Capital Partners
+Corporate Procurement Division
+Address: 333 Silicon Drive, Suite 432, Atlanta, GA 30303
+Procurement Officer: Chen O'Connor (chen.o'connor@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Paramount Financial Advisors
+Commercial Sales & Fulfillment
+Address: 586 Innovation Boulevard, Suite 514, London, UK EC1A 1BB
+Vendor Code: VEN-2693
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: BlueStone Capital Partners Logistics Facility, 2620 Technology Parkway, Suite 253, Singapore, SG 018981
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 5 | Unit Rate: $4,600.00 | Extended: $23,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 19 | Unit Rate: $1,800.00 | Extended: $34,200.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 20 | Unit Rate: $8,500.00 | Extended: $170,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 9 | Unit Rate: $3,200.00 | Extended: $28,800.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $256,000.00
+ESTIMATED TAX & SURCHARGES: $19,200.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $276,000.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-19652) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Chen O'Connor
+Electronic Signature Verification ID: 0XF806ABCC
+Date Authorized: 2024-02-03

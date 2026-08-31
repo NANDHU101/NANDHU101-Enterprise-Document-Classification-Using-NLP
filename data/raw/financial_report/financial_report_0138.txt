@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: BlueStone Capital Partners
+REPORTING PERIOD: Q3 Fiscal Year 2024 (Ended May 20, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2024, BlueStone Capital Partners demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $310.75M, reflecting a 14.3% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $310.75M
+Cost of Goods Sold (COGS) & Hosting:               ($108.94M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $201.81M  (Gross Margin: 64.9%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $43.11M
+  - Sales & Marketing (S&M):                        $33.53M
+  - General & Administrative (G&A):                 $19.16M
+Total Operating Expenses:                          ($95.79M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $106.02M  (EBITDA Margin: 34.1%)
+Provision for Corporate Income Taxes:              ($19.08M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $78.53M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.65
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $92.75M
+  - Accounts Receivable (Net of Allowances):        $81.16M
+  - Short-Term Liquid Marketable Securities:        $57.97M
+Total Current Assets:                               $231.88M
+Property, Plant & Equipment, Goodwill, IP:          $399.29M
+TOTAL CONSOLIDATED ASSETS:                          $631.17M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $57.48M
+  - Long-Term Senior Secured Debt Notes:            $192.31M
+TOTAL LIABILITIES:                                  $249.79M
+TOTAL SHAREHOLDERS' EQUITY:                         $381.38M
+TOTAL LIABILITIES AND EQUITY:                       $631.17M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $93.30M. Free Cash Flow (FCF) reached $68.91M after accounting for capital expenditures of $24.38M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Marcus O'Connor (marcus.o'connor@enterprise.com)
+Date of Filing: 2023-05-20

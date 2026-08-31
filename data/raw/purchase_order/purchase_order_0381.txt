@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-66251
+DATE OF ISSUE: April 09, 2026
+REQUIRED DELIVERY DATE: April 23, 2026
+REQUISITION ID: REQ-94136
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Nexus Enterprise Technologies
+Corporate Procurement Division
+Address: 9054 Enterprise Way, Suite 250, Toronto, ON M5H 2N2
+Procurement Officer: Marcus Rodriguez (marcus.rodriguez@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Horizon Health Systems
+Commercial Sales & Fulfillment
+Address: 5558 Silicon Drive, Suite 413, Miami, FL 33101
+Vendor Code: VEN-7460
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Nexus Enterprise Technologies Logistics Facility, 5317 Innovation Boulevard, Suite 744, Chicago, IL 60601
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 7 | Unit Rate: $3,200.00 | Extended: $22,400.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 12 | Unit Rate: $8,500.00 | Extended: $102,000.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 7 | Unit Rate: $24,000.00 | Extended: $168,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $292,400.00
+ESTIMATED TAX & SURCHARGES: $21,930.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $314,780.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-66251) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Marcus Rodriguez
+Electronic Signature Verification ID: 0XB10DB698
+Date Authorized: 2026-04-09

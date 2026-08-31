@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-52661
+INVOICE DATE: July 11, 2024
+PAYMENT DUE DATE: July 26, 2024
+PURCHASE ORDER REFERENCE: PO-REF-3814
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Horizon Health Systems
+Billing Address: 7676 Technology Parkway, Suite 279, Denver, CO 80202
+Tax ID / EIN: 24-5164353
+Contact: billing@horizonhealt.com | Tel: +1-365-555-1692
+
+BILLED TO / CUSTOMER:
+Quantum Dynamics Corp.
+Billing Address: 1198 Innovation Boulevard, Suite 100, Austin, TX 78701
+Shipping Address: 4805 Innovation Boulevard, Suite 601, Los Angeles, CA 90012
+Customer Account ID: CUST-98804
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 3 | Unit Price: $1,800.00 | Line Total: $5,400.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 1 | Unit Price: $3,200.00 | Line Total: $3,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $8,600.00
+ESTIMATED TAX (10.00%): $860.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $9,610.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 716182316
+Account Number: ****-****-5575
+Swift Code / BIC: HORIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

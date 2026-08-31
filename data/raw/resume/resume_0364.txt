@@ -1,0 +1,43 @@
+CURRICULUM VITAE / RESUME
+================================================================================
+ALEXANDER RODRIGUEZ
+Los Angeles, CA | Phone: +1 (876) 746-8792 | Email: alexander.rodriguez@solutions.io
+LinkedIn: linkedin.com/in/alexander-rodriguez-400 | GitHub: github.com/alexanderrodriguez | Portfolio: alexanderrodriguezdev.io
+
+PROFESSIONAL SUMMARY:
+Results-driven Lead Enterprise Solutions Architect with over 7 years of experience architecting large-scale distributed systems, machine learning pipelines, and cloud-native infrastructure. Proven track record of optimizing system throughput, reducing latency, and delivering multi-million-dollar software initiatives.
+
+CORE TECHNICAL COMPETENCIES:
+* Languages & Frameworks: Spark, System Design, React, FastAPI, Kubernetes, Git, AWS, Cross-functional Coordination, P&L Management, Strategic Planning
+* Tools & Infrastructure: Docker, Kubernetes, Terraform, Helm, Prometheus, Grafana, PostgreSQL, Redis, Apache Kafka
+* Methodologies: Agile/Scrum, Test-Driven Development (TDD), CI/CD, MLOps, Zero-Trust Architecture
+
+PROFESSIONAL WORK EXPERIENCE:
+
+Vanguard Software Solutions LLC — Los Angeles, CA
+Position: Lead / Staff Lead Enterprise Solutions Architect (2021 – Present)
+- Architected enterprise-grade microservices handling 26M daily requests with 99.99% uptime.
+- Spearheaded the design and deployment of automated end-to-end NLP and data processing pipelines, reducing operational latency by 59%.
+- Mentored a cross-functional engineering team of 13 developers and championed best practices in code quality and automated testing.
+- Partnered with executive leadership to define technical roadmaps, quarterly OKRs, and system scalability goals.
+
+Atlas Manufacturing Co. — Remote / Hybrid
+Position: Senior Software / Data Engineer (2022 – 2021)
+- Built high-throughput ETL data streaming pipelines utilizing Apache Spark, Kafka, and Python to ingest 5TB+ daily telemetry.
+- Implemented automated monitoring, alerting, and automated rollback strategies using Prometheus and Kubernetes.
+- Improved database indexing and caching layers, cutting average API response times from 450ms to 65ms.
+
+Trident Maritime Logistics — Los Angeles, CA
+Position: Software Engineer (2020 – 2022)
+- Developed customer-facing REST APIs and reactive web interfaces using modern frameworks.
+- Authored comprehensive unit and integration test suites, increasing code coverage from 62% to 94%.
+
+EDUCATION:
+- Master of Science in Data Science and Advanced Analytics | Columbia University (Class of 2020)
+- Juris Doctor (JD) in Corporate Law & Intellectual Property | ETH Zurich (Class of 2017)
+
+CERTIFICATIONS & HONORS:
+- AWS Certified Solutions Architect – Professional (SAP-C02)
+- Certified Kubernetes Administrator (CKA) - Cloud Native Computing Foundation
+- First Place Winner: Enterprise Hackathon 2023
+- Published Co-author: "Scalable Text Classification for Enterprise Document Pipelines"

@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-30644
+DATE OF ISSUE: September 26, 2024
+REQUIRED DELIVERY DATE: October 26, 2024
+REQUISITION ID: REQ-12540
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Starlight Media Group
+Corporate Procurement Division
+Address: 5411 Market Street, Suite 142, London, UK EC1A 1BB
+Procurement Officer: Dmitri Chen (dmitri.chen@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Nexus Enterprise Technologies
+Commercial Sales & Fulfillment
+Address: 3029 Enterprise Way, Suite 419, Denver, CO 80202
+Vendor Code: VEN-6545
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Starlight Media Group Logistics Facility, 1399 Technology Parkway, Suite 250, New York, NY 10001
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 5 | Unit Rate: $18,500.00 | Extended: $92,500.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 15 | Unit Rate: $7,500.00 | Extended: $112,500.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 2 | Unit Rate: $1,800.00 | Extended: $3,600.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 9 | Unit Rate: $24,000.00 | Extended: $216,000.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 8 | Unit Rate: $9,500.00 | Extended: $76,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $500,600.00
+ESTIMATED TAX & SURCHARGES: $37,545.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $538,395.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-30644) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri Chen
+Electronic Signature Verification ID: 0XBE5CF007
+Date Authorized: 2024-09-26

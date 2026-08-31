@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-16056
+DATE OF ISSUE: March 19, 2026
+REQUIRED DELIVERY DATE: April 02, 2026
+REQUISITION ID: REQ-65190
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Acrobyte Cloud Systems
+Corporate Procurement Division
+Address: 8009 Lexington Avenue, Suite 167, Singapore, SG 018981
+Procurement Officer: Dmitri Sinclair (dmitri.sinclair@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+AeroTech Aerospace Industries
+Commercial Sales & Fulfillment
+Address: 6916 Technology Parkway, Suite 610, San Francisco, CA 94105
+Vendor Code: VEN-3413
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Acrobyte Cloud Systems Logistics Facility, 784 Wall Street, Suite 636, Los Angeles, CA 90012
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 16 | Unit Rate: $9,500.00 | Extended: $152,000.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 14 | Unit Rate: $14,500.00 | Extended: $203,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $355,000.00
+ESTIMATED TAX & SURCHARGES: $26,625.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $381,875.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-16056) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri Sinclair
+Electronic Signature Verification ID: 0XE87652B5
+Date Authorized: 2026-03-19

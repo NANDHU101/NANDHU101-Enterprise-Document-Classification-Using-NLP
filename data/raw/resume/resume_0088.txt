@@ -1,0 +1,43 @@
+CURRICULUM VITAE / RESUME
+================================================================================
+DAVID NAKAMURA
+London, UK | Phone: +1 (485) 440-5114 | Email: david.nakamura@corporation.net
+LinkedIn: linkedin.com/in/david-nakamura-248 | GitHub: github.com/davidnakamura | Portfolio: davidnakamuradev.io
+
+PROFESSIONAL SUMMARY:
+Results-driven Senior Machine Learning Engineer & NLP Specialist with over 11 years of experience architecting large-scale distributed systems, machine learning pipelines, and cloud-native infrastructure. Proven track record of optimizing system throughput, reducing latency, and delivering multi-million-dollar software initiatives.
+
+CORE TECHNICAL COMPETENCIES:
+* Languages & Frameworks: AWS, TypeScript, Spark, Scikit-Learn, Kubernetes, System Design, TensorFlow, Budget Allocation, Strategic Planning, Cross-functional Coordination
+* Tools & Infrastructure: Docker, Kubernetes, Terraform, Helm, Prometheus, Grafana, PostgreSQL, Redis, Apache Kafka
+* Methodologies: Agile/Scrum, Test-Driven Development (TDD), CI/CD, MLOps, Zero-Trust Architecture
+
+PROFESSIONAL WORK EXPERIENCE:
+
+Apex Global Logistics Inc. — London, UK
+Position: Lead / Staff Senior Machine Learning Engineer (2021 – Present)
+- Architected enterprise-grade microservices handling 51M daily requests with 99.99% uptime.
+- Spearheaded the design and deployment of automated end-to-end NLP and data processing pipelines, reducing operational latency by 58%.
+- Mentored a cross-functional engineering team of 8 developers and championed best practices in code quality and automated testing.
+- Partnered with executive leadership to define technical roadmaps, quarterly OKRs, and system scalability goals.
+
+Trident Maritime Logistics — Remote / Hybrid
+Position: Senior Software / Data Engineer (2017 – 2021)
+- Built high-throughput ETL data streaming pipelines utilizing Apache Spark, Kafka, and Python to ingest 5TB+ daily telemetry.
+- Implemented automated monitoring, alerting, and automated rollback strategies using Prometheus and Kubernetes.
+- Improved database indexing and caching layers, cutting average API response times from 450ms to 65ms.
+
+Acrobyte Cloud Systems — London, UK
+Position: Software Engineer (2015 – 2017)
+- Developed customer-facing REST APIs and reactive web interfaces using modern frameworks.
+- Authored comprehensive unit and integration test suites, increasing code coverage from 62% to 94%.
+
+EDUCATION:
+- Bachelor of Business Administration (Finance & Operations) | Massachusetts Institute of Technology (MIT) (Class of 2015)
+- Master of Science in Data Science and Advanced Analytics | Columbia University (Class of 2013)
+
+CERTIFICATIONS & HONORS:
+- AWS Certified Solutions Architect – Professional (SAP-C02)
+- Certified Kubernetes Administrator (CKA) - Cloud Native Computing Foundation
+- First Place Winner: Enterprise Hackathon 2024
+- Published Co-author: "Scalable Text Classification for Enterprise Document Pipelines"

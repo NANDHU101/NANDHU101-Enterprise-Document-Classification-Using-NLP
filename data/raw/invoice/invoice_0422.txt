@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-11430
+INVOICE DATE: June 18, 2024
+PAYMENT DUE DATE: July 18, 2024
+PURCHASE ORDER REFERENCE: PO-REF-5885
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Pinnacle Industrial Supplies
+Billing Address: 5246 Market Street, Suite 380, Sydney, NSW 2000
+Tax ID / EIN: 68-5629663
+Contact: billing@pinnacleindu.com | Tel: +1-402-555-8427
+
+BILLED TO / CUSTOMER:
+Atlas Manufacturing Co.
+Billing Address: 4765 Technology Parkway, Suite 231, Miami, FL 33101
+Shipping Address: 5388 Market Street, Suite 153, San Francisco, CA 94105
+Customer Account ID: CUST-52799
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 7 | Unit Price: $24,000.00 | Line Total: $168,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 2 | Unit Price: $1,250.00 | Line Total: $2,500.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 6 | Unit Price: $18,500.00 | Line Total: $111,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $281,500.00
+ESTIMATED TAX (10.00%): $28,150.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $309,800.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 737636286
+Account Number: ****-****-8276
+Swift Code / BIC: PINNUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

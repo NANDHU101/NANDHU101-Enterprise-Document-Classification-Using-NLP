@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-90636
+INVOICE DATE: May 11, 2024
+PAYMENT DUE DATE: June 25, 2024
+PURCHASE ORDER REFERENCE: PO-REF-5954
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Atlas Manufacturing Co.
+Billing Address: 996 Wall Street, Suite 765, Singapore, SG 018981
+Tax ID / EIN: 23-6594923
+Contact: billing@atlasmanufac.com | Tel: +1-808-555-2595
+
+BILLED TO / CUSTOMER:
+Nexus Enterprise Technologies
+Billing Address: 4860 Enterprise Way, Suite 807, Denver, CO 80202
+Shipping Address: 5528 Silicon Drive, Suite 224, New York, NY 10001
+Customer Account ID: CUST-86626
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 5 | Unit Price: $7,500.00 | Line Total: $37,500.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 1 | Unit Price: $9,500.00 | Line Total: $9,500.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 7 | Unit Price: $6,800.00 | Line Total: $47,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $94,600.00
+ESTIMATED TAX (8.00%): $7,568.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $102,668.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 158353824
+Account Number: ****-****-2387
+Swift Code / BIC: ATLAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

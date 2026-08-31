@@ -1,0 +1,43 @@
+CURRICULUM VITAE / RESUME
+================================================================================
+ELENA O'CONNOR
+Sydney, NSW | Phone: +1 (349) 864-7321 | Email: elena.o'connor@corporation.net
+LinkedIn: linkedin.com/in/elena-o'connor-145 | GitHub: github.com/elenao'connor | Portfolio: elenao'connordev.io
+
+PROFESSIONAL SUMMARY:
+Results-driven Principal Full Stack Cloud Developer with over 9 years of experience architecting large-scale distributed systems, machine learning pipelines, and cloud-native infrastructure. Proven track record of optimizing system throughput, reducing latency, and delivering multi-million-dollar software initiatives.
+
+CORE TECHNICAL COMPETENCIES:
+* Languages & Frameworks: System Design, PyTorch, SQL, NLP, FastAPI, Kubernetes, Spark, Market Analysis, P&L Management, Budget Allocation
+* Tools & Infrastructure: Docker, Kubernetes, Terraform, Helm, Prometheus, Grafana, PostgreSQL, Redis, Apache Kafka
+* Methodologies: Agile/Scrum, Test-Driven Development (TDD), CI/CD, MLOps, Zero-Trust Architecture
+
+PROFESSIONAL WORK EXPERIENCE:
+
+Starlight Media Group — Sydney, NSW
+Position: Lead / Staff Principal Full Stack Cloud Developer (2021 – Present)
+- Architected enterprise-grade microservices handling 69M daily requests with 99.99% uptime.
+- Spearheaded the design and deployment of automated end-to-end NLP and data processing pipelines, reducing operational latency by 37%.
+- Mentored a cross-functional engineering team of 12 developers and championed best practices in code quality and automated testing.
+- Partnered with executive leadership to define technical roadmaps, quarterly OKRs, and system scalability goals.
+
+Vanguard Software Solutions LLC — Remote / Hybrid
+Position: Senior Software / Data Engineer (2020 – 2021)
+- Built high-throughput ETL data streaming pipelines utilizing Apache Spark, Kafka, and Python to ingest 5TB+ daily telemetry.
+- Implemented automated monitoring, alerting, and automated rollback strategies using Prometheus and Kubernetes.
+- Improved database indexing and caching layers, cutting average API response times from 450ms to 65ms.
+
+Atlas Manufacturing Co. — Sydney, NSW
+Position: Software Engineer (2018 – 2020)
+- Developed customer-facing REST APIs and reactive web interfaces using modern frameworks.
+- Authored comprehensive unit and integration test suites, increasing code coverage from 62% to 94%.
+
+EDUCATION:
+- Master of Science in Data Science and Advanced Analytics | University of Toronto (Class of 2018)
+- Bachelor of Business Administration (Finance & Operations) | Harvard Business School (Class of 2015)
+
+CERTIFICATIONS & HONORS:
+- AWS Certified Solutions Architect – Professional (SAP-C02)
+- Certified Kubernetes Administrator (CKA) - Cloud Native Computing Foundation
+- First Place Winner: Enterprise Hackathon 2020
+- Published Co-author: "Scalable Text Classification for Enterprise Document Pipelines"

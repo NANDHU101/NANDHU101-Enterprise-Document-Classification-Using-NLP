@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-25465
+INVOICE DATE: December 21, 2024
+PAYMENT DUE DATE: January 20, 2025
+PURCHASE ORDER REFERENCE: PO-REF-7024
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 2176 Innovation Boulevard, Suite 389, Austin, TX 78701
+Tax ID / EIN: 15-6270157
+Contact: billing@omnicorpinte.com | Tel: +1-558-555-5001
+
+BILLED TO / CUSTOMER:
+BlueStone Capital Partners
+Billing Address: 4890 Technology Parkway, Suite 507, Miami, FL 33101
+Shipping Address: 7943 Lexington Avenue, Suite 772, San Francisco, CA 94105
+Customer Account ID: CUST-20066
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 2 | Unit Price: $1,800.00 | Line Total: $3,600.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 10 | Unit Price: $1,250.00 | Line Total: $12,500.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 1 | Unit Price: $14,500.00 | Line Total: $14,500.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 4 | Unit Price: $7,500.00 | Line Total: $30,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $60,600.00
+ESTIMATED TAX (10.00%): $6,060.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $66,660.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 182261164
+Account Number: ****-****-1928
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

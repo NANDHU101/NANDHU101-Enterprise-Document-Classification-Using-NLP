@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Horizon Health Systems
+REPORTING PERIOD: Q4 Fiscal Year 2025 (Ended June 07, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2025, Horizon Health Systems demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $371.06M, reflecting a 20.7% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $371.06M
+Cost of Goods Sold (COGS) & Hosting:               ($190.22M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $180.84M  (Gross Margin: 48.7%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $54.71M
+  - Sales & Marketing (S&M):                        $42.56M
+  - General & Administrative (G&A):                 $24.32M
+Total Operating Expenses:                          ($121.59M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $59.25M  (EBITDA Margin: 16.0%)
+Provision for Corporate Income Taxes:              ($10.66M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $46.96M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.13
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $109.81M
+  - Accounts Receivable (Net of Allowances):        $96.09M
+  - Short-Term Liquid Marketable Securities:        $68.63M
+Total Current Assets:                               $274.53M
+Property, Plant & Equipment, Goodwill, IP:          $302.75M
+TOTAL CONSOLIDATED ASSETS:                          $577.28M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $64.22M
+  - Long-Term Senior Secured Debt Notes:            $249.16M
+TOTAL LIABILITIES:                                  $313.38M
+TOTAL SHAREHOLDERS' EQUITY:                         $263.90M
+TOTAL LIABILITIES AND EQUITY:                       $577.28M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $52.14M. Free Cash Flow (FCF) reached $38.51M after accounting for capital expenditures of $13.63M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: James Moretti (james.moretti@enterprise.com)
+Date of Filing: 2026-06-07

@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-24733
+INVOICE DATE: August 09, 2025
+PAYMENT DUE DATE: October 08, 2025
+PURCHASE ORDER REFERENCE: PO-REF-8793
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Nexus Enterprise Technologies
+Billing Address: 8533 Technology Parkway, Suite 246, Toronto, ON M5H 2N2
+Tax ID / EIN: 38-2378902
+Contact: billing@nexusenterpr.com | Tel: +1-961-555-2553
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 6716 Wall Street, Suite 729, Sydney, NSW 2000
+Shipping Address: 1824 Technology Parkway, Suite 356, Seattle, WA 98101
+Customer Account ID: CUST-34199
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 8 | Unit Price: $3,200.00 | Line Total: $25,600.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 5 | Unit Price: $7,500.00 | Line Total: $37,500.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 3 | Unit Price: $1,250.00 | Line Total: $3,750.00
+  - Annual ERP Software Subscription & Support | Qty: 6 | Unit Price: $24,000.00 | Line Total: $144,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 9 | Unit Price: $4,600.00 | Line Total: $41,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $252,250.00
+ESTIMATED TAX (8.25%): $20,810.62
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $273,060.62
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 235112134
+Account Number: ****-****-4593
+Swift Code / BIC: NEXUUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

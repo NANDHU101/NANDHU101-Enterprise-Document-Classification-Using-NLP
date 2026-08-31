@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-40785
+DATE OF ISSUE: June 20, 2026
+REQUIRED DELIVERY DATE: July 20, 2026
+REQUISITION ID: REQ-67765
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Atlas Manufacturing Co.
+Corporate Procurement Division
+Address: 3828 Lexington Avenue, Suite 202, Toronto, ON M5H 2N2
+Procurement Officer: Marcus Washington (marcus.washington@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Pinnacle Industrial Supplies
+Commercial Sales & Fulfillment
+Address: 2938 Silicon Drive, Suite 387, Seattle, WA 98101
+Vendor Code: VEN-4754
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Atlas Manufacturing Co. Logistics Facility, 8800 Enterprise Way, Suite 139, Los Angeles, CA 90012
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 3 | Unit Rate: $24,000.00 | Extended: $72,000.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 12 | Unit Rate: $11,200.00 | Extended: $134,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $206,400.00
+ESTIMATED TAX & SURCHARGES: $15,480.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $222,680.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-40785) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Marcus Washington
+Electronic Signature Verification ID: 0X5EFEDE13
+Date Authorized: 2026-06-20

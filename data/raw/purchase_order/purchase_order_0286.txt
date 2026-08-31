@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-18337
+DATE OF ISSUE: October 23, 2023
+REQUIRED DELIVERY DATE: December 22, 2023
+REQUISITION ID: REQ-87159
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Trident Maritime Logistics
+Corporate Procurement Division
+Address: 7077 Technology Parkway, Suite 385, Austin, TX 78701
+Procurement Officer: Priya O'Connor (priya.o'connor@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Pinnacle Industrial Supplies
+Commercial Sales & Fulfillment
+Address: 9565 Wall Street, Suite 476, London, UK EC1A 1BB
+Vendor Code: VEN-2971
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Trident Maritime Logistics Logistics Facility, 455 Wall Street, Suite 740, Atlanta, GA 30303
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 14 | Unit Rate: $14,500.00 | Extended: $203,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 12 | Unit Rate: $6,800.00 | Extended: $81,600.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 14 | Unit Rate: $4,600.00 | Extended: $64,400.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 17 | Unit Rate: $11,200.00 | Extended: $190,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $539,400.00
+ESTIMATED TAX & SURCHARGES: $40,455.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $580,305.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-18337) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Priya O'Connor
+Electronic Signature Verification ID: 0X3359DA56
+Date Authorized: 2023-10-23

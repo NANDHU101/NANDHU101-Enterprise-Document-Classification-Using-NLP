@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-74418
+INVOICE DATE: November 27, 2024
+PAYMENT DUE DATE: January 26, 2025
+PURCHASE ORDER REFERENCE: PO-REF-1381
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Synergy Global Trading Ltd.
+Billing Address: 4287 Silicon Drive, Suite 257, San Francisco, CA 94105
+Tax ID / EIN: 49-7832964
+Contact: billing@synergygloba.com | Tel: +1-894-555-3772
+
+BILLED TO / CUSTOMER:
+Atlas Manufacturing Co.
+Billing Address: 1065 Enterprise Way, Suite 285, Boston, MA 02108
+Shipping Address: 545 Lexington Avenue, Suite 405, New York, NY 10001
+Customer Account ID: CUST-61110
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 6 | Unit Price: $1,800.00 | Line Total: $10,800.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 7 | Unit Price: $1,250.00 | Line Total: $8,750.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 5 | Unit Price: $9,500.00 | Line Total: $47,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $67,050.00
+ESTIMATED TAX (5.00%): $3,352.50
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $70,402.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 254655603
+Account Number: ****-****-3992
+Swift Code / BIC: SYNEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

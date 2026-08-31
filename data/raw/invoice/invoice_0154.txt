@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-36712
+INVOICE DATE: December 07, 2025
+PAYMENT DUE DATE: January 21, 2026
+PURCHASE ORDER REFERENCE: PO-REF-9952
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Synergy Global Trading Ltd.
+Billing Address: 6001 Silicon Drive, Suite 119, San Francisco, CA 94105
+Tax ID / EIN: 47-7484783
+Contact: billing@synergygloba.com | Tel: +1-436-555-7237
+
+BILLED TO / CUSTOMER:
+Starlight Media Group
+Billing Address: 8431 Lexington Avenue, Suite 423, San Francisco, CA 94105
+Shipping Address: 8040 Silicon Drive, Suite 644, Miami, FL 33101
+Customer Account ID: CUST-21537
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 5 | Unit Price: $7,500.00 | Line Total: $37,500.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 3 | Unit Price: $3,200.00 | Line Total: $9,600.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 1 | Unit Price: $1,250.00 | Line Total: $1,250.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 5 | Unit Price: $1,800.00 | Line Total: $9,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 4 | Unit Price: $6,800.00 | Line Total: $27,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $84,550.00
+ESTIMATED TAX (8.25%): $6,975.38
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $91,525.38
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 517304549
+Account Number: ****-****-5445
+Swift Code / BIC: SYNEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-69589
+INVOICE DATE: August 23, 2023
+PAYMENT DUE DATE: September 22, 2023
+PURCHASE ORDER REFERENCE: PO-REF-7243
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Atlas Manufacturing Co.
+Billing Address: 635 Market Street, Suite 257, New York, NY 10001
+Tax ID / EIN: 57-9706758
+Contact: billing@atlasmanufac.com | Tel: +1-959-555-6201
+
+BILLED TO / CUSTOMER:
+Starlight Media Group
+Billing Address: 5590 Technology Parkway, Suite 540, Miami, FL 33101
+Shipping Address: 4062 Enterprise Way, Suite 297, Atlanta, GA 30303
+Customer Account ID: CUST-90775
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 1 | Unit Price: $8,500.00 | Line Total: $8,500.00
+  - Data Warehouse ETL Migration Consulting | Qty: 6 | Unit Price: $11,200.00 | Line Total: $67,200.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 4 | Unit Price: $4,600.00 | Line Total: $18,400.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 9 | Unit Price: $1,800.00 | Line Total: $16,200.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 5 | Unit Price: $9,500.00 | Line Total: $47,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $157,800.00
+ESTIMATED TAX (8.25%): $13,018.50
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $171,168.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 104464143
+Account Number: ****-****-7792
+Swift Code / BIC: ATLAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

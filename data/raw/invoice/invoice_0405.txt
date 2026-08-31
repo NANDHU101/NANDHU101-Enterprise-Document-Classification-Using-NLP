@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-30830
+INVOICE DATE: May 17, 2023
+PAYMENT DUE DATE: June 16, 2023
+PURCHASE ORDER REFERENCE: PO-REF-9004
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Nexus Enterprise Technologies
+Billing Address: 3389 Technology Parkway, Suite 136, Los Angeles, CA 90012
+Tax ID / EIN: 70-9033263
+Contact: billing@nexusenterpr.com | Tel: +1-311-555-2825
+
+BILLED TO / CUSTOMER:
+OmniCorp International
+Billing Address: 3846 Market Street, Suite 497, Singapore, SG 018981
+Shipping Address: 3122 Market Street, Suite 810, Toronto, ON M5H 2N2
+Customer Account ID: CUST-18834
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 9 | Unit Price: $3,200.00 | Line Total: $28,800.00
+  - Annual ERP Software Subscription & Support | Qty: 5 | Unit Price: $24,000.00 | Line Total: $120,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 5 | Unit Price: $1,800.00 | Line Total: $9,000.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 10 | Unit Price: $18,500.00 | Line Total: $185,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $342,800.00
+ESTIMATED TAX (8.25%): $28,281.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $371,081.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 192881954
+Account Number: ****-****-9158
+Swift Code / BIC: NEXUUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

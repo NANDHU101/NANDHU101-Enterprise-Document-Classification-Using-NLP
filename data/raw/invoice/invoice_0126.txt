@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-76476
+INVOICE DATE: April 06, 2026
+PAYMENT DUE DATE: June 05, 2026
+PURCHASE ORDER REFERENCE: PO-REF-1511
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Nexus Enterprise Technologies
+Billing Address: 8310 Enterprise Way, Suite 506, San Francisco, CA 94105
+Tax ID / EIN: 56-9424968
+Contact: billing@nexusenterpr.com | Tel: +1-210-555-4913
+
+BILLED TO / CUSTOMER:
+BlueStone Capital Partners
+Billing Address: 2817 Silicon Drive, Suite 243, Los Angeles, CA 90012
+Shipping Address: 7410 Technology Parkway, Suite 679, Austin, TX 78701
+Customer Account ID: CUST-84162
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 9 | Unit Price: $1,250.00 | Line Total: $11,250.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 9 | Unit Price: $9,500.00 | Line Total: $85,500.00
+  - Annual ERP Software Subscription & Support | Qty: 8 | Unit Price: $24,000.00 | Line Total: $192,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $288,750.00
+ESTIMATED TAX (8.00%): $23,100.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $312,200.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 243753906
+Account Number: ****-****-8613
+Swift Code / BIC: NEXUUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

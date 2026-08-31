@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-99065
+INVOICE DATE: November 09, 2024
+PAYMENT DUE DATE: November 24, 2024
+PURCHASE ORDER REFERENCE: PO-REF-9785
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Frontier Renewable Energies
+Billing Address: 1994 Innovation Boulevard, Suite 690, Sydney, NSW 2000
+Tax ID / EIN: 34-5273534
+Contact: billing@frontierrene.com | Tel: +1-245-555-8144
+
+BILLED TO / CUSTOMER:
+Summit Biotech Labs
+Billing Address: 127 Enterprise Way, Suite 651, Sydney, NSW 2000
+Shipping Address: 3328 Wall Street, Suite 171, Atlanta, GA 30303
+Customer Account ID: CUST-97062
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 10 | Unit Price: $24,000.00 | Line Total: $240,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 5 | Unit Price: $3,200.00 | Line Total: $16,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $256,000.00
+ESTIMATED TAX (5.00%): $12,800.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $268,800.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 568574364
+Account Number: ****-****-9379
+Swift Code / BIC: FRONUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

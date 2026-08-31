@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-29198
+INVOICE DATE: March 28, 2023
+PAYMENT DUE DATE: May 12, 2023
+PURCHASE ORDER REFERENCE: PO-REF-5758
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Evergreen Asset Management
+Billing Address: 4072 Market Street, Suite 643, Dallas, TX 75201
+Tax ID / EIN: 38-4906349
+Contact: billing@evergreenass.com | Tel: +1-253-555-2641
+
+BILLED TO / CUSTOMER:
+Atlas Manufacturing Co.
+Billing Address: 6871 Wall Street, Suite 583, London, UK EC1A 1BB
+Shipping Address: 1747 Lexington Avenue, Suite 240, Toronto, ON M5H 2N2
+Customer Account ID: CUST-10679
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 5 | Unit Price: $11,200.00 | Line Total: $56,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 8 | Unit Price: $4,600.00 | Line Total: $36,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $92,800.00
+ESTIMATED TAX (8.00%): $7,424.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $100,374.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 217281149
+Account Number: ****-****-4920
+Swift Code / BIC: EVERUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

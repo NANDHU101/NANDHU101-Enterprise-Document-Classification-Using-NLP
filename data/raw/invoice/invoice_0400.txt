@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-79352
+INVOICE DATE: January 10, 2023
+PAYMENT DUE DATE: February 24, 2023
+PURCHASE ORDER REFERENCE: PO-REF-1206
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+BlueStone Capital Partners
+Billing Address: 7320 Lexington Avenue, Suite 890, Singapore, SG 018981
+Tax ID / EIN: 32-9511563
+Contact: billing@bluestonecap.com | Tel: +1-352-555-8292
+
+BILLED TO / CUSTOMER:
+Starlight Media Group
+Billing Address: 597 Enterprise Way, Suite 650, New York, NY 10001
+Shipping Address: 2070 Silicon Drive, Suite 419, Sydney, NSW 2000
+Customer Account ID: CUST-48198
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 3 | Unit Price: $24,000.00 | Line Total: $72,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 4 | Unit Price: $1,250.00 | Line Total: $5,000.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 10 | Unit Price: $7,500.00 | Line Total: $75,000.00
+  - Data Warehouse ETL Migration Consulting | Qty: 8 | Unit Price: $11,200.00 | Line Total: $89,600.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 3 | Unit Price: $8,500.00 | Line Total: $25,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $267,100.00
+ESTIMATED TAX (8.00%): $21,368.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $288,818.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 716311712
+Account Number: ****-****-3898
+Swift Code / BIC: BLUEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-47212
+DATE OF ISSUE: January 27, 2023
+REQUIRED DELIVERY DATE: February 26, 2023
+REQUISITION ID: REQ-69293
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Horizon Health Systems
+Corporate Procurement Division
+Address: 1997 Technology Parkway, Suite 900, Boston, MA 02108
+Procurement Officer: Kavita Novak (kavita.novak@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Starlight Media Group
+Commercial Sales & Fulfillment
+Address: 1767 Lexington Avenue, Suite 352, San Francisco, CA 94105
+Vendor Code: VEN-6685
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Horizon Health Systems Logistics Facility, 586 Silicon Drive, Suite 892, Singapore, SG 018981
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 11 | Unit Rate: $11,200.00 | Extended: $123,200.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 3 | Unit Rate: $7,500.00 | Extended: $22,500.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 2 | Unit Rate: $18,500.00 | Extended: $37,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $182,700.00
+ESTIMATED TAX & SURCHARGES: $13,702.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $196,852.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-47212) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Kavita Novak
+Electronic Signature Verification ID: 0X607DBC11
+Date Authorized: 2023-01-27

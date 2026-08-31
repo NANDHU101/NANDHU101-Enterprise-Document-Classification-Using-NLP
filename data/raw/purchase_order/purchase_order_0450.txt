@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-10921
+DATE OF ISSUE: November 07, 2026
+REQUIRED DELIVERY DATE: January 06, 2027
+REQUISITION ID: REQ-93021
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Paramount Financial Advisors
+Corporate Procurement Division
+Address: 5479 Lexington Avenue, Suite 149, Atlanta, GA 30303
+Procurement Officer: Liam Johansson (liam.johansson@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Optima Communications Inc.
+Commercial Sales & Fulfillment
+Address: 3709 Technology Parkway, Suite 793, Los Angeles, CA 90012
+Vendor Code: VEN-8958
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Paramount Financial Advisors Logistics Facility, 8963 Enterprise Way, Suite 461, Dallas, TX 75201
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 20 | Unit Rate: $6,800.00 | Extended: $136,000.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 17 | Unit Rate: $14,500.00 | Extended: $246,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $382,500.00
+ESTIMATED TAX & SURCHARGES: $28,687.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $411,987.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-10921) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Liam Johansson
+Electronic Signature Verification ID: 0XF1EC7D8B
+Date Authorized: 2026-11-07

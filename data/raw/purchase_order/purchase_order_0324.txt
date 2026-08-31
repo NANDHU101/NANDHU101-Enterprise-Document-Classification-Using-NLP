@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-42055
+DATE OF ISSUE: July 29, 2024
+REQUIRED DELIVERY DATE: September 27, 2024
+REQUISITION ID: REQ-14132
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Synergy Global Trading Ltd.
+Corporate Procurement Division
+Address: 9114 Lexington Avenue, Suite 801, Seattle, WA 98101
+Procurement Officer: Elena Patel (elena.patel@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+BlueStone Capital Partners
+Commercial Sales & Fulfillment
+Address: 1358 Silicon Drive, Suite 496, Dallas, TX 75201
+Vendor Code: VEN-9568
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Synergy Global Trading Ltd. Logistics Facility, 2091 Lexington Avenue, Suite 752, Toronto, ON M5H 2N2
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 9 | Unit Rate: $3,200.00 | Extended: $28,800.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 19 | Unit Rate: $1,250.00 | Extended: $23,750.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 19 | Unit Rate: $8,500.00 | Extended: $161,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $214,050.00
+ESTIMATED TAX & SURCHARGES: $16,053.75
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $230,353.75
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-42055) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Elena Patel
+Electronic Signature Verification ID: 0X793C3019
+Date Authorized: 2024-07-29

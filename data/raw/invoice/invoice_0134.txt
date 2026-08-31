@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-55544
+INVOICE DATE: April 08, 2024
+PAYMENT DUE DATE: May 08, 2024
+PURCHASE ORDER REFERENCE: PO-REF-5530
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Summit Biotech Labs
+Billing Address: 6278 Enterprise Way, Suite 888, Denver, CO 80202
+Tax ID / EIN: 41-6698561
+Contact: billing@summitbiotec.com | Tel: +1-994-555-8517
+
+BILLED TO / CUSTOMER:
+Acrobyte Cloud Systems
+Billing Address: 7648 Enterprise Way, Suite 128, Singapore, SG 018981
+Shipping Address: 7996 Market Street, Suite 169, Chicago, IL 60601
+Customer Account ID: CUST-60157
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 7 | Unit Price: $1,800.00 | Line Total: $12,600.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 9 | Unit Price: $7,500.00 | Line Total: $67,500.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 2 | Unit Price: $1,250.00 | Line Total: $2,500.00
+  - Annual ERP Software Subscription & Support | Qty: 9 | Unit Price: $24,000.00 | Line Total: $216,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 2 | Unit Price: $3,200.00 | Line Total: $6,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $305,000.00
+ESTIMATED TAX (8.25%): $25,162.50
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $330,512.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 845382835
+Account Number: ****-****-8254
+Swift Code / BIC: SUMMUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

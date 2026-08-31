@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Optima Communications Inc.
+REPORTING PERIOD: Q1 Fiscal Year 2025 (Ended September 12, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2025, Optima Communications Inc. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $339.37M, reflecting a 19.0% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $339.37M
+Cost of Goods Sold (COGS) & Hosting:               ($151.91M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $187.45M  (Gross Margin: 55.2%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $41.81M
+  - Sales & Marketing (S&M):                        $32.52M
+  - General & Administrative (G&A):                 $18.58M
+Total Operating Expenses:                          ($92.90M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $94.55M  (EBITDA Margin: 27.9%)
+Provision for Corporate Income Taxes:              ($17.02M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $78.90M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.83
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $101.18M
+  - Accounts Receivable (Net of Allowances):        $88.53M
+  - Short-Term Liquid Marketable Securities:        $63.23M
+Total Current Assets:                               $252.94M
+Property, Plant & Equipment, Goodwill, IP:          $430.34M
+TOTAL CONSOLIDATED ASSETS:                          $683.27M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $56.45M
+  - Long-Term Senior Secured Debt Notes:            $245.82M
+TOTAL LIABILITIES:                                  $302.27M
+TOTAL SHAREHOLDERS' EQUITY:                         $381.00M
+TOTAL LIABILITIES AND EQUITY:                       $683.27M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $83.21M. Free Cash Flow (FCF) reached $61.46M after accounting for capital expenditures of $21.75M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Chen Rodriguez (chen.rodriguez@corporation.net)
+Date of Filing: 2023-09-12

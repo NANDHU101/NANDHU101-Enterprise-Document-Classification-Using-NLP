@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-22705
+DATE OF ISSUE: January 27, 2023
+REQUIRED DELIVERY DATE: February 10, 2023
+REQUISITION ID: REQ-15896
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Optima Communications Inc.
+Corporate Procurement Division
+Address: 2502 Lexington Avenue, Suite 736, Boston, MA 02108
+Procurement Officer: Kavita Sinclair (kavita.sinclair@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Synergy Global Trading Ltd.
+Commercial Sales & Fulfillment
+Address: 9665 Enterprise Way, Suite 172, London, UK EC1A 1BB
+Vendor Code: VEN-4248
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Optima Communications Inc. Logistics Facility, 8548 Innovation Boulevard, Suite 315, Seattle, WA 98101
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 17 | Unit Rate: $18,500.00 | Extended: $314,500.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 13 | Unit Rate: $3,200.00 | Extended: $41,600.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 3 | Unit Rate: $8,500.00 | Extended: $25,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $381,600.00
+ESTIMATED TAX & SURCHARGES: $28,620.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $410,470.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-22705) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Kavita Sinclair
+Electronic Signature Verification ID: 0X85A9C71F
+Date Authorized: 2023-01-27

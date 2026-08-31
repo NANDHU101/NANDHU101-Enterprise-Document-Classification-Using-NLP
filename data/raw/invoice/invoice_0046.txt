@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-71487
+INVOICE DATE: June 14, 2026
+PAYMENT DUE DATE: June 29, 2026
+PURCHASE ORDER REFERENCE: PO-REF-8349
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Acrobyte Cloud Systems
+Billing Address: 4006 Innovation Boulevard, Suite 737, Dallas, TX 75201
+Tax ID / EIN: 68-2053729
+Contact: billing@acrobyteclou.com | Tel: +1-313-555-9189
+
+BILLED TO / CUSTOMER:
+Paramount Financial Advisors
+Billing Address: 9876 Enterprise Way, Suite 747, New York, NY 10001
+Shipping Address: 8543 Enterprise Way, Suite 835, Seattle, WA 98101
+Customer Account ID: CUST-28818
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 4 | Unit Price: $1,250.00 | Line Total: $5,000.00
+  - Annual ERP Software Subscription & Support | Qty: 3 | Unit Price: $24,000.00 | Line Total: $72,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $77,000.00
+ESTIMATED TAX (10.00%): $7,700.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $84,700.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 230833665
+Account Number: ****-****-1782
+Swift Code / BIC: ACROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

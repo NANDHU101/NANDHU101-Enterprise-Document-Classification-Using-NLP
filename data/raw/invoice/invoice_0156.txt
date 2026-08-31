@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-68873
+INVOICE DATE: September 27, 2023
+PAYMENT DUE DATE: October 27, 2023
+PURCHASE ORDER REFERENCE: PO-REF-9883
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Atlas Manufacturing Co.
+Billing Address: 2039 Technology Parkway, Suite 249, Boston, MA 02108
+Tax ID / EIN: 13-6346688
+Contact: billing@atlasmanufac.com | Tel: +1-623-555-7737
+
+BILLED TO / CUSTOMER:
+Acrobyte Cloud Systems
+Billing Address: 5070 Innovation Boulevard, Suite 752, London, UK EC1A 1BB
+Shipping Address: 4585 Technology Parkway, Suite 292, Toronto, ON M5H 2N2
+Customer Account ID: CUST-23994
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 3 | Unit Price: $7,500.00 | Line Total: $22,500.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 5 | Unit Price: $9,500.00 | Line Total: $47,500.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 9 | Unit Price: $14,500.00 | Line Total: $130,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $200,500.00
+ESTIMATED TAX (8.00%): $16,040.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $217,040.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 172814771
+Account Number: ****-****-9732
+Swift Code / BIC: ATLAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

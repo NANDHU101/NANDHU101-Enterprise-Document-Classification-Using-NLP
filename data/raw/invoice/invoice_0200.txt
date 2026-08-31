@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-68190
+INVOICE DATE: February 08, 2026
+PAYMENT DUE DATE: April 09, 2026
+PURCHASE ORDER REFERENCE: PO-REF-4700
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Acrobyte Cloud Systems
+Billing Address: 6663 Lexington Avenue, Suite 204, Miami, FL 33101
+Tax ID / EIN: 31-2085660
+Contact: billing@acrobyteclou.com | Tel: +1-572-555-4261
+
+BILLED TO / CUSTOMER:
+AeroTech Aerospace Industries
+Billing Address: 5648 Technology Parkway, Suite 513, Miami, FL 33101
+Shipping Address: 2111 Technology Parkway, Suite 534, Singapore, SG 018981
+Customer Account ID: CUST-75419
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 6 | Unit Price: $1,800.00 | Line Total: $10,800.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 3 | Unit Price: $14,500.00 | Line Total: $43,500.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 1 | Unit Price: $8,500.00 | Line Total: $8,500.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 8 | Unit Price: $4,600.00 | Line Total: $36,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $99,600.00
+ESTIMATED TAX (5.00%): $4,980.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $105,080.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 253939747
+Account Number: ****-****-7468
+Swift Code / BIC: ACROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

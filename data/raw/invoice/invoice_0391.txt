@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-28665
+INVOICE DATE: November 01, 2024
+PAYMENT DUE DATE: November 16, 2024
+PURCHASE ORDER REFERENCE: PO-REF-5513
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 2617 Market Street, Suite 872, Sydney, NSW 2000
+Tax ID / EIN: 53-5565127
+Contact: billing@omnicorpinte.com | Tel: +1-241-555-7250
+
+BILLED TO / CUSTOMER:
+Pinnacle Industrial Supplies
+Billing Address: 4285 Market Street, Suite 577, Dallas, TX 75201
+Shipping Address: 7078 Enterprise Way, Suite 826, Austin, TX 78701
+Customer Account ID: CUST-73871
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 9 | Unit Price: $9,500.00 | Line Total: $85,500.00
+  - Annual ERP Software Subscription & Support | Qty: 2 | Unit Price: $24,000.00 | Line Total: $48,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $133,500.00
+ESTIMATED TAX (10.00%): $13,350.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $147,000.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 681172939
+Account Number: ****-****-8444
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

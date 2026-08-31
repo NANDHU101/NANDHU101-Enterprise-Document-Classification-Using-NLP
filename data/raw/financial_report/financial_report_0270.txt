@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Trident Maritime Logistics
+REPORTING PERIOD: Q3 Fiscal Year 2024 (Ended January 23, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2024, Trident Maritime Logistics demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $175.03M, reflecting a 22.7% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $175.03M
+Cost of Goods Sold (COGS) & Hosting:               ($84.05M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $90.98M  (Gross Margin: 52.0%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $19.01M
+  - Sales & Marketing (S&M):                        $14.79M
+  - General & Administrative (G&A):                 $8.45M
+Total Operating Expenses:                          ($42.24M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $48.73M  (EBITDA Margin: 27.8%)
+Provision for Corporate Income Taxes:              ($8.77M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $39.30M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.06
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $116.65M
+  - Accounts Receivable (Net of Allowances):        $102.07M
+  - Short-Term Liquid Marketable Securities:        $72.91M
+Total Current Assets:                               $291.62M
+Property, Plant & Equipment, Goodwill, IP:          $331.00M
+TOTAL CONSOLIDATED ASSETS:                          $622.62M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $75.04M
+  - Long-Term Senior Secured Debt Notes:            $109.16M
+TOTAL LIABILITIES:                                  $184.19M
+TOTAL SHAREHOLDERS' EQUITY:                         $438.43M
+TOTAL LIABILITIES AND EQUITY:                       $622.62M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $42.88M. Free Cash Flow (FCF) reached $31.68M after accounting for capital expenditures of $11.21M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Marcus Moretti (marcus.moretti@globaltech.org)
+Date of Filing: 2023-01-23

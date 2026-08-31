@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-72750
+DATE OF ISSUE: December 31, 2025
+REQUIRED DELIVERY DATE: January 21, 2026
+REQUISITION ID: REQ-77359
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Vanguard Software Solutions LLC
+Corporate Procurement Division
+Address: 2362 Technology Parkway, Suite 872, London, UK EC1A 1BB
+Procurement Officer: Marcus Thornton (marcus.thornton@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Frontier Renewable Energies
+Commercial Sales & Fulfillment
+Address: 7911 Technology Parkway, Suite 155, New York, NY 10001
+Vendor Code: VEN-3910
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Vanguard Software Solutions LLC Logistics Facility, 9130 Technology Parkway, Suite 401, Miami, FL 33101
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 7 | Unit Rate: $9,500.00 | Extended: $66,500.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 18 | Unit Rate: $7,500.00 | Extended: $135,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 10 | Unit Rate: $4,600.00 | Extended: $46,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $247,500.00
+ESTIMATED TAX & SURCHARGES: $18,562.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $266,512.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-72750) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Marcus Thornton
+Electronic Signature Verification ID: 0X996231DC
+Date Authorized: 2025-12-31

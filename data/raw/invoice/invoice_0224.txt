@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-83660
+INVOICE DATE: September 23, 2025
+PAYMENT DUE DATE: November 07, 2025
+PURCHASE ORDER REFERENCE: PO-REF-4671
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+BlueStone Capital Partners
+Billing Address: 9315 Market Street, Suite 207, Los Angeles, CA 90012
+Tax ID / EIN: 31-2980707
+Contact: billing@bluestonecap.com | Tel: +1-410-555-6925
+
+BILLED TO / CUSTOMER:
+Quantum Dynamics Corp.
+Billing Address: 2672 Lexington Avenue, Suite 825, Chicago, IL 60601
+Shipping Address: 7333 Silicon Drive, Suite 610, Los Angeles, CA 90012
+Customer Account ID: CUST-23014
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 3 | Unit Price: $11,200.00 | Line Total: $33,600.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 9 | Unit Price: $1,250.00 | Line Total: $11,250.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 10 | Unit Price: $9,500.00 | Line Total: $95,000.00
+  - Annual ERP Software Subscription & Support | Qty: 2 | Unit Price: $24,000.00 | Line Total: $48,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $187,850.00
+ESTIMATED TAX (5.00%): $9,392.50
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $197,742.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 939292867
+Account Number: ****-****-2669
+Swift Code / BIC: BLUEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

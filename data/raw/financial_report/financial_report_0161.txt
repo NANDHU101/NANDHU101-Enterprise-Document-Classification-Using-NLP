@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Frontier Renewable Energies
+REPORTING PERIOD: Q1 Fiscal Year 2022 (Ended October 17, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2022, Frontier Renewable Energies demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $104.56M, reflecting a 17.4% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $104.56M
+Cost of Goods Sold (COGS) & Hosting:               ($49.15M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $55.41M  (Gross Margin: 53.0%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $15.08M
+  - Sales & Marketing (S&M):                        $11.73M
+  - General & Administrative (G&A):                 $6.70M
+Total Operating Expenses:                          ($33.50M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $21.91M  (EBITDA Margin: 21.0%)
+Provision for Corporate Income Taxes:              ($3.94M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $18.00M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.05
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $66.90M
+  - Accounts Receivable (Net of Allowances):        $58.54M
+  - Short-Term Liquid Marketable Securities:        $41.81M
+Total Current Assets:                               $167.26M
+Property, Plant & Equipment, Goodwill, IP:          $486.86M
+TOTAL CONSOLIDATED ASSETS:                          $654.12M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $90.04M
+  - Long-Term Senior Secured Debt Notes:            $162.64M
+TOTAL LIABILITIES:                                  $252.69M
+TOTAL SHAREHOLDERS' EQUITY:                         $401.44M
+TOTAL LIABILITIES AND EQUITY:                       $654.12M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $19.28M. Free Cash Flow (FCF) reached $14.24M after accounting for capital expenditures of $5.04M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Olivia Dubois (olivia.dubois@globaltech.org)
+Date of Filing: 2023-10-17

@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-66440
+INVOICE DATE: January 22, 2026
+PAYMENT DUE DATE: March 08, 2026
+PURCHASE ORDER REFERENCE: PO-REF-3956
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Nexus Enterprise Technologies
+Billing Address: 7226 Wall Street, Suite 158, Dallas, TX 75201
+Tax ID / EIN: 19-7815076
+Contact: billing@nexusenterpr.com | Tel: +1-572-555-9406
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 2721 Market Street, Suite 722, Austin, TX 78701
+Shipping Address: 7279 Market Street, Suite 168, Austin, TX 78701
+Customer Account ID: CUST-40932
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 5 | Unit Price: $8,500.00 | Line Total: $42,500.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 8 | Unit Price: $6,800.00 | Line Total: $54,400.00
+  - Data Warehouse ETL Migration Consulting | Qty: 10 | Unit Price: $11,200.00 | Line Total: $112,000.00
+  - Annual ERP Software Subscription & Support | Qty: 7 | Unit Price: $24,000.00 | Line Total: $168,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $376,900.00
+ESTIMATED TAX (8.00%): $30,152.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $407,552.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 880411013
+Account Number: ****-****-6776
+Swift Code / BIC: NEXUUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

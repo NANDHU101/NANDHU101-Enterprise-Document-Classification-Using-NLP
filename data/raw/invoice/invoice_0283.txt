@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-49768
+INVOICE DATE: August 29, 2024
+PAYMENT DUE DATE: October 13, 2024
+PURCHASE ORDER REFERENCE: PO-REF-4609
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Paramount Financial Advisors
+Billing Address: 944 Lexington Avenue, Suite 315, Seattle, WA 98101
+Tax ID / EIN: 78-2949258
+Contact: billing@paramountfin.com | Tel: +1-201-555-6692
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 6147 Wall Street, Suite 822, San Francisco, CA 94105
+Shipping Address: 9099 Wall Street, Suite 236, London, UK EC1A 1BB
+Customer Account ID: CUST-63522
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 1 | Unit Price: $3,200.00 | Line Total: $3,200.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 9 | Unit Price: $14,500.00 | Line Total: $130,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $133,700.00
+ESTIMATED TAX (8.00%): $10,696.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $144,746.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 242776948
+Account Number: ****-****-5430
+Swift Code / BIC: PARAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

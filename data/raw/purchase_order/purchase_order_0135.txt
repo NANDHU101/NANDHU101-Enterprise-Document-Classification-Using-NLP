@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-37710
+DATE OF ISSUE: February 14, 2023
+REQUIRED DELIVERY DATE: April 15, 2023
+REQUISITION ID: REQ-24665
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 3985 Silicon Drive, Suite 885, Singapore, SG 018981
+Procurement Officer: Lucas Vance (lucas.vance@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Pinnacle Industrial Supplies
+Commercial Sales & Fulfillment
+Address: 5484 Enterprise Way, Suite 564, London, UK EC1A 1BB
+Vendor Code: VEN-3224
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 8143 Market Street, Suite 372, Denver, CO 80202
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 7 | Unit Rate: $1,800.00 | Extended: $12,600.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 18 | Unit Rate: $24,000.00 | Extended: $432,000.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 19 | Unit Rate: $7,500.00 | Extended: $142,500.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 10 | Unit Rate: $1,250.00 | Extended: $12,500.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 18 | Unit Rate: $3,200.00 | Extended: $57,600.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $657,200.00
+ESTIMATED TAX & SURCHARGES: $49,290.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $706,940.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-37710) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Lucas Vance
+Electronic Signature Verification ID: 0XF3656653
+Date Authorized: 2023-02-14

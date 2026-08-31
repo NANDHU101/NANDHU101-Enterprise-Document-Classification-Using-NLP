@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-12126
+DATE OF ISSUE: October 05, 2023
+REQUIRED DELIVERY DATE: November 04, 2023
+REQUISITION ID: REQ-27919
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+BlueStone Capital Partners
+Corporate Procurement Division
+Address: 8039 Lexington Avenue, Suite 891, San Francisco, CA 94105
+Procurement Officer: Rachel Sterling (rachel.sterling@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Optima Communications Inc.
+Commercial Sales & Fulfillment
+Address: 3591 Innovation Boulevard, Suite 622, Denver, CO 80202
+Vendor Code: VEN-7037
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: BlueStone Capital Partners Logistics Facility, 8142 Innovation Boulevard, Suite 538, Chicago, IL 60601
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 5 | Unit Rate: $24,000.00 | Extended: $120,000.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 6 | Unit Rate: $8,500.00 | Extended: $51,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $171,000.00
+ESTIMATED TAX & SURCHARGES: $12,825.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $184,625.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-12126) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Rachel Sterling
+Electronic Signature Verification ID: 0X40017603
+Date Authorized: 2023-10-05

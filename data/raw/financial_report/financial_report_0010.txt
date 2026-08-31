@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: AeroTech Aerospace Industries
+REPORTING PERIOD: Q1 Fiscal Year 2025 (Ended May 10, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2025, AeroTech Aerospace Industries demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $350.81M, reflecting a 12.0% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $350.81M
+Cost of Goods Sold (COGS) & Hosting:               ($173.69M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $177.12M  (Gross Margin: 50.5%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $51.29M
+  - Sales & Marketing (S&M):                        $39.89M
+  - General & Administrative (G&A):                 $22.79M
+Total Operating Expenses:                          ($113.97M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $63.14M  (EBITDA Margin: 18.0%)
+Provision for Corporate Income Taxes:              ($11.37M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $50.57M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.30
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $104.43M
+  - Accounts Receivable (Net of Allowances):        $91.37M
+  - Short-Term Liquid Marketable Securities:        $65.27M
+Total Current Assets:                               $261.07M
+Property, Plant & Equipment, Goodwill, IP:          $253.55M
+TOTAL CONSOLIDATED ASSETS:                          $514.62M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $48.92M
+  - Long-Term Senior Secured Debt Notes:            $223.30M
+TOTAL LIABILITIES:                                  $272.22M
+TOTAL SHAREHOLDERS' EQUITY:                         $242.40M
+TOTAL LIABILITIES AND EQUITY:                       $514.62M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $55.57M. Free Cash Flow (FCF) reached $41.04M after accounting for capital expenditures of $14.52M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Marcus Gupta (marcus.gupta@globaltech.org)
+Date of Filing: 2026-05-10

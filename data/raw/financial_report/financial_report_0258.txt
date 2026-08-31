@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Horizon Health Systems
+REPORTING PERIOD: Q4 Fiscal Year 2024 (Ended October 11, 2024)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2024, Horizon Health Systems demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $323.35M, reflecting a 23.7% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $323.35M
+Cost of Goods Sold (COGS) & Hosting:               ($130.96M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $192.38M  (Gross Margin: 59.5%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $38.08M
+  - Sales & Marketing (S&M):                        $29.62M
+  - General & Administrative (G&A):                 $16.93M
+Total Operating Expenses:                          ($84.63M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $107.75M  (EBITDA Margin: 33.3%)
+Provision for Corporate Income Taxes:              ($19.40M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $89.27M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.91
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $89.87M
+  - Accounts Receivable (Net of Allowances):        $78.63M
+  - Short-Term Liquid Marketable Securities:        $56.17M
+Total Current Assets:                               $224.67M
+Property, Plant & Equipment, Goodwill, IP:          $513.76M
+TOTAL CONSOLIDATED ASSETS:                          $738.44M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $50.51M
+  - Long-Term Senior Secured Debt Notes:            $166.86M
+TOTAL LIABILITIES:                                  $217.37M
+TOTAL SHAREHOLDERS' EQUITY:                         $521.07M
+TOTAL LIABILITIES AND EQUITY:                       $738.44M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $94.82M. Free Cash Flow (FCF) reached $70.04M after accounting for capital expenditures of $24.78M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Kavita Washington (kavita.washington@corporation.net)
+Date of Filing: 2024-10-11

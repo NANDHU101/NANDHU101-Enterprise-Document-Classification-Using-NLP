@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-51843
+DATE OF ISSUE: April 07, 2026
+REQUIRED DELIVERY DATE: April 21, 2026
+REQUISITION ID: REQ-63808
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Atlas Manufacturing Co.
+Corporate Procurement Division
+Address: 9335 Technology Parkway, Suite 843, Austin, TX 78701
+Procurement Officer: Kavita Sterling (kavita.sterling@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Frontier Renewable Energies
+Commercial Sales & Fulfillment
+Address: 143 Silicon Drive, Suite 372, Miami, FL 33101
+Vendor Code: VEN-1880
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Atlas Manufacturing Co. Logistics Facility, 8076 Innovation Boulevard, Suite 346, London, UK EC1A 1BB
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 11 | Unit Rate: $24,000.00 | Extended: $264,000.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 9 | Unit Rate: $7,500.00 | Extended: $67,500.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 15 | Unit Rate: $6,800.00 | Extended: $102,000.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 19 | Unit Rate: $14,500.00 | Extended: $275,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $709,000.00
+ESTIMATED TAX & SURCHARGES: $53,175.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $762,625.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-51843) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Kavita Sterling
+Electronic Signature Verification ID: 0X5C67C10F
+Date Authorized: 2026-04-07

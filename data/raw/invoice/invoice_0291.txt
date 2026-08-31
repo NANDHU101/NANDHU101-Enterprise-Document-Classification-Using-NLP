@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-30432
+INVOICE DATE: August 08, 2026
+PAYMENT DUE DATE: August 23, 2026
+PURCHASE ORDER REFERENCE: PO-REF-1983
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Apex Global Logistics Inc.
+Billing Address: 8644 Innovation Boulevard, Suite 860, Austin, TX 78701
+Tax ID / EIN: 37-7717637
+Contact: billing@apexgloballo.com | Tel: +1-833-555-1917
+
+BILLED TO / CUSTOMER:
+Synergy Global Trading Ltd.
+Billing Address: 3686 Innovation Boulevard, Suite 863, Austin, TX 78701
+Shipping Address: 9263 Enterprise Way, Suite 179, Singapore, SG 018981
+Customer Account ID: CUST-71398
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 7 | Unit Price: $9,500.00 | Line Total: $66,500.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 7 | Unit Price: $3,200.00 | Line Total: $22,400.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 8 | Unit Price: $1,250.00 | Line Total: $10,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $98,900.00
+ESTIMATED TAX (8.25%): $8,159.25
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $107,409.25
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 391872669
+Account Number: ****-****-2506
+Swift Code / BIC: APEXUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-52539
+DATE OF ISSUE: August 08, 2023
+REQUIRED DELIVERY DATE: August 22, 2023
+REQUISITION ID: REQ-28654
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Vanguard Software Solutions LLC
+Corporate Procurement Division
+Address: 5482 Silicon Drive, Suite 821, Chicago, IL 60601
+Procurement Officer: Kavita Al-Mansoor (kavita.al-mansoor@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Crestline Retail Distribution
+Commercial Sales & Fulfillment
+Address: 7393 Lexington Avenue, Suite 155, Atlanta, GA 30303
+Vendor Code: VEN-3902
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Vanguard Software Solutions LLC Logistics Facility, 2855 Lexington Avenue, Suite 515, New York, NY 10001
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 4 | Unit Rate: $14,500.00 | Extended: $58,000.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 5 | Unit Rate: $8,500.00 | Extended: $42,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $100,500.00
+ESTIMATED TAX & SURCHARGES: $7,537.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $108,487.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-52539) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Kavita Al-Mansoor
+Electronic Signature Verification ID: 0XC792FF65
+Date Authorized: 2023-08-08

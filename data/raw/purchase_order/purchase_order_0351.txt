@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-17855
+DATE OF ISSUE: May 17, 2024
+REQUIRED DELIVERY DATE: June 16, 2024
+REQUISITION ID: REQ-21372
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 9072 Market Street, Suite 425, Dallas, TX 75201
+Procurement Officer: Lucas Gupta (lucas.gupta@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Nexus Enterprise Technologies
+Commercial Sales & Fulfillment
+Address: 8331 Technology Parkway, Suite 558, London, UK EC1A 1BB
+Vendor Code: VEN-5533
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 6682 Innovation Boulevard, Suite 419, San Francisco, CA 94105
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 18 | Unit Rate: $8,500.00 | Extended: $153,000.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 20 | Unit Rate: $7,500.00 | Extended: $150,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $303,000.00
+ESTIMATED TAX & SURCHARGES: $22,725.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $326,525.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-17855) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Lucas Gupta
+Electronic Signature Verification ID: 0XCAEC2CA3
+Date Authorized: 2024-05-17

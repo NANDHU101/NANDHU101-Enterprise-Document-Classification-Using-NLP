@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-16564
+INVOICE DATE: December 24, 2023
+PAYMENT DUE DATE: January 08, 2024
+PURCHASE ORDER REFERENCE: PO-REF-2635
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Acrobyte Cloud Systems
+Billing Address: 1622 Wall Street, Suite 450, Singapore, SG 018981
+Tax ID / EIN: 33-2909784
+Contact: billing@acrobyteclou.com | Tel: +1-610-555-7557
+
+BILLED TO / CUSTOMER:
+Quantum Dynamics Corp.
+Billing Address: 7579 Wall Street, Suite 494, Singapore, SG 018981
+Shipping Address: 7935 Silicon Drive, Suite 764, Atlanta, GA 30303
+Customer Account ID: CUST-31860
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 2 | Unit Price: $11,200.00 | Line Total: $22,400.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 2 | Unit Price: $18,500.00 | Line Total: $37,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 1 | Unit Price: $6,800.00 | Line Total: $6,800.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 1 | Unit Price: $1,800.00 | Line Total: $1,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $68,000.00
+ESTIMATED TAX (8.00%): $5,440.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $73,590.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 767660223
+Account Number: ****-****-5395
+Swift Code / BIC: ACROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

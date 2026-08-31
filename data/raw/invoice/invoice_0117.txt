@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-64875
+INVOICE DATE: July 14, 2024
+PAYMENT DUE DATE: September 12, 2024
+PURCHASE ORDER REFERENCE: PO-REF-5067
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Synergy Global Trading Ltd.
+Billing Address: 2273 Lexington Avenue, Suite 282, Dallas, TX 75201
+Tax ID / EIN: 74-6408662
+Contact: billing@synergygloba.com | Tel: +1-927-555-2890
+
+BILLED TO / CUSTOMER:
+Summit Biotech Labs
+Billing Address: 5871 Enterprise Way, Suite 696, Denver, CO 80202
+Shipping Address: 9449 Lexington Avenue, Suite 527, London, UK EC1A 1BB
+Customer Account ID: CUST-98374
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 7 | Unit Price: $24,000.00 | Line Total: $168,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 10 | Unit Price: $4,600.00 | Line Total: $46,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 9 | Unit Price: $3,200.00 | Line Total: $28,800.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 5 | Unit Price: $7,500.00 | Line Total: $37,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $280,300.00
+ESTIMATED TAX (8.25%): $23,124.75
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $303,574.75
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 837243267
+Account Number: ****-****-6657
+Swift Code / BIC: SYNEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

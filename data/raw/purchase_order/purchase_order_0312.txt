@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-76411
+DATE OF ISSUE: February 11, 2024
+REQUIRED DELIVERY DATE: March 12, 2024
+REQUISITION ID: REQ-71965
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Paramount Financial Advisors
+Corporate Procurement Division
+Address: 6078 Enterprise Way, Suite 104, Denver, CO 80202
+Procurement Officer: Hannah Nakamura (hannah.nakamura@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Starlight Media Group
+Commercial Sales & Fulfillment
+Address: 8421 Enterprise Way, Suite 349, Chicago, IL 60601
+Vendor Code: VEN-3606
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Paramount Financial Advisors Logistics Facility, 6793 Silicon Drive, Suite 724, Toronto, ON M5H 2N2
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 15 | Unit Rate: $18,500.00 | Extended: $277,500.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 14 | Unit Rate: $3,200.00 | Extended: $44,800.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 11 | Unit Rate: $1,800.00 | Extended: $19,800.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 18 | Unit Rate: $4,600.00 | Extended: $82,800.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 12 | Unit Rate: $14,500.00 | Extended: $174,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $598,900.00
+ESTIMATED TAX & SURCHARGES: $44,917.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $644,067.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-76411) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Hannah Nakamura
+Electronic Signature Verification ID: 0X9F940A73
+Date Authorized: 2024-02-11

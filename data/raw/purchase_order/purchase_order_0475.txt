@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-27047
+DATE OF ISSUE: July 05, 2026
+REQUIRED DELIVERY DATE: July 19, 2026
+REQUISITION ID: REQ-40362
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Starlight Media Group
+Corporate Procurement Division
+Address: 5894 Innovation Boulevard, Suite 825, Boston, MA 02108
+Procurement Officer: Carlos Thornton (carlos.thornton@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Nexus Enterprise Technologies
+Commercial Sales & Fulfillment
+Address: 4957 Market Street, Suite 129, Los Angeles, CA 90012
+Vendor Code: VEN-3707
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Starlight Media Group Logistics Facility, 9127 Lexington Avenue, Suite 280, Los Angeles, CA 90012
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 14 | Unit Rate: $9,500.00 | Extended: $133,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 15 | Unit Rate: $3,200.00 | Extended: $48,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 4 | Unit Rate: $6,800.00 | Extended: $27,200.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 12 | Unit Rate: $4,600.00 | Extended: $55,200.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 11 | Unit Rate: $1,250.00 | Extended: $13,750.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $277,150.00
+ESTIMATED TAX & SURCHARGES: $20,786.25
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $298,386.25
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-27047) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Carlos Thornton
+Electronic Signature Verification ID: 0X66ADBD1C
+Date Authorized: 2026-07-05

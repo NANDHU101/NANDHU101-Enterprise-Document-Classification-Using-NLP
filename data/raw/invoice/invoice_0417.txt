@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-18474
+INVOICE DATE: May 09, 2023
+PAYMENT DUE DATE: July 08, 2023
+PURCHASE ORDER REFERENCE: PO-REF-2009
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Quantum Dynamics Corp.
+Billing Address: 7971 Wall Street, Suite 407, Denver, CO 80202
+Tax ID / EIN: 72-6259232
+Contact: billing@quantumdynam.com | Tel: +1-759-555-4117
+
+BILLED TO / CUSTOMER:
+Synergy Global Trading Ltd.
+Billing Address: 3837 Enterprise Way, Suite 143, Austin, TX 78701
+Shipping Address: 5881 Innovation Boulevard, Suite 572, Denver, CO 80202
+Customer Account ID: CUST-52515
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 2 | Unit Price: $6,800.00 | Line Total: $13,600.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 8 | Unit Price: $1,250.00 | Line Total: $10,000.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 1 | Unit Price: $7,500.00 | Line Total: $7,500.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 2 | Unit Price: $1,800.00 | Line Total: $3,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $34,700.00
+ESTIMATED TAX (8.25%): $2,862.75
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $37,912.75
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 584028801
+Account Number: ****-****-6867
+Swift Code / BIC: QUANUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

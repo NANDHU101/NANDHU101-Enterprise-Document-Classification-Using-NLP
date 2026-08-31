@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-87581
+DATE OF ISSUE: November 26, 2023
+REQUIRED DELIVERY DATE: January 25, 2024
+REQUISITION ID: REQ-54839
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Summit Biotech Labs
+Corporate Procurement Division
+Address: 4946 Enterprise Way, Suite 619, New York, NY 10001
+Procurement Officer: Sophia Gupta (sophia.gupta@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+AeroTech Aerospace Industries
+Commercial Sales & Fulfillment
+Address: 697 Lexington Avenue, Suite 700, Miami, FL 33101
+Vendor Code: VEN-4420
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Summit Biotech Labs Logistics Facility, 9406 Silicon Drive, Suite 511, Denver, CO 80202
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 10 | Unit Rate: $18,500.00 | Extended: $185,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 3 | Unit Rate: $3,200.00 | Extended: $9,600.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 6 | Unit Rate: $1,250.00 | Extended: $7,500.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 13 | Unit Rate: $8,500.00 | Extended: $110,500.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 11 | Unit Rate: $6,800.00 | Extended: $74,800.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $387,400.00
+ESTIMATED TAX & SURCHARGES: $29,055.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $416,905.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-87581) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Sophia Gupta
+Electronic Signature Verification ID: 0XB18F9968
+Date Authorized: 2023-11-26

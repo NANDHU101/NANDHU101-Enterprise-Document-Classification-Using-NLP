@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-91114
+DATE OF ISSUE: May 03, 2026
+REQUIRED DELIVERY DATE: July 02, 2026
+REQUISITION ID: REQ-23346
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Summit Biotech Labs
+Corporate Procurement Division
+Address: 9802 Silicon Drive, Suite 710, Toronto, ON M5H 2N2
+Procurement Officer: Liam Patel (liam.patel@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Crestline Retail Distribution
+Commercial Sales & Fulfillment
+Address: 5930 Lexington Avenue, Suite 117, Seattle, WA 98101
+Vendor Code: VEN-6856
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Summit Biotech Labs Logistics Facility, 6447 Wall Street, Suite 671, San Francisco, CA 94105
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 2 | Unit Rate: $14,500.00 | Extended: $29,000.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 3 | Unit Rate: $1,250.00 | Extended: $3,750.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 2 | Unit Rate: $3,200.00 | Extended: $6,400.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 8 | Unit Rate: $4,600.00 | Extended: $36,800.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 3 | Unit Rate: $11,200.00 | Extended: $33,600.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $109,550.00
+ESTIMATED TAX & SURCHARGES: $8,216.25
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $118,566.25
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-91114) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Liam Patel
+Electronic Signature Verification ID: 0X52D4C734
+Date Authorized: 2026-05-03

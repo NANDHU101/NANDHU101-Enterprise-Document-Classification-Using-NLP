@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-92557
+INVOICE DATE: June 12, 2025
+PAYMENT DUE DATE: June 27, 2025
+PURCHASE ORDER REFERENCE: PO-REF-2923
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Frontier Renewable Energies
+Billing Address: 8444 Innovation Boulevard, Suite 898, Los Angeles, CA 90012
+Tax ID / EIN: 59-7725129
+Contact: billing@frontierrene.com | Tel: +1-821-555-5448
+
+BILLED TO / CUSTOMER:
+Evergreen Asset Management
+Billing Address: 3490 Technology Parkway, Suite 263, New York, NY 10001
+Shipping Address: 9469 Technology Parkway, Suite 813, Miami, FL 33101
+Customer Account ID: CUST-11161
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 10 | Unit Price: $1,800.00 | Line Total: $18,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 5 | Unit Price: $9,500.00 | Line Total: $47,500.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 3 | Unit Price: $18,500.00 | Line Total: $55,500.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 5 | Unit Price: $1,250.00 | Line Total: $6,250.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 1 | Unit Price: $3,200.00 | Line Total: $3,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $130,450.00
+ESTIMATED TAX (5.00%): $6,522.50
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $137,122.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 277723833
+Account Number: ****-****-8172
+Swift Code / BIC: FRONUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

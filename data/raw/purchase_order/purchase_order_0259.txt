@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-62995
+DATE OF ISSUE: April 06, 2026
+REQUIRED DELIVERY DATE: May 06, 2026
+REQUISITION ID: REQ-42747
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Frontier Renewable Energies
+Corporate Procurement Division
+Address: 2624 Wall Street, Suite 824, Seattle, WA 98101
+Procurement Officer: Priya Al-Mansoor (priya.al-mansoor@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Pinnacle Industrial Supplies
+Commercial Sales & Fulfillment
+Address: 6461 Innovation Boulevard, Suite 706, Sydney, NSW 2000
+Vendor Code: VEN-3469
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Frontier Renewable Energies Logistics Facility, 4979 Market Street, Suite 586, Boston, MA 02108
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 12 | Unit Rate: $1,800.00 | Extended: $21,600.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 8 | Unit Rate: $6,800.00 | Extended: $54,400.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 19 | Unit Rate: $11,200.00 | Extended: $212,800.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 20 | Unit Rate: $14,500.00 | Extended: $290,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $578,800.00
+ESTIMATED TAX & SURCHARGES: $43,410.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $623,010.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-62995) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Priya Al-Mansoor
+Electronic Signature Verification ID: 0X24F098C0
+Date Authorized: 2026-04-06

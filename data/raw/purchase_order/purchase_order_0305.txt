@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-89482
+DATE OF ISSUE: April 21, 2024
+REQUIRED DELIVERY DATE: June 20, 2024
+REQUISITION ID: REQ-62183
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Acrobyte Cloud Systems
+Corporate Procurement Division
+Address: 2152 Lexington Avenue, Suite 655, Los Angeles, CA 90012
+Procurement Officer: Dmitri Gupta (dmitri.gupta@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+OmniCorp International
+Commercial Sales & Fulfillment
+Address: 3651 Innovation Boulevard, Suite 341, Sydney, NSW 2000
+Vendor Code: VEN-8085
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Acrobyte Cloud Systems Logistics Facility, 9025 Enterprise Way, Suite 780, Sydney, NSW 2000
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 15 | Unit Rate: $1,800.00 | Extended: $27,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 17 | Unit Rate: $4,600.00 | Extended: $78,200.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $105,200.00
+ESTIMATED TAX & SURCHARGES: $7,890.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $113,890.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-89482) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri Gupta
+Electronic Signature Verification ID: 0XBAB15294
+Date Authorized: 2024-04-21

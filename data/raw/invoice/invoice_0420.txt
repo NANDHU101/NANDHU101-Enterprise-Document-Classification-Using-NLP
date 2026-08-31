@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-18273
+INVOICE DATE: July 04, 2025
+PAYMENT DUE DATE: August 18, 2025
+PURCHASE ORDER REFERENCE: PO-REF-1290
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Frontier Renewable Energies
+Billing Address: 4181 Innovation Boulevard, Suite 581, Miami, FL 33101
+Tax ID / EIN: 12-6258986
+Contact: billing@frontierrene.com | Tel: +1-723-555-2566
+
+BILLED TO / CUSTOMER:
+Optima Communications Inc.
+Billing Address: 6393 Silicon Drive, Suite 738, Austin, TX 78701
+Shipping Address: 5369 Market Street, Suite 602, Los Angeles, CA 90012
+Customer Account ID: CUST-70645
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 8 | Unit Price: $14,500.00 | Line Total: $116,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 5 | Unit Price: $6,800.00 | Line Total: $34,000.00
+  - Data Warehouse ETL Migration Consulting | Qty: 9 | Unit Price: $11,200.00 | Line Total: $100,800.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 6 | Unit Price: $18,500.00 | Line Total: $111,000.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 10 | Unit Price: $7,500.00 | Line Total: $75,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $436,800.00
+ESTIMATED TAX (8.25%): $36,036.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $472,986.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 860321828
+Account Number: ****-****-4883
+Swift Code / BIC: FRONUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

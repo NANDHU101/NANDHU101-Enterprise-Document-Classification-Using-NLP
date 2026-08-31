@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-44018
+INVOICE DATE: April 06, 2026
+PAYMENT DUE DATE: April 21, 2026
+PURCHASE ORDER REFERENCE: PO-REF-3668
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Frontier Renewable Energies
+Billing Address: 8777 Lexington Avenue, Suite 178, Sydney, NSW 2000
+Tax ID / EIN: 75-4251673
+Contact: billing@frontierrene.com | Tel: +1-984-555-4002
+
+BILLED TO / CUSTOMER:
+Summit Biotech Labs
+Billing Address: 1648 Enterprise Way, Suite 271, Toronto, ON M5H 2N2
+Shipping Address: 9008 Wall Street, Suite 423, Singapore, SG 018981
+Customer Account ID: CUST-99780
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 6 | Unit Price: $11,200.00 | Line Total: $67,200.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 3 | Unit Price: $4,600.00 | Line Total: $13,800.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 1 | Unit Price: $3,200.00 | Line Total: $3,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $84,200.00
+ESTIMATED TAX (8.25%): $6,946.50
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $91,496.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 411230727
+Account Number: ****-****-5778
+Swift Code / BIC: FRONUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

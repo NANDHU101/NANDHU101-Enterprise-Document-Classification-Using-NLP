@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-82628
+DATE OF ISSUE: June 13, 2023
+REQUIRED DELIVERY DATE: June 27, 2023
+REQUISITION ID: REQ-38546
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Optima Communications Inc.
+Corporate Procurement Division
+Address: 5531 Market Street, Suite 711, Atlanta, GA 30303
+Procurement Officer: Kavita Al-Mansoor (kavita.al-mansoor@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Nexus Enterprise Technologies
+Commercial Sales & Fulfillment
+Address: 7199 Lexington Avenue, Suite 497, Austin, TX 78701
+Vendor Code: VEN-2088
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Optima Communications Inc. Logistics Facility, 6760 Enterprise Way, Suite 452, Chicago, IL 60601
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 6 | Unit Rate: $8,500.00 | Extended: $51,000.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 5 | Unit Rate: $7,500.00 | Extended: $37,500.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 13 | Unit Rate: $24,000.00 | Extended: $312,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 11 | Unit Rate: $3,200.00 | Extended: $35,200.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 3 | Unit Rate: $14,500.00 | Extended: $43,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $479,200.00
+ESTIMATED TAX & SURCHARGES: $35,940.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $515,390.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-82628) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Kavita Al-Mansoor
+Electronic Signature Verification ID: 0X664E7D79
+Date Authorized: 2023-06-13

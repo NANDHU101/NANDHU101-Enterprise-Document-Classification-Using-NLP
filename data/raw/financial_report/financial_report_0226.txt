@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Summit Biotech Labs
+REPORTING PERIOD: Q3 Fiscal Year 2025 (Ended October 19, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2025, Summit Biotech Labs demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $96.03M, reflecting a 13.0% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $96.03M
+Cost of Goods Sold (COGS) & Hosting:               ($37.74M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $58.29M  (Gross Margin: 60.7%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $9.49M
+  - Sales & Marketing (S&M):                        $7.38M
+  - General & Administrative (G&A):                 $4.22M
+Total Operating Expenses:                          ($21.09M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $37.20M  (EBITDA Margin: 38.7%)
+Provision for Corporate Income Taxes:              ($6.70M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $29.78M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.06
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $61.67M
+  - Accounts Receivable (Net of Allowances):        $53.96M
+  - Short-Term Liquid Marketable Securities:        $38.54M
+Total Current Assets:                               $154.17M
+Property, Plant & Equipment, Goodwill, IP:          $269.35M
+TOTAL CONSOLIDATED ASSETS:                          $423.52M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $44.60M
+  - Long-Term Senior Secured Debt Notes:            $179.05M
+TOTAL LIABILITIES:                                  $223.65M
+TOTAL SHAREHOLDERS' EQUITY:                         $199.86M
+TOTAL LIABILITIES AND EQUITY:                       $423.52M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $32.74M. Free Cash Flow (FCF) reached $24.18M after accounting for capital expenditures of $8.56M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Marcus Kovacs (marcus.kovacs@enterprise.com)
+Date of Filing: 2025-10-19

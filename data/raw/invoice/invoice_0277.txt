@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-26232
+INVOICE DATE: January 15, 2023
+PAYMENT DUE DATE: February 14, 2023
+PURCHASE ORDER REFERENCE: PO-REF-8985
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Paramount Financial Advisors
+Billing Address: 7210 Market Street, Suite 826, Boston, MA 02108
+Tax ID / EIN: 35-2856661
+Contact: billing@paramountfin.com | Tel: +1-394-555-5667
+
+BILLED TO / CUSTOMER:
+OmniCorp International
+Billing Address: 759 Technology Parkway, Suite 531, Atlanta, GA 30303
+Shipping Address: 5526 Market Street, Suite 782, Austin, TX 78701
+Customer Account ID: CUST-36082
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 5 | Unit Price: $14,500.00 | Line Total: $72,500.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 6 | Unit Price: $4,600.00 | Line Total: $27,600.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 7 | Unit Price: $1,800.00 | Line Total: $12,600.00
+  - Data Warehouse ETL Migration Consulting | Qty: 3 | Unit Price: $11,200.00 | Line Total: $33,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $146,300.00
+ESTIMATED TAX (8.25%): $12,069.75
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $158,369.75
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 250188999
+Account Number: ****-****-6795
+Swift Code / BIC: PARAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

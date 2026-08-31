@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-75648
+DATE OF ISSUE: November 21, 2024
+REQUIRED DELIVERY DATE: December 21, 2024
+REQUISITION ID: REQ-72515
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Optima Communications Inc.
+Corporate Procurement Division
+Address: 8843 Market Street, Suite 788, Chicago, IL 60601
+Procurement Officer: Kavita O'Connor (kavita.o'connor@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Synergy Global Trading Ltd.
+Commercial Sales & Fulfillment
+Address: 7101 Market Street, Suite 600, Chicago, IL 60601
+Vendor Code: VEN-7726
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Optima Communications Inc. Logistics Facility, 1637 Wall Street, Suite 566, Seattle, WA 98101
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 9 | Unit Rate: $1,800.00 | Extended: $16,200.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 12 | Unit Rate: $24,000.00 | Extended: $288,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $304,200.00
+ESTIMATED TAX & SURCHARGES: $22,815.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $327,815.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-75648) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Kavita O'Connor
+Electronic Signature Verification ID: 0X91540E0F
+Date Authorized: 2024-11-21

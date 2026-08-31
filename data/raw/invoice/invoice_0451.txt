@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-30097
+INVOICE DATE: November 07, 2024
+PAYMENT DUE DATE: January 06, 2025
+PURCHASE ORDER REFERENCE: PO-REF-7191
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Crestline Retail Distribution
+Billing Address: 6954 Enterprise Way, Suite 527, Seattle, WA 98101
+Tax ID / EIN: 29-8162386
+Contact: billing@crestlineret.com | Tel: +1-760-555-5180
+
+BILLED TO / CUSTOMER:
+Paramount Financial Advisors
+Billing Address: 3550 Market Street, Suite 267, San Francisco, CA 94105
+Shipping Address: 713 Wall Street, Suite 594, London, UK EC1A 1BB
+Customer Account ID: CUST-18662
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 10 | Unit Price: $3,200.00 | Line Total: $32,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 7 | Unit Price: $6,800.00 | Line Total: $47,600.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 5 | Unit Price: $14,500.00 | Line Total: $72,500.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 7 | Unit Price: $8,500.00 | Line Total: $59,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $211,600.00
+ESTIMATED TAX (8.00%): $16,928.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $228,528.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 242745408
+Account Number: ****-****-4186
+Swift Code / BIC: CRESUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

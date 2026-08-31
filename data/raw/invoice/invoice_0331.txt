@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-24314
+INVOICE DATE: October 20, 2026
+PAYMENT DUE DATE: December 04, 2026
+PURCHASE ORDER REFERENCE: PO-REF-7358
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Atlas Manufacturing Co.
+Billing Address: 4946 Wall Street, Suite 504, Miami, FL 33101
+Tax ID / EIN: 14-5601485
+Contact: billing@atlasmanufac.com | Tel: +1-570-555-5403
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 4204 Silicon Drive, Suite 890, Dallas, TX 75201
+Shipping Address: 302 Market Street, Suite 682, Chicago, IL 60601
+Customer Account ID: CUST-96609
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 3 | Unit Price: $1,800.00 | Line Total: $5,400.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 7 | Unit Price: $7,500.00 | Line Total: $52,500.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 8 | Unit Price: $18,500.00 | Line Total: $148,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 4 | Unit Price: $9,500.00 | Line Total: $38,000.00
+  - Annual ERP Software Subscription & Support | Qty: 3 | Unit Price: $24,000.00 | Line Total: $72,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $315,900.00
+ESTIMATED TAX (5.00%): $15,795.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $332,045.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 928219165
+Account Number: ****-****-9893
+Swift Code / BIC: ATLAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

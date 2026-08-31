@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-59036
+INVOICE DATE: August 06, 2025
+PAYMENT DUE DATE: September 05, 2025
+PURCHASE ORDER REFERENCE: PO-REF-7408
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Crestline Retail Distribution
+Billing Address: 5806 Innovation Boulevard, Suite 548, San Francisco, CA 94105
+Tax ID / EIN: 99-8590804
+Contact: billing@crestlineret.com | Tel: +1-526-555-2100
+
+BILLED TO / CUSTOMER:
+Pinnacle Industrial Supplies
+Billing Address: 5019 Market Street, Suite 827, Toronto, ON M5H 2N2
+Shipping Address: 1985 Market Street, Suite 451, Singapore, SG 018981
+Customer Account ID: CUST-94930
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 7 | Unit Price: $1,250.00 | Line Total: $8,750.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 2 | Unit Price: $4,600.00 | Line Total: $9,200.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 2 | Unit Price: $8,500.00 | Line Total: $17,000.00
+  - Annual ERP Software Subscription & Support | Qty: 3 | Unit Price: $24,000.00 | Line Total: $72,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $106,950.00
+ESTIMATED TAX (8.25%): $8,823.38
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $116,123.38
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 659542785
+Account Number: ****-****-8912
+Swift Code / BIC: CRESUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

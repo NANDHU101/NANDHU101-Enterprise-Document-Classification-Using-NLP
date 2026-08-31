@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-23833
+INVOICE DATE: January 11, 2025
+PAYMENT DUE DATE: March 12, 2025
+PURCHASE ORDER REFERENCE: PO-REF-8102
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Apex Global Logistics Inc.
+Billing Address: 4669 Innovation Boulevard, Suite 868, Seattle, WA 98101
+Tax ID / EIN: 69-7358385
+Contact: billing@apexgloballo.com | Tel: +1-544-555-1470
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 8198 Silicon Drive, Suite 286, Boston, MA 02108
+Shipping Address: 8088 Technology Parkway, Suite 364, Boston, MA 02108
+Customer Account ID: CUST-54608
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 5 | Unit Price: $1,800.00 | Line Total: $9,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 10 | Unit Price: $3,200.00 | Line Total: $32,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 9 | Unit Price: $9,500.00 | Line Total: $85,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $126,500.00
+ESTIMATED TAX (10.00%): $12,650.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $139,650.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 363598427
+Account Number: ****-****-2419
+Swift Code / BIC: APEXUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

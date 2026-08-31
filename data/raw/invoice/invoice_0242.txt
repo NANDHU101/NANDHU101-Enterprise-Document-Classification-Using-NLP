@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-38757
+INVOICE DATE: August 01, 2026
+PAYMENT DUE DATE: August 31, 2026
+PURCHASE ORDER REFERENCE: PO-REF-1060
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Trident Maritime Logistics
+Billing Address: 1308 Wall Street, Suite 668, New York, NY 10001
+Tax ID / EIN: 24-3389108
+Contact: billing@tridentmarit.com | Tel: +1-497-555-8215
+
+BILLED TO / CUSTOMER:
+Vanguard Software Solutions LLC
+Billing Address: 3285 Lexington Avenue, Suite 883, Miami, FL 33101
+Shipping Address: 5996 Market Street, Suite 303, New York, NY 10001
+Customer Account ID: CUST-35929
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 4 | Unit Price: $4,600.00 | Line Total: $18,400.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 8 | Unit Price: $7,500.00 | Line Total: $60,000.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 6 | Unit Price: $14,500.00 | Line Total: $87,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $165,400.00
+ESTIMATED TAX (10.00%): $16,540.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $182,090.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 489571951
+Account Number: ****-****-1162
+Swift Code / BIC: TRIDUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

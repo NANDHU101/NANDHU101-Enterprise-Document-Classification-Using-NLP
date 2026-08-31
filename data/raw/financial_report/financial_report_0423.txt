@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Horizon Health Systems
+REPORTING PERIOD: Q4 Fiscal Year 2023 (Ended February 27, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2023, Horizon Health Systems demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $435.68M, reflecting a 11.6% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $435.68M
+Cost of Goods Sold (COGS) & Hosting:               ($165.61M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $270.07M  (Gross Margin: 62.0%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $62.17M
+  - Sales & Marketing (S&M):                        $48.35M
+  - General & Administrative (G&A):                 $27.63M
+Total Operating Expenses:                          ($138.15M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $131.91M  (EBITDA Margin: 30.3%)
+Provision for Corporate Income Taxes:              ($23.74M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $103.58M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.78
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $119.77M
+  - Accounts Receivable (Net of Allowances):        $104.80M
+  - Short-Term Liquid Marketable Securities:        $74.85M
+Total Current Assets:                               $299.41M
+Property, Plant & Equipment, Goodwill, IP:          $374.93M
+TOTAL CONSOLIDATED ASSETS:                          $674.35M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $70.95M
+  - Long-Term Senior Secured Debt Notes:            $130.27M
+TOTAL LIABILITIES:                                  $201.22M
+TOTAL SHAREHOLDERS' EQUITY:                         $473.13M
+TOTAL LIABILITIES AND EQUITY:                       $674.35M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $116.08M. Free Cash Flow (FCF) reached $85.74M after accounting for capital expenditures of $30.34M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Alexander Thornton (alexander.thornton@globaltech.org)
+Date of Filing: 2026-02-27

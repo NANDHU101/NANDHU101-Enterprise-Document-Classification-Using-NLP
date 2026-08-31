@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-98740
+INVOICE DATE: November 10, 2024
+PAYMENT DUE DATE: January 09, 2025
+PURCHASE ORDER REFERENCE: PO-REF-9856
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Pinnacle Industrial Supplies
+Billing Address: 585 Lexington Avenue, Suite 561, Chicago, IL 60601
+Tax ID / EIN: 72-4827527
+Contact: billing@pinnacleindu.com | Tel: +1-564-555-7150
+
+BILLED TO / CUSTOMER:
+Optima Communications Inc.
+Billing Address: 7175 Technology Parkway, Suite 699, Dallas, TX 75201
+Shipping Address: 6327 Market Street, Suite 733, Toronto, ON M5H 2N2
+Customer Account ID: CUST-48715
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 6 | Unit Price: $6,800.00 | Line Total: $40,800.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 1 | Unit Price: $8,500.00 | Line Total: $8,500.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 2 | Unit Price: $9,500.00 | Line Total: $19,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $68,300.00
+ESTIMATED TAX (10.00%): $6,830.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $75,280.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 930598266
+Account Number: ****-****-6347
+Swift Code / BIC: PINNUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

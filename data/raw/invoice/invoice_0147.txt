@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-52034
+INVOICE DATE: September 10, 2026
+PAYMENT DUE DATE: November 09, 2026
+PURCHASE ORDER REFERENCE: PO-REF-2037
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Optima Communications Inc.
+Billing Address: 1192 Market Street, Suite 232, Singapore, SG 018981
+Tax ID / EIN: 32-1524686
+Contact: billing@optimacommun.com | Tel: +1-406-555-2753
+
+BILLED TO / CUSTOMER:
+Frontier Renewable Energies
+Billing Address: 8052 Technology Parkway, Suite 132, San Francisco, CA 94105
+Shipping Address: 9455 Lexington Avenue, Suite 497, Singapore, SG 018981
+Customer Account ID: CUST-96235
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 9 | Unit Price: $9,500.00 | Line Total: $85,500.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 3 | Unit Price: $18,500.00 | Line Total: $55,500.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 10 | Unit Price: $4,600.00 | Line Total: $46,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $187,000.00
+ESTIMATED TAX (8.25%): $15,427.50
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $202,777.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 203354415
+Account Number: ****-****-9572
+Swift Code / BIC: OPTIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

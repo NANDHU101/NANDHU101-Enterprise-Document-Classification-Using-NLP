@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-72375
+DATE OF ISSUE: May 05, 2025
+REQUIRED DELIVERY DATE: May 26, 2025
+REQUISITION ID: REQ-53857
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Synergy Global Trading Ltd.
+Corporate Procurement Division
+Address: 6170 Silicon Drive, Suite 365, Seattle, WA 98101
+Procurement Officer: James Rodriguez (james.rodriguez@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Starlight Media Group
+Commercial Sales & Fulfillment
+Address: 198 Wall Street, Suite 126, Toronto, ON M5H 2N2
+Vendor Code: VEN-9598
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Synergy Global Trading Ltd. Logistics Facility, 9995 Silicon Drive, Suite 585, Austin, TX 78701
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 2 | Unit Rate: $6,800.00 | Extended: $13,600.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 10 | Unit Rate: $9,500.00 | Extended: $95,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 18 | Unit Rate: $4,600.00 | Extended: $82,800.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 18 | Unit Rate: $1,250.00 | Extended: $22,500.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 14 | Unit Rate: $1,800.00 | Extended: $25,200.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $239,100.00
+ESTIMATED TAX & SURCHARGES: $17,932.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $257,832.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-72375) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: James Rodriguez
+Electronic Signature Verification ID: 0X43342B79
+Date Authorized: 2025-05-05

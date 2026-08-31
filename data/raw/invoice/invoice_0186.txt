@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-66113
+INVOICE DATE: May 22, 2024
+PAYMENT DUE DATE: July 06, 2024
+PURCHASE ORDER REFERENCE: PO-REF-5041
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Trident Maritime Logistics
+Billing Address: 4040 Market Street, Suite 871, Los Angeles, CA 90012
+Tax ID / EIN: 11-7821919
+Contact: billing@tridentmarit.com | Tel: +1-423-555-3174
+
+BILLED TO / CUSTOMER:
+Quantum Dynamics Corp.
+Billing Address: 5972 Wall Street, Suite 763, Seattle, WA 98101
+Shipping Address: 1586 Market Street, Suite 785, Denver, CO 80202
+Customer Account ID: CUST-49955
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 7 | Unit Price: $7,500.00 | Line Total: $52,500.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 1 | Unit Price: $14,500.00 | Line Total: $14,500.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 1 | Unit Price: $6,800.00 | Line Total: $6,800.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 8 | Unit Price: $3,200.00 | Line Total: $25,600.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 9 | Unit Price: $1,250.00 | Line Total: $11,250.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $110,650.00
+ESTIMATED TAX (5.00%): $5,532.50
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $116,682.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 585805219
+Account Number: ****-****-9114
+Swift Code / BIC: TRIDUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

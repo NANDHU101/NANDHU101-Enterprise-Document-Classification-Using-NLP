@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-18094
+INVOICE DATE: November 01, 2025
+PAYMENT DUE DATE: December 01, 2025
+PURCHASE ORDER REFERENCE: PO-REF-9972
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Nexus Enterprise Technologies
+Billing Address: 6906 Innovation Boulevard, Suite 159, Miami, FL 33101
+Tax ID / EIN: 81-8757420
+Contact: billing@nexusenterpr.com | Tel: +1-888-555-6049
+
+BILLED TO / CUSTOMER:
+Optima Communications Inc.
+Billing Address: 456 Innovation Boulevard, Suite 103, Chicago, IL 60601
+Shipping Address: 3670 Enterprise Way, Suite 146, San Francisco, CA 94105
+Customer Account ID: CUST-65534
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 8 | Unit Price: $3,200.00 | Line Total: $25,600.00
+  - Data Warehouse ETL Migration Consulting | Qty: 2 | Unit Price: $11,200.00 | Line Total: $22,400.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 4 | Unit Price: $9,500.00 | Line Total: $38,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $86,000.00
+ESTIMATED TAX (10.00%): $8,600.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $94,600.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 241674152
+Account Number: ****-****-9409
+Swift Code / BIC: NEXUUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

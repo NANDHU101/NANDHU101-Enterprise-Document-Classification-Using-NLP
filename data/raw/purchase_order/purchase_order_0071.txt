@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-26671
+DATE OF ISSUE: November 25, 2026
+REQUIRED DELIVERY DATE: December 09, 2026
+REQUISITION ID: REQ-61887
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Trident Maritime Logistics
+Corporate Procurement Division
+Address: 3328 Market Street, Suite 158, Dallas, TX 75201
+Procurement Officer: Amina Gupta (amina.gupta@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Paramount Financial Advisors
+Commercial Sales & Fulfillment
+Address: 5743 Lexington Avenue, Suite 709, Toronto, ON M5H 2N2
+Vendor Code: VEN-4781
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Trident Maritime Logistics Logistics Facility, 7308 Innovation Boulevard, Suite 464, Denver, CO 80202
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 4 | Unit Rate: $3,200.00 | Extended: $12,800.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 15 | Unit Rate: $9,500.00 | Extended: $142,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $155,300.00
+ESTIMATED TAX & SURCHARGES: $11,647.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $167,397.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-26671) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Amina Gupta
+Electronic Signature Verification ID: 0X75DBB404
+Date Authorized: 2026-11-25

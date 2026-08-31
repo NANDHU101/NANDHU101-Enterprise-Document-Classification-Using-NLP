@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Apex Global Logistics Inc.
+REPORTING PERIOD: Q4 Fiscal Year 2025 (Ended March 26, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2025, Apex Global Logistics Inc. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $360.98M, reflecting a 18.2% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $360.98M
+Cost of Goods Sold (COGS) & Hosting:               ($187.50M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $173.48M  (Gross Margin: 48.1%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $34.38M
+  - Sales & Marketing (S&M):                        $26.74M
+  - General & Administrative (G&A):                 $15.28M
+Total Operating Expenses:                          ($76.39M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $97.09M  (EBITDA Margin: 26.9%)
+Provision for Corporate Income Taxes:              ($17.48M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $78.13M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.63
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $76.84M
+  - Accounts Receivable (Net of Allowances):        $67.24M
+  - Short-Term Liquid Marketable Securities:        $48.03M
+Total Current Assets:                               $192.10M
+Property, Plant & Equipment, Goodwill, IP:          $456.07M
+TOTAL CONSOLIDATED ASSETS:                          $648.18M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $51.24M
+  - Long-Term Senior Secured Debt Notes:            $206.48M
+TOTAL LIABILITIES:                                  $257.72M
+TOTAL SHAREHOLDERS' EQUITY:                         $390.46M
+TOTAL LIABILITIES AND EQUITY:                       $648.18M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $85.43M. Free Cash Flow (FCF) reached $63.11M after accounting for capital expenditures of $22.33M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Carlos Moretti (carlos.moretti@enterprise.com)
+Date of Filing: 2026-03-26

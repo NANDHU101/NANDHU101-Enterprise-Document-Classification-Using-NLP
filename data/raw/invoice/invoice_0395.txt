@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-86263
+INVOICE DATE: November 02, 2025
+PAYMENT DUE DATE: December 17, 2025
+PURCHASE ORDER REFERENCE: PO-REF-6087
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Apex Global Logistics Inc.
+Billing Address: 6411 Market Street, Suite 853, Singapore, SG 018981
+Tax ID / EIN: 47-2379281
+Contact: billing@apexgloballo.com | Tel: +1-531-555-4683
+
+BILLED TO / CUSTOMER:
+OmniCorp International
+Billing Address: 7350 Silicon Drive, Suite 351, New York, NY 10001
+Shipping Address: 9078 Technology Parkway, Suite 380, Dallas, TX 75201
+Customer Account ID: CUST-13454
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 4 | Unit Price: $1,800.00 | Line Total: $7,200.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 2 | Unit Price: $7,500.00 | Line Total: $15,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 2 | Unit Price: $8,500.00 | Line Total: $17,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $39,200.00
+ESTIMATED TAX (10.00%): $3,920.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $43,470.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 526014310
+Account Number: ****-****-3179
+Swift Code / BIC: APEXUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-98472
+INVOICE DATE: April 22, 2025
+PAYMENT DUE DATE: June 21, 2025
+PURCHASE ORDER REFERENCE: PO-REF-6203
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Summit Biotech Labs
+Billing Address: 5501 Technology Parkway, Suite 652, Miami, FL 33101
+Tax ID / EIN: 12-1354296
+Contact: billing@summitbiotec.com | Tel: +1-588-555-2478
+
+BILLED TO / CUSTOMER:
+Synergy Global Trading Ltd.
+Billing Address: 5560 Wall Street, Suite 884, Toronto, ON M5H 2N2
+Shipping Address: 9158 Market Street, Suite 150, Dallas, TX 75201
+Customer Account ID: CUST-77980
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 8 | Unit Price: $1,800.00 | Line Total: $14,400.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 4 | Unit Price: $6,800.00 | Line Total: $27,200.00
+  - Annual ERP Software Subscription & Support | Qty: 6 | Unit Price: $24,000.00 | Line Total: $144,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 1 | Unit Price: $1,250.00 | Line Total: $1,250.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 5 | Unit Price: $7,500.00 | Line Total: $37,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $224,350.00
+ESTIMATED TAX (10.00%): $22,435.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $247,285.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 937037587
+Account Number: ****-****-2807
+Swift Code / BIC: SUMMUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

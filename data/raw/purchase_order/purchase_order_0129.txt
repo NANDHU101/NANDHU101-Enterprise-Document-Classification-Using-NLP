@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-37514
+DATE OF ISSUE: December 17, 2025
+REQUIRED DELIVERY DATE: January 16, 2026
+REQUISITION ID: REQ-12970
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Horizon Health Systems
+Corporate Procurement Division
+Address: 9485 Lexington Avenue, Suite 270, Singapore, SG 018981
+Procurement Officer: Dmitri Thornton (dmitri.thornton@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Pinnacle Industrial Supplies
+Commercial Sales & Fulfillment
+Address: 1826 Innovation Boulevard, Suite 690, Denver, CO 80202
+Vendor Code: VEN-1769
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Horizon Health Systems Logistics Facility, 6168 Wall Street, Suite 673, Austin, TX 78701
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 17 | Unit Rate: $7,500.00 | Extended: $127,500.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 19 | Unit Rate: $14,500.00 | Extended: $275,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $403,000.00
+ESTIMATED TAX & SURCHARGES: $30,225.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $433,475.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-37514) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri Thornton
+Electronic Signature Verification ID: 0XEC87885E
+Date Authorized: 2025-12-17

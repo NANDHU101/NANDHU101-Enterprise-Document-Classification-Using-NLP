@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-19450
+DATE OF ISSUE: August 23, 2025
+REQUIRED DELIVERY DATE: September 13, 2025
+REQUISITION ID: REQ-77392
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Quantum Dynamics Corp.
+Corporate Procurement Division
+Address: 1268 Lexington Avenue, Suite 878, Atlanta, GA 30303
+Procurement Officer: Olivia Moretti (olivia.moretti@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Horizon Health Systems
+Commercial Sales & Fulfillment
+Address: 4185 Enterprise Way, Suite 394, Dallas, TX 75201
+Vendor Code: VEN-5005
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Quantum Dynamics Corp. Logistics Facility, 6771 Silicon Drive, Suite 153, Los Angeles, CA 90012
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 9 | Unit Rate: $1,250.00 | Extended: $11,250.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 19 | Unit Rate: $3,200.00 | Extended: $60,800.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 12 | Unit Rate: $11,200.00 | Extended: $134,400.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 17 | Unit Rate: $6,800.00 | Extended: $115,600.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $322,050.00
+ESTIMATED TAX & SURCHARGES: $24,153.75
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $346,653.75
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-19450) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia Moretti
+Electronic Signature Verification ID: 0XBBD20197
+Date Authorized: 2025-08-23

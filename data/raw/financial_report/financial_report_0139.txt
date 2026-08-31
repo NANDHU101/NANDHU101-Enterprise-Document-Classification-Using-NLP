@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Acrobyte Cloud Systems
+REPORTING PERIOD: Q3 Fiscal Year 2023 (Ended November 22, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2023, Acrobyte Cloud Systems demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $173.31M, reflecting a 10.7% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $173.31M
+Cost of Goods Sold (COGS) & Hosting:               ($93.09M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $80.21M  (Gross Margin: 46.3%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $16.76M
+  - Sales & Marketing (S&M):                        $13.03M
+  - General & Administrative (G&A):                 $7.45M
+Total Operating Expenses:                          ($37.24M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $42.97M  (EBITDA Margin: 24.8%)
+Provision for Corporate Income Taxes:              ($7.74M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $35.47M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.68
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $74.18M
+  - Accounts Receivable (Net of Allowances):        $64.91M
+  - Short-Term Liquid Marketable Securities:        $46.36M
+Total Current Assets:                               $185.44M
+Property, Plant & Equipment, Goodwill, IP:          $311.11M
+TOTAL CONSOLIDATED ASSETS:                          $496.55M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $71.70M
+  - Long-Term Senior Secured Debt Notes:            $246.51M
+TOTAL LIABILITIES:                                  $318.21M
+TOTAL SHAREHOLDERS' EQUITY:                         $178.35M
+TOTAL LIABILITIES AND EQUITY:                       $496.55M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $37.82M. Free Cash Flow (FCF) reached $27.93M after accounting for capital expenditures of $9.88M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Mei Sinclair (mei.sinclair@corporation.net)
+Date of Filing: 2026-11-22

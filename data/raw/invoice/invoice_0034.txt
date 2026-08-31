@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-80807
+INVOICE DATE: December 24, 2023
+PAYMENT DUE DATE: January 08, 2024
+PURCHASE ORDER REFERENCE: PO-REF-5106
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Quantum Dynamics Corp.
+Billing Address: 8719 Market Street, Suite 165, London, UK EC1A 1BB
+Tax ID / EIN: 70-8520810
+Contact: billing@quantumdynam.com | Tel: +1-996-555-6931
+
+BILLED TO / CUSTOMER:
+OmniCorp International
+Billing Address: 8508 Enterprise Way, Suite 562, San Francisco, CA 94105
+Shipping Address: 8354 Technology Parkway, Suite 144, Miami, FL 33101
+Customer Account ID: CUST-96363
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 6 | Unit Price: $3,200.00 | Line Total: $19,200.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 4 | Unit Price: $1,250.00 | Line Total: $5,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $24,200.00
+ESTIMATED TAX (8.25%): $1,996.50
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $26,196.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 236105947
+Account Number: ****-****-7897
+Swift Code / BIC: QUANUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

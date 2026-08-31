@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Paramount Financial Advisors
+REPORTING PERIOD: Q3 Fiscal Year 2022 (Ended June 29, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2022, Paramount Financial Advisors demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $293.83M, reflecting a 11.1% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $293.83M
+Cost of Goods Sold (COGS) & Hosting:               ($109.80M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $184.03M  (Gross Margin: 62.6%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $41.80M
+  - Sales & Marketing (S&M):                        $32.51M
+  - General & Administrative (G&A):                 $18.58M
+Total Operating Expenses:                          ($92.90M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $91.13M  (EBITDA Margin: 31.0%)
+Provision for Corporate Income Taxes:              ($16.40M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $75.96M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.95
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $53.59M
+  - Accounts Receivable (Net of Allowances):        $46.89M
+  - Short-Term Liquid Marketable Securities:        $33.50M
+Total Current Assets:                               $133.98M
+Property, Plant & Equipment, Goodwill, IP:          $391.83M
+TOTAL CONSOLIDATED ASSETS:                          $525.81M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $57.84M
+  - Long-Term Senior Secured Debt Notes:            $200.41M
+TOTAL LIABILITIES:                                  $258.25M
+TOTAL SHAREHOLDERS' EQUITY:                         $267.57M
+TOTAL LIABILITIES AND EQUITY:                       $525.81M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $80.20M. Free Cash Flow (FCF) reached $59.24M after accounting for capital expenditures of $20.96M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Rachel Moretti (rachel.moretti@globaltech.org)
+Date of Filing: 2026-06-29

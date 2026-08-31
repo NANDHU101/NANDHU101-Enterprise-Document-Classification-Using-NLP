@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Vanguard Software Solutions LLC
+REPORTING PERIOD: Q2 Fiscal Year 2023 (Ended January 20, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q2 FY2023, Vanguard Software Solutions LLC demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $316.24M, reflecting a 9.5% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $316.24M
+Cost of Goods Sold (COGS) & Hosting:               ($111.83M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $204.42M  (Gross Margin: 64.6%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $32.52M
+  - Sales & Marketing (S&M):                        $25.29M
+  - General & Administrative (G&A):                 $14.45M
+Total Operating Expenses:                          ($72.26M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $132.15M  (EBITDA Margin: 41.8%)
+Provision for Corporate Income Taxes:              ($23.79M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $106.52M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.29
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $102.39M
+  - Accounts Receivable (Net of Allowances):        $89.59M
+  - Short-Term Liquid Marketable Securities:        $64.00M
+Total Current Assets:                               $255.98M
+Property, Plant & Equipment, Goodwill, IP:          $583.77M
+TOTAL CONSOLIDATED ASSETS:                          $839.75M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $87.19M
+  - Long-Term Senior Secured Debt Notes:            $203.78M
+TOTAL LIABILITIES:                                  $290.97M
+TOTAL SHAREHOLDERS' EQUITY:                         $548.78M
+TOTAL LIABILITIES AND EQUITY:                       $839.75M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $116.30M. Free Cash Flow (FCF) reached $85.90M after accounting for capital expenditures of $30.40M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: David Moretti (david.moretti@globaltech.org)
+Date of Filing: 2023-01-20

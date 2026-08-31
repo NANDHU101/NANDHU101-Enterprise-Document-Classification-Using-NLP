@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-92706
+INVOICE DATE: September 23, 2026
+PAYMENT DUE DATE: October 08, 2026
+PURCHASE ORDER REFERENCE: PO-REF-6421
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Nexus Enterprise Technologies
+Billing Address: 3544 Market Street, Suite 181, London, UK EC1A 1BB
+Tax ID / EIN: 59-6375503
+Contact: billing@nexusenterpr.com | Tel: +1-840-555-9672
+
+BILLED TO / CUSTOMER:
+Horizon Health Systems
+Billing Address: 3256 Innovation Boulevard, Suite 302, Singapore, SG 018981
+Shipping Address: 8215 Enterprise Way, Suite 290, London, UK EC1A 1BB
+Customer Account ID: CUST-71500
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 4 | Unit Price: $1,250.00 | Line Total: $5,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 2 | Unit Price: $3,200.00 | Line Total: $6,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $11,400.00
+ESTIMATED TAX (8.00%): $912.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $12,312.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 949966218
+Account Number: ****-****-4818
+Swift Code / BIC: NEXUUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

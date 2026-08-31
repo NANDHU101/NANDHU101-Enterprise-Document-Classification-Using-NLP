@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Summit Biotech Labs
+REPORTING PERIOD: Q4 Fiscal Year 2025 (Ended November 01, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2025, Summit Biotech Labs demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $294.04M, reflecting a 19.9% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $294.04M
+Cost of Goods Sold (COGS) & Hosting:               ($103.77M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $190.27M  (Gross Margin: 64.7%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $27.08M
+  - Sales & Marketing (S&M):                        $21.06M
+  - General & Administrative (G&A):                 $12.04M
+Total Operating Expenses:                          ($60.18M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $130.09M  (EBITDA Margin: 44.2%)
+Provision for Corporate Income Taxes:              ($23.42M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $103.40M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.32
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $72.52M
+  - Accounts Receivable (Net of Allowances):        $63.45M
+  - Short-Term Liquid Marketable Securities:        $45.32M
+Total Current Assets:                               $181.29M
+Property, Plant & Equipment, Goodwill, IP:          $519.08M
+TOTAL CONSOLIDATED ASSETS:                          $700.37M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $102.11M
+  - Long-Term Senior Secured Debt Notes:            $132.40M
+TOTAL LIABILITIES:                                  $234.52M
+TOTAL SHAREHOLDERS' EQUITY:                         $465.85M
+TOTAL LIABILITIES AND EQUITY:                       $700.37M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $114.48M. Free Cash Flow (FCF) reached $84.56M after accounting for capital expenditures of $29.92M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: James Al-Mansoor (james.al-mansoor@globaltech.org)
+Date of Filing: 2025-11-01

@@ -1,0 +1,43 @@
+CURRICULUM VITAE / RESUME
+================================================================================
+DAVID VANCE
+New York, NY | Phone: +1 (550) 206-1895 | Email: david.vance@solutions.io
+LinkedIn: linkedin.com/in/david-vance-512 | GitHub: github.com/davidvance | Portfolio: davidvancedev.io
+
+PROFESSIONAL SUMMARY:
+Results-driven Senior DevOps & Site Reliability Engineer with over 8 years of experience architecting large-scale distributed systems, machine learning pipelines, and cloud-native infrastructure. Proven track record of optimizing system throughput, reducing latency, and delivering multi-million-dollar software initiatives.
+
+CORE TECHNICAL COMPETENCIES:
+* Languages & Frameworks: TensorFlow, TypeScript, Git, Microservices, NLP, PostgreSQL, FastAPI, KPI Tracking, P&L Management, Budget Allocation
+* Tools & Infrastructure: Docker, Kubernetes, Terraform, Helm, Prometheus, Grafana, PostgreSQL, Redis, Apache Kafka
+* Methodologies: Agile/Scrum, Test-Driven Development (TDD), CI/CD, MLOps, Zero-Trust Architecture
+
+PROFESSIONAL WORK EXPERIENCE:
+
+Frontier Renewable Energies — New York, NY
+Position: Lead / Staff Senior DevOps (2021 – Present)
+- Architected enterprise-grade microservices handling 37M daily requests with 99.99% uptime.
+- Spearheaded the design and deployment of automated end-to-end NLP and data processing pipelines, reducing operational latency by 36%.
+- Mentored a cross-functional engineering team of 10 developers and championed best practices in code quality and automated testing.
+- Partnered with executive leadership to define technical roadmaps, quarterly OKRs, and system scalability goals.
+
+Trident Maritime Logistics — Remote / Hybrid
+Position: Senior Software / Data Engineer (2023 – 2021)
+- Built high-throughput ETL data streaming pipelines utilizing Apache Spark, Kafka, and Python to ingest 5TB+ daily telemetry.
+- Implemented automated monitoring, alerting, and automated rollback strategies using Prometheus and Kubernetes.
+- Improved database indexing and caching layers, cutting average API response times from 450ms to 65ms.
+
+Synergy Global Trading Ltd. — New York, NY
+Position: Software Engineer (2021 – 2023)
+- Developed customer-facing REST APIs and reactive web interfaces using modern frameworks.
+- Authored comprehensive unit and integration test suites, increasing code coverage from 62% to 94%.
+
+EDUCATION:
+- Bachelor of Science in Computer Science | Georgia Institute of Technology (Class of 2021)
+- Bachelor of Business Administration (Finance & Operations) | Harvard Business School (Class of 2018)
+
+CERTIFICATIONS & HONORS:
+- AWS Certified Solutions Architect – Professional (SAP-C02)
+- Certified Kubernetes Administrator (CKA) - Cloud Native Computing Foundation
+- First Place Winner: Enterprise Hackathon 2024
+- Published Co-author: "Scalable Text Classification for Enterprise Document Pipelines"

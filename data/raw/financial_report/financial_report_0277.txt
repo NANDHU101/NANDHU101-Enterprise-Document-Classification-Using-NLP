@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Vanguard Software Solutions LLC
+REPORTING PERIOD: Q1 Fiscal Year 2022 (Ended July 06, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2022, Vanguard Software Solutions LLC demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $290.56M, reflecting a 11.9% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $290.56M
+Cost of Goods Sold (COGS) & Hosting:               ($129.00M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $161.56M  (Gross Margin: 55.6%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $33.66M
+  - Sales & Marketing (S&M):                        $26.18M
+  - General & Administrative (G&A):                 $14.96M
+Total Operating Expenses:                          ($74.81M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $86.75M  (EBITDA Margin: 29.9%)
+Provision for Corporate Income Taxes:              ($15.61M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $69.42M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.80
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $51.77M
+  - Accounts Receivable (Net of Allowances):        $45.30M
+  - Short-Term Liquid Marketable Securities:        $32.36M
+Total Current Assets:                               $129.43M
+Property, Plant & Equipment, Goodwill, IP:          $306.05M
+TOTAL CONSOLIDATED ASSETS:                          $435.48M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $41.74M
+  - Long-Term Senior Secured Debt Notes:            $265.52M
+TOTAL LIABILITIES:                                  $307.26M
+TOTAL SHAREHOLDERS' EQUITY:                         $128.22M
+TOTAL LIABILITIES AND EQUITY:                       $435.48M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $76.34M. Free Cash Flow (FCF) reached $56.39M after accounting for capital expenditures of $19.95M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Dmitri Al-Mansoor (dmitri.al-mansoor@corporation.net)
+Date of Filing: 2025-07-06

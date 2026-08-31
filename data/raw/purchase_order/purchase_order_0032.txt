@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-81669
+DATE OF ISSUE: May 24, 2024
+REQUIRED DELIVERY DATE: June 23, 2024
+REQUISITION ID: REQ-28656
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Optima Communications Inc.
+Corporate Procurement Division
+Address: 2718 Wall Street, Suite 878, Miami, FL 33101
+Procurement Officer: Mei Washington (mei.washington@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Evergreen Asset Management
+Commercial Sales & Fulfillment
+Address: 4083 Silicon Drive, Suite 516, Dallas, TX 75201
+Vendor Code: VEN-5509
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Optima Communications Inc. Logistics Facility, 8990 Enterprise Way, Suite 100, Austin, TX 78701
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 4 | Unit Rate: $4,600.00 | Extended: $18,400.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 16 | Unit Rate: $9,500.00 | Extended: $152,000.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 2 | Unit Rate: $24,000.00 | Extended: $48,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 6 | Unit Rate: $3,200.00 | Extended: $19,200.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $237,600.00
+ESTIMATED TAX & SURCHARGES: $17,820.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $256,220.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-81669) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mei Washington
+Electronic Signature Verification ID: 0X90A5FE0D
+Date Authorized: 2024-05-24

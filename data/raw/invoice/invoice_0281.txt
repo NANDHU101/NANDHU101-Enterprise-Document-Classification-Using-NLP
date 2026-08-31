@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-41228
+INVOICE DATE: March 06, 2024
+PAYMENT DUE DATE: May 05, 2024
+PURCHASE ORDER REFERENCE: PO-REF-5521
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Frontier Renewable Energies
+Billing Address: 5718 Wall Street, Suite 585, London, UK EC1A 1BB
+Tax ID / EIN: 35-9951610
+Contact: billing@frontierrene.com | Tel: +1-938-555-3517
+
+BILLED TO / CUSTOMER:
+Evergreen Asset Management
+Billing Address: 817 Technology Parkway, Suite 528, Seattle, WA 98101
+Shipping Address: 9119 Lexington Avenue, Suite 877, Chicago, IL 60601
+Customer Account ID: CUST-83445
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 10 | Unit Price: $8,500.00 | Line Total: $85,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 2 | Unit Price: $3,200.00 | Line Total: $6,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $91,400.00
+ESTIMATED TAX (5.00%): $4,570.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $96,120.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 180401357
+Account Number: ****-****-9955
+Swift Code / BIC: FRONUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

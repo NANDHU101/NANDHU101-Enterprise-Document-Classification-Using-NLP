@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-59841
+DATE OF ISSUE: October 22, 2026
+REQUIRED DELIVERY DATE: December 21, 2026
+REQUISITION ID: REQ-44562
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Summit Biotech Labs
+Corporate Procurement Division
+Address: 7541 Silicon Drive, Suite 194, Toronto, ON M5H 2N2
+Procurement Officer: Lucas Patel (lucas.patel@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Vanguard Software Solutions LLC
+Commercial Sales & Fulfillment
+Address: 8314 Enterprise Way, Suite 862, Singapore, SG 018981
+Vendor Code: VEN-3033
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Summit Biotech Labs Logistics Facility, 1770 Silicon Drive, Suite 730, Miami, FL 33101
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 20 | Unit Rate: $7,500.00 | Extended: $150,000.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 15 | Unit Rate: $14,500.00 | Extended: $217,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $367,500.00
+ESTIMATED TAX & SURCHARGES: $27,562.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $395,312.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-59841) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Lucas Patel
+Electronic Signature Verification ID: 0X300CC0D4
+Date Authorized: 2026-10-22

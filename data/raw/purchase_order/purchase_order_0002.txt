@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-84605
+DATE OF ISSUE: March 20, 2023
+REQUIRED DELIVERY DATE: April 03, 2023
+REQUISITION ID: REQ-35704
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Optima Communications Inc.
+Corporate Procurement Division
+Address: 2399 Wall Street, Suite 726, Singapore, SG 018981
+Procurement Officer: Sophia Chen (sophia.chen@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Synergy Global Trading Ltd.
+Commercial Sales & Fulfillment
+Address: 4919 Technology Parkway, Suite 352, Dallas, TX 75201
+Vendor Code: VEN-3180
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Optima Communications Inc. Logistics Facility, 8827 Lexington Avenue, Suite 375, Miami, FL 33101
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 10 | Unit Rate: $6,800.00 | Extended: $68,000.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 10 | Unit Rate: $11,200.00 | Extended: $112,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 7 | Unit Rate: $18,500.00 | Extended: $129,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $309,500.00
+ESTIMATED TAX & SURCHARGES: $23,212.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $333,512.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-84605) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Sophia Chen
+Electronic Signature Verification ID: 0XDA1EF8D9
+Date Authorized: 2023-03-20

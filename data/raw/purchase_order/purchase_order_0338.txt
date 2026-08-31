@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-97739
+DATE OF ISSUE: September 30, 2026
+REQUIRED DELIVERY DATE: October 14, 2026
+REQUISITION ID: REQ-64595
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Summit Biotech Labs
+Corporate Procurement Division
+Address: 4588 Market Street, Suite 689, Miami, FL 33101
+Procurement Officer: Priya O'Connor (priya.o'connor@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Quantum Dynamics Corp.
+Commercial Sales & Fulfillment
+Address: 4769 Market Street, Suite 606, Chicago, IL 60601
+Vendor Code: VEN-6759
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Summit Biotech Labs Logistics Facility, 3252 Enterprise Way, Suite 734, Los Angeles, CA 90012
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 15 | Unit Rate: $1,250.00 | Extended: $18,750.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 13 | Unit Rate: $7,500.00 | Extended: $97,500.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 4 | Unit Rate: $24,000.00 | Extended: $96,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 5 | Unit Rate: $4,600.00 | Extended: $23,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $235,250.00
+ESTIMATED TAX & SURCHARGES: $17,643.75
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $253,693.75
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-97739) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Priya O'Connor
+Electronic Signature Verification ID: 0XC4E91064
+Date Authorized: 2026-09-30

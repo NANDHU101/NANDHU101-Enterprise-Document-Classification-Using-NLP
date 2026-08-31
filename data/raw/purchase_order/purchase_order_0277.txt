@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-75391
+DATE OF ISSUE: January 05, 2024
+REQUIRED DELIVERY DATE: February 04, 2024
+REQUISITION ID: REQ-20487
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Quantum Dynamics Corp.
+Corporate Procurement Division
+Address: 7544 Lexington Avenue, Suite 415, Austin, TX 78701
+Procurement Officer: Alexander Thornton (alexander.thornton@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Synergy Global Trading Ltd.
+Commercial Sales & Fulfillment
+Address: 1912 Lexington Avenue, Suite 450, Boston, MA 02108
+Vendor Code: VEN-5040
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Quantum Dynamics Corp. Logistics Facility, 6626 Enterprise Way, Suite 435, San Francisco, CA 94105
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 7 | Unit Rate: $14,500.00 | Extended: $101,500.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 8 | Unit Rate: $3,200.00 | Extended: $25,600.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 11 | Unit Rate: $24,000.00 | Extended: $264,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $391,100.00
+ESTIMATED TAX & SURCHARGES: $29,332.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $421,232.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-75391) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Alexander Thornton
+Electronic Signature Verification ID: 0X98DA0CE1
+Date Authorized: 2024-01-05

@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-84391
+INVOICE DATE: April 19, 2023
+PAYMENT DUE DATE: June 03, 2023
+PURCHASE ORDER REFERENCE: PO-REF-5380
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 5100 Lexington Avenue, Suite 189, Singapore, SG 018981
+Tax ID / EIN: 49-7820186
+Contact: billing@omnicorpinte.com | Tel: +1-989-555-6123
+
+BILLED TO / CUSTOMER:
+Horizon Health Systems
+Billing Address: 1576 Lexington Avenue, Suite 178, San Francisco, CA 94105
+Shipping Address: 4032 Market Street, Suite 689, Austin, TX 78701
+Customer Account ID: CUST-17525
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - AI Model Fine-tuning & Production Deployment | Qty: 8 | Unit Price: $18,500.00 | Line Total: $148,000.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 3 | Unit Price: $7,500.00 | Line Total: $22,500.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 8 | Unit Price: $1,800.00 | Line Total: $14,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $184,900.00
+ESTIMATED TAX (8.25%): $15,254.25
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $200,654.25
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 658984263
+Account Number: ****-****-4748
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

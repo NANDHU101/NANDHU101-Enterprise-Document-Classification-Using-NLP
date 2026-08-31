@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-51295
+DATE OF ISSUE: May 03, 2026
+REQUIRED DELIVERY DATE: July 02, 2026
+REQUISITION ID: REQ-14506
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 9754 Lexington Avenue, Suite 422, Miami, FL 33101
+Procurement Officer: Lucas Dubois (lucas.dubois@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Trident Maritime Logistics
+Commercial Sales & Fulfillment
+Address: 5237 Market Street, Suite 388, Singapore, SG 018981
+Vendor Code: VEN-4400
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 2441 Silicon Drive, Suite 893, Atlanta, GA 30303
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 20 | Unit Rate: $7,500.00 | Extended: $150,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 19 | Unit Rate: $6,800.00 | Extended: $129,200.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 10 | Unit Rate: $4,600.00 | Extended: $46,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $325,200.00
+ESTIMATED TAX & SURCHARGES: $24,390.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $350,390.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-51295) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Lucas Dubois
+Electronic Signature Verification ID: 0XEF552AC3
+Date Authorized: 2026-05-03

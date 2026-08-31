@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-85066
+INVOICE DATE: September 02, 2025
+PAYMENT DUE DATE: October 17, 2025
+PURCHASE ORDER REFERENCE: PO-REF-4860
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Atlas Manufacturing Co.
+Billing Address: 2167 Market Street, Suite 180, Atlanta, GA 30303
+Tax ID / EIN: 97-8304686
+Contact: billing@atlasmanufac.com | Tel: +1-406-555-3422
+
+BILLED TO / CUSTOMER:
+Crestline Retail Distribution
+Billing Address: 9849 Wall Street, Suite 844, Boston, MA 02108
+Shipping Address: 1197 Market Street, Suite 669, Atlanta, GA 30303
+Customer Account ID: CUST-62082
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 9 | Unit Price: $1,800.00 | Line Total: $16,200.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 10 | Unit Price: $1,250.00 | Line Total: $12,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $28,700.00
+ESTIMATED TAX (8.00%): $2,296.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $30,996.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 327515325
+Account Number: ****-****-4157
+Swift Code / BIC: ATLAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

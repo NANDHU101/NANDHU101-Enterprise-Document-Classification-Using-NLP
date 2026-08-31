@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-58222
+INVOICE DATE: October 02, 2023
+PAYMENT DUE DATE: October 17, 2023
+PURCHASE ORDER REFERENCE: PO-REF-6665
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Optima Communications Inc.
+Billing Address: 7920 Wall Street, Suite 127, Singapore, SG 018981
+Tax ID / EIN: 85-3336959
+Contact: billing@optimacommun.com | Tel: +1-974-555-7672
+
+BILLED TO / CUSTOMER:
+Starlight Media Group
+Billing Address: 3290 Technology Parkway, Suite 840, Singapore, SG 018981
+Shipping Address: 2683 Technology Parkway, Suite 716, Miami, FL 33101
+Customer Account ID: CUST-76303
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 2 | Unit Price: $24,000.00 | Line Total: $48,000.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 2 | Unit Price: $7,500.00 | Line Total: $15,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $63,000.00
+ESTIMATED TAX (8.25%): $5,197.50
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $68,197.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 526277799
+Account Number: ****-****-9681
+Swift Code / BIC: OPTIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

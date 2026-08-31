@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-11401
+INVOICE DATE: October 18, 2026
+PAYMENT DUE DATE: November 17, 2026
+PURCHASE ORDER REFERENCE: PO-REF-7946
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Nexus Enterprise Technologies
+Billing Address: 3787 Technology Parkway, Suite 475, San Francisco, CA 94105
+Tax ID / EIN: 27-9618195
+Contact: billing@nexusenterpr.com | Tel: +1-561-555-1834
+
+BILLED TO / CUSTOMER:
+Synergy Global Trading Ltd.
+Billing Address: 7025 Innovation Boulevard, Suite 274, Atlanta, GA 30303
+Shipping Address: 6215 Market Street, Suite 795, Boston, MA 02108
+Customer Account ID: CUST-42737
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 1 | Unit Price: $4,600.00 | Line Total: $4,600.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 10 | Unit Price: $9,500.00 | Line Total: $95,000.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 4 | Unit Price: $18,500.00 | Line Total: $74,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 1 | Unit Price: $8,500.00 | Line Total: $8,500.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 7 | Unit Price: $1,800.00 | Line Total: $12,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $194,700.00
+ESTIMATED TAX (8.25%): $16,062.75
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $210,912.75
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 824262657
+Account Number: ****-****-9577
+Swift Code / BIC: NEXUUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

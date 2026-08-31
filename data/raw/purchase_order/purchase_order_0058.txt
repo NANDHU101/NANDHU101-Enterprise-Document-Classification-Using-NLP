@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-39069
+DATE OF ISSUE: November 03, 2026
+REQUIRED DELIVERY DATE: November 24, 2026
+REQUISITION ID: REQ-63166
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Frontier Renewable Energies
+Corporate Procurement Division
+Address: 4572 Enterprise Way, Suite 139, Atlanta, GA 30303
+Procurement Officer: Marcus Moretti (marcus.moretti@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Crestline Retail Distribution
+Commercial Sales & Fulfillment
+Address: 7133 Innovation Boulevard, Suite 702, Seattle, WA 98101
+Vendor Code: VEN-9977
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Frontier Renewable Energies Logistics Facility, 3688 Lexington Avenue, Suite 406, Chicago, IL 60601
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 10 | Unit Rate: $6,800.00 | Extended: $68,000.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 18 | Unit Rate: $11,200.00 | Extended: $201,600.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 9 | Unit Rate: $4,600.00 | Extended: $41,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $311,000.00
+ESTIMATED TAX & SURCHARGES: $23,325.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $334,775.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-39069) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Marcus Moretti
+Electronic Signature Verification ID: 0XFE52AB7B
+Date Authorized: 2026-11-03

@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-13199
+INVOICE DATE: January 21, 2024
+PAYMENT DUE DATE: February 20, 2024
+PURCHASE ORDER REFERENCE: PO-REF-5455
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+AeroTech Aerospace Industries
+Billing Address: 9127 Enterprise Way, Suite 428, Austin, TX 78701
+Tax ID / EIN: 91-6818132
+Contact: billing@aerotechaero.com | Tel: +1-616-555-3850
+
+BILLED TO / CUSTOMER:
+Starlight Media Group
+Billing Address: 9606 Innovation Boulevard, Suite 578, Boston, MA 02108
+Shipping Address: 5792 Silicon Drive, Suite 251, Chicago, IL 60601
+Customer Account ID: CUST-98166
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 4 | Unit Price: $1,250.00 | Line Total: $5,000.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 1 | Unit Price: $18,500.00 | Line Total: $18,500.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 5 | Unit Price: $6,800.00 | Line Total: $34,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 6 | Unit Price: $1,800.00 | Line Total: $10,800.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 2 | Unit Price: $4,600.00 | Line Total: $9,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $77,500.00
+ESTIMATED TAX (8.25%): $6,393.75
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $84,393.75
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 807167807
+Account Number: ****-****-7082
+Swift Code / BIC: AEROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

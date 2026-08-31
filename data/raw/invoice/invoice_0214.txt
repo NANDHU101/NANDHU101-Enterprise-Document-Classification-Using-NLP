@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-79523
+INVOICE DATE: October 18, 2023
+PAYMENT DUE DATE: December 02, 2023
+PURCHASE ORDER REFERENCE: PO-REF-8093
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 8570 Wall Street, Suite 268, Atlanta, GA 30303
+Tax ID / EIN: 50-9242223
+Contact: billing@omnicorpinte.com | Tel: +1-982-555-3478
+
+BILLED TO / CUSTOMER:
+Nexus Enterprise Technologies
+Billing Address: 9204 Silicon Drive, Suite 773, Sydney, NSW 2000
+Shipping Address: 7308 Market Street, Suite 252, Seattle, WA 98101
+Customer Account ID: CUST-17152
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 3 | Unit Price: $11,200.00 | Line Total: $33,600.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 8 | Unit Price: $1,250.00 | Line Total: $10,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $43,600.00
+ESTIMATED TAX (8.25%): $3,597.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $47,547.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 758130257
+Account Number: ****-****-5321
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

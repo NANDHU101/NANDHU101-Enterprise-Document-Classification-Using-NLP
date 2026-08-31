@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-22908
+DATE OF ISSUE: October 02, 2023
+REQUIRED DELIVERY DATE: October 23, 2023
+REQUISITION ID: REQ-39764
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Trident Maritime Logistics
+Corporate Procurement Division
+Address: 6380 Market Street, Suite 402, Austin, TX 78701
+Procurement Officer: Lucas Gupta (lucas.gupta@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Paramount Financial Advisors
+Commercial Sales & Fulfillment
+Address: 4895 Innovation Boulevard, Suite 855, Toronto, ON M5H 2N2
+Vendor Code: VEN-7058
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Trident Maritime Logistics Logistics Facility, 4690 Innovation Boulevard, Suite 573, Toronto, ON M5H 2N2
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 10 | Unit Rate: $11,200.00 | Extended: $112,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 6 | Unit Rate: $6,800.00 | Extended: $40,800.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $152,800.00
+ESTIMATED TAX & SURCHARGES: $11,460.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $164,710.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-22908) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Lucas Gupta
+Electronic Signature Verification ID: 0X87F3CC6C
+Date Authorized: 2023-10-02

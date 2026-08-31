@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-37392
+DATE OF ISSUE: December 24, 2024
+REQUIRED DELIVERY DATE: January 14, 2025
+REQUISITION ID: REQ-41379
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Optima Communications Inc.
+Corporate Procurement Division
+Address: 9681 Innovation Boulevard, Suite 290, Miami, FL 33101
+Procurement Officer: Mei Vance (mei.vance@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Evergreen Asset Management
+Commercial Sales & Fulfillment
+Address: 5950 Wall Street, Suite 218, Toronto, ON M5H 2N2
+Vendor Code: VEN-2659
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Optima Communications Inc. Logistics Facility, 6323 Wall Street, Suite 502, Seattle, WA 98101
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 13 | Unit Rate: $9,500.00 | Extended: $123,500.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 11 | Unit Rate: $11,200.00 | Extended: $123,200.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 16 | Unit Rate: $1,800.00 | Extended: $28,800.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 9 | Unit Rate: $8,500.00 | Extended: $76,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $352,000.00
+ESTIMATED TAX & SURCHARGES: $26,400.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $378,650.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-37392) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mei Vance
+Electronic Signature Verification ID: 0XBDC8A219
+Date Authorized: 2024-12-24

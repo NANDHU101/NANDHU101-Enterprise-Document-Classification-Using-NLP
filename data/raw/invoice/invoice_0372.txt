@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-29205
+INVOICE DATE: February 25, 2025
+PAYMENT DUE DATE: April 11, 2025
+PURCHASE ORDER REFERENCE: PO-REF-5789
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Acrobyte Cloud Systems
+Billing Address: 5739 Lexington Avenue, Suite 701, Austin, TX 78701
+Tax ID / EIN: 74-6273015
+Contact: billing@acrobyteclou.com | Tel: +1-735-555-7133
+
+BILLED TO / CUSTOMER:
+OmniCorp International
+Billing Address: 6292 Silicon Drive, Suite 596, Sydney, NSW 2000
+Shipping Address: 2870 Silicon Drive, Suite 593, Los Angeles, CA 90012
+Customer Account ID: CUST-32988
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 5 | Unit Price: $1,250.00 | Line Total: $6,250.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 3 | Unit Price: $14,500.00 | Line Total: $43,500.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 10 | Unit Price: $7,500.00 | Line Total: $75,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $124,750.00
+ESTIMATED TAX (5.00%): $6,237.50
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $131,337.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 764066359
+Account Number: ****-****-3791
+Swift Code / BIC: ACROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

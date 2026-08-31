@@ -1,0 +1,43 @@
+CURRICULUM VITAE / RESUME
+================================================================================
+MATEO WASHINGTON
+Austin, TX | Phone: +1 (900) 527-3050 | Email: mateo.washington@solutions.io
+LinkedIn: linkedin.com/in/mateo-washington-521 | GitHub: github.com/mateowashington | Portfolio: mateowashingtondev.io
+
+PROFESSIONAL SUMMARY:
+Results-driven Lead Enterprise Solutions Architect with over 9 years of experience architecting large-scale distributed systems, machine learning pipelines, and cloud-native infrastructure. Proven track record of optimizing system throughput, reducing latency, and delivering multi-million-dollar software initiatives.
+
+CORE TECHNICAL COMPETENCIES:
+* Languages & Frameworks: PostgreSQL, TensorFlow, React, Docker, Microservices, SQL, System Design, Stakeholder Communication, P&L Management, Financial Modeling
+* Tools & Infrastructure: Docker, Kubernetes, Terraform, Helm, Prometheus, Grafana, PostgreSQL, Redis, Apache Kafka
+* Methodologies: Agile/Scrum, Test-Driven Development (TDD), CI/CD, MLOps, Zero-Trust Architecture
+
+PROFESSIONAL WORK EXPERIENCE:
+
+Nexus Enterprise Technologies — Austin, TX
+Position: Lead / Staff Lead Enterprise Solutions Architect (2021 – Present)
+- Architected enterprise-grade microservices handling 19M daily requests with 99.99% uptime.
+- Spearheaded the design and deployment of automated end-to-end NLP and data processing pipelines, reducing operational latency by 38%.
+- Mentored a cross-functional engineering team of 9 developers and championed best practices in code quality and automated testing.
+- Partnered with executive leadership to define technical roadmaps, quarterly OKRs, and system scalability goals.
+
+Paramount Financial Advisors — Remote / Hybrid
+Position: Senior Software / Data Engineer (2023 – 2021)
+- Built high-throughput ETL data streaming pipelines utilizing Apache Spark, Kafka, and Python to ingest 5TB+ daily telemetry.
+- Implemented automated monitoring, alerting, and automated rollback strategies using Prometheus and Kubernetes.
+- Improved database indexing and caching layers, cutting average API response times from 450ms to 65ms.
+
+Summit Biotech Labs — Austin, TX
+Position: Software Engineer (2021 – 2023)
+- Developed customer-facing REST APIs and reactive web interfaces using modern frameworks.
+- Authored comprehensive unit and integration test suites, increasing code coverage from 62% to 94%.
+
+EDUCATION:
+- Master of Science in Data Science and Advanced Analytics | Columbia University (Class of 2021)
+- Bachelor of Engineering in Information Technology | Georgia Institute of Technology (Class of 2018)
+
+CERTIFICATIONS & HONORS:
+- AWS Certified Solutions Architect – Professional (SAP-C02)
+- Certified Kubernetes Administrator (CKA) - Cloud Native Computing Foundation
+- First Place Winner: Enterprise Hackathon 2023
+- Published Co-author: "Scalable Text Classification for Enterprise Document Pipelines"

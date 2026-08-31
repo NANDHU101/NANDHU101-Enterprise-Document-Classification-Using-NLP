@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-22793
+INVOICE DATE: September 20, 2023
+PAYMENT DUE DATE: November 04, 2023
+PURCHASE ORDER REFERENCE: PO-REF-8713
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Summit Biotech Labs
+Billing Address: 7698 Silicon Drive, Suite 581, San Francisco, CA 94105
+Tax ID / EIN: 16-2194801
+Contact: billing@summitbiotec.com | Tel: +1-683-555-4187
+
+BILLED TO / CUSTOMER:
+Horizon Health Systems
+Billing Address: 8299 Market Street, Suite 797, Singapore, SG 018981
+Shipping Address: 6353 Enterprise Way, Suite 523, Chicago, IL 60601
+Customer Account ID: CUST-17086
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - AI Model Fine-tuning & Production Deployment | Qty: 4 | Unit Price: $18,500.00 | Line Total: $74,000.00
+  - Data Warehouse ETL Migration Consulting | Qty: 6 | Unit Price: $11,200.00 | Line Total: $67,200.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 4 | Unit Price: $8,500.00 | Line Total: $34,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $175,200.00
+ESTIMATED TAX (8.25%): $14,454.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $190,154.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 728751749
+Account Number: ****-****-5817
+Swift Code / BIC: SUMMUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

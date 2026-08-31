@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-81589
+DATE OF ISSUE: March 18, 2026
+REQUIRED DELIVERY DATE: April 01, 2026
+REQUISITION ID: REQ-62907
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Evergreen Asset Management
+Corporate Procurement Division
+Address: 9752 Technology Parkway, Suite 811, Singapore, SG 018981
+Procurement Officer: Olivia Johansson (olivia.johansson@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Pinnacle Industrial Supplies
+Commercial Sales & Fulfillment
+Address: 3741 Wall Street, Suite 722, Los Angeles, CA 90012
+Vendor Code: VEN-7062
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Evergreen Asset Management Logistics Facility, 1774 Technology Parkway, Suite 616, Singapore, SG 018981
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 19 | Unit Rate: $8,500.00 | Extended: $161,500.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 12 | Unit Rate: $18,500.00 | Extended: $222,000.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 17 | Unit Rate: $11,200.00 | Extended: $190,400.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 7 | Unit Rate: $3,200.00 | Extended: $22,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $596,300.00
+ESTIMATED TAX & SURCHARGES: $44,722.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $641,472.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-81589) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia Johansson
+Electronic Signature Verification ID: 0X2B309E97
+Date Authorized: 2026-03-18

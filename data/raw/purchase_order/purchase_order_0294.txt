@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-65612
+DATE OF ISSUE: November 25, 2025
+REQUIRED DELIVERY DATE: January 24, 2026
+REQUISITION ID: REQ-80295
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+BlueStone Capital Partners
+Corporate Procurement Division
+Address: 3497 Wall Street, Suite 361, Seattle, WA 98101
+Procurement Officer: Sophia Kovacs (sophia.kovacs@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Evergreen Asset Management
+Commercial Sales & Fulfillment
+Address: 5941 Lexington Avenue, Suite 168, Los Angeles, CA 90012
+Vendor Code: VEN-6697
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: BlueStone Capital Partners Logistics Facility, 7013 Wall Street, Suite 822, Denver, CO 80202
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 8 | Unit Rate: $4,600.00 | Extended: $36,800.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 7 | Unit Rate: $11,200.00 | Extended: $78,400.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 15 | Unit Rate: $7,500.00 | Extended: $112,500.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 4 | Unit Rate: $9,500.00 | Extended: $38,000.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 17 | Unit Rate: $14,500.00 | Extended: $246,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $512,200.00
+ESTIMATED TAX & SURCHARGES: $38,415.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $550,865.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-65612) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Sophia Kovacs
+Electronic Signature Verification ID: 0X36633334
+Date Authorized: 2025-11-25

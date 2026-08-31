@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Summit Biotech Labs
+REPORTING PERIOD: Q1 Fiscal Year 2022 (Ended October 28, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2022, Summit Biotech Labs demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $436.76M, reflecting a 20.6% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $436.76M
+Cost of Goods Sold (COGS) & Hosting:               ($156.42M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $280.34M  (Gross Margin: 64.2%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $55.31M
+  - Sales & Marketing (S&M):                        $43.02M
+  - General & Administrative (G&A):                 $24.58M
+Total Operating Expenses:                          ($122.91M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $157.43M  (EBITDA Margin: 36.0%)
+Provision for Corporate Income Taxes:              ($28.34M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $121.33M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.21
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $114.86M
+  - Accounts Receivable (Net of Allowances):        $100.50M
+  - Short-Term Liquid Marketable Securities:        $71.79M
+Total Current Assets:                               $287.16M
+Property, Plant & Equipment, Goodwill, IP:          $588.39M
+TOTAL CONSOLIDATED ASSETS:                          $875.55M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $104.08M
+  - Long-Term Senior Secured Debt Notes:            $104.70M
+TOTAL LIABILITIES:                                  $208.78M
+TOTAL SHAREHOLDERS' EQUITY:                         $666.77M
+TOTAL LIABILITIES AND EQUITY:                       $875.55M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $138.54M. Free Cash Flow (FCF) reached $102.33M after accounting for capital expenditures of $36.21M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Elena Moretti (elena.moretti@solutions.io)
+Date of Filing: 2026-10-28

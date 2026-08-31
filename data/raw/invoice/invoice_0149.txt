@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-83193
+INVOICE DATE: August 05, 2023
+PAYMENT DUE DATE: September 19, 2023
+PURCHASE ORDER REFERENCE: PO-REF-7802
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Paramount Financial Advisors
+Billing Address: 7154 Silicon Drive, Suite 431, London, UK EC1A 1BB
+Tax ID / EIN: 87-5038654
+Contact: billing@paramountfin.com | Tel: +1-776-555-9939
+
+BILLED TO / CUSTOMER:
+Pinnacle Industrial Supplies
+Billing Address: 3604 Innovation Boulevard, Suite 663, Toronto, ON M5H 2N2
+Shipping Address: 4262 Wall Street, Suite 558, Denver, CO 80202
+Customer Account ID: CUST-62047
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 3 | Unit Price: $6,800.00 | Line Total: $20,400.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 9 | Unit Price: $18,500.00 | Line Total: $166,500.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 7 | Unit Price: $1,800.00 | Line Total: $12,600.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 9 | Unit Price: $8,500.00 | Line Total: $76,500.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 6 | Unit Price: $3,200.00 | Line Total: $19,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $295,200.00
+ESTIMATED TAX (8.00%): $23,616.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $319,316.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 499130788
+Account Number: ****-****-7755
+Swift Code / BIC: PARAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

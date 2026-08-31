@@ -1,0 +1,43 @@
+CURRICULUM VITAE / RESUME
+================================================================================
+CARLOS O'CONNOR
+Austin, TX | Phone: +1 (660) 631-4055 | Email: carlos.o'connor@enterprise.com
+LinkedIn: linkedin.com/in/carlos-o'connor-659 | GitHub: github.com/carloso'connor | Portfolio: carloso'connordev.io
+
+PROFESSIONAL SUMMARY:
+Results-driven Senior Machine Learning Engineer & NLP Specialist with over 14 years of experience architecting large-scale distributed systems, machine learning pipelines, and cloud-native infrastructure. Proven track record of optimizing system throughput, reducing latency, and delivering multi-million-dollar software initiatives.
+
+CORE TECHNICAL COMPETENCIES:
+* Languages & Frameworks: System Design, TypeScript, PostgreSQL, TensorFlow, GCP, Kubernetes, Docker, Strategic Planning, Financial Modeling, Agile Leadership
+* Tools & Infrastructure: Docker, Kubernetes, Terraform, Helm, Prometheus, Grafana, PostgreSQL, Redis, Apache Kafka
+* Methodologies: Agile/Scrum, Test-Driven Development (TDD), CI/CD, MLOps, Zero-Trust Architecture
+
+PROFESSIONAL WORK EXPERIENCE:
+
+Frontier Renewable Energies — Austin, TX
+Position: Lead / Staff Senior Machine Learning Engineer (2021 – Present)
+- Architected enterprise-grade microservices handling 31M daily requests with 99.99% uptime.
+- Spearheaded the design and deployment of automated end-to-end NLP and data processing pipelines, reducing operational latency by 60%.
+- Mentored a cross-functional engineering team of 9 developers and championed best practices in code quality and automated testing.
+- Partnered with executive leadership to define technical roadmaps, quarterly OKRs, and system scalability goals.
+
+Crestline Retail Distribution — Remote / Hybrid
+Position: Senior Software / Data Engineer (2018 – 2021)
+- Built high-throughput ETL data streaming pipelines utilizing Apache Spark, Kafka, and Python to ingest 5TB+ daily telemetry.
+- Implemented automated monitoring, alerting, and automated rollback strategies using Prometheus and Kubernetes.
+- Improved database indexing and caching layers, cutting average API response times from 450ms to 65ms.
+
+Quantum Dynamics Corp. — Austin, TX
+Position: Software Engineer (2016 – 2018)
+- Developed customer-facing REST APIs and reactive web interfaces using modern frameworks.
+- Authored comprehensive unit and integration test suites, increasing code coverage from 62% to 94%.
+
+EDUCATION:
+- Master of Business Administration (MBA - Technology Management) | Massachusetts Institute of Technology (MIT) (Class of 2016)
+- Master of Science in Artificial Intelligence and Machine Learning | University of Texas at Austin (Class of 2013)
+
+CERTIFICATIONS & HONORS:
+- AWS Certified Solutions Architect – Professional (SAP-C02)
+- Certified Kubernetes Administrator (CKA) - Cloud Native Computing Foundation
+- First Place Winner: Enterprise Hackathon 2024
+- Published Co-author: "Scalable Text Classification for Enterprise Document Pipelines"

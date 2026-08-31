@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-96702
+DATE OF ISSUE: November 06, 2025
+REQUIRED DELIVERY DATE: November 20, 2025
+REQUISITION ID: REQ-67365
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Summit Biotech Labs
+Corporate Procurement Division
+Address: 288 Enterprise Way, Suite 163, Austin, TX 78701
+Procurement Officer: Marcus Thornton (marcus.thornton@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Paramount Financial Advisors
+Commercial Sales & Fulfillment
+Address: 520 Wall Street, Suite 147, Los Angeles, CA 90012
+Vendor Code: VEN-7861
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Summit Biotech Labs Logistics Facility, 7871 Wall Street, Suite 782, Denver, CO 80202
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 5 | Unit Rate: $24,000.00 | Extended: $120,000.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 16 | Unit Rate: $9,500.00 | Extended: $152,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 13 | Unit Rate: $3,200.00 | Extended: $41,600.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 18 | Unit Rate: $7,500.00 | Extended: $135,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $448,600.00
+ESTIMATED TAX & SURCHARGES: $33,645.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $483,045.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-96702) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Marcus Thornton
+Electronic Signature Verification ID: 0X27FC87FD
+Date Authorized: 2025-11-06

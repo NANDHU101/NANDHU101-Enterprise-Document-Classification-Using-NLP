@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-99825
+INVOICE DATE: December 14, 2023
+PAYMENT DUE DATE: January 13, 2024
+PURCHASE ORDER REFERENCE: PO-REF-7237
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Pinnacle Industrial Supplies
+Billing Address: 8223 Enterprise Way, Suite 300, Miami, FL 33101
+Tax ID / EIN: 68-2794698
+Contact: billing@pinnacleindu.com | Tel: +1-338-555-5991
+
+BILLED TO / CUSTOMER:
+Optima Communications Inc.
+Billing Address: 210 Innovation Boulevard, Suite 735, Boston, MA 02108
+Shipping Address: 6324 Silicon Drive, Suite 437, Singapore, SG 018981
+Customer Account ID: CUST-67700
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 2 | Unit Price: $24,000.00 | Line Total: $48,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 3 | Unit Price: $6,800.00 | Line Total: $20,400.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 7 | Unit Price: $4,600.00 | Line Total: $32,200.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 5 | Unit Price: $3,200.00 | Line Total: $16,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $116,600.00
+ESTIMATED TAX (10.00%): $11,660.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $128,610.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 370260533
+Account Number: ****-****-5040
+Swift Code / BIC: PINNUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

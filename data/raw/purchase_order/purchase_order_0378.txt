@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-74078
+DATE OF ISSUE: January 17, 2026
+REQUIRED DELIVERY DATE: March 18, 2026
+REQUISITION ID: REQ-98716
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 4195 Wall Street, Suite 538, Seattle, WA 98101
+Procurement Officer: Mei Chen (mei.chen@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Quantum Dynamics Corp.
+Commercial Sales & Fulfillment
+Address: 8075 Technology Parkway, Suite 789, Boston, MA 02108
+Vendor Code: VEN-6833
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 8737 Enterprise Way, Suite 146, Atlanta, GA 30303
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 5 | Unit Rate: $18,500.00 | Extended: $92,500.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 13 | Unit Rate: $8,500.00 | Extended: $110,500.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 20 | Unit Rate: $1,800.00 | Extended: $36,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 9 | Unit Rate: $3,200.00 | Extended: $28,800.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $267,800.00
+ESTIMATED TAX & SURCHARGES: $20,085.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $288,685.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-74078) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mei Chen
+Electronic Signature Verification ID: 0X8D325D96
+Date Authorized: 2026-01-17

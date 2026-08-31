@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-24673
+DATE OF ISSUE: April 30, 2025
+REQUIRED DELIVERY DATE: May 14, 2025
+REQUISITION ID: REQ-68642
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Vanguard Software Solutions LLC
+Corporate Procurement Division
+Address: 6968 Enterprise Way, Suite 208, Singapore, SG 018981
+Procurement Officer: Dmitri Sterling (dmitri.sterling@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Quantum Dynamics Corp.
+Commercial Sales & Fulfillment
+Address: 214 Technology Parkway, Suite 393, Toronto, ON M5H 2N2
+Vendor Code: VEN-9962
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Vanguard Software Solutions LLC Logistics Facility, 344 Lexington Avenue, Suite 833, London, UK EC1A 1BB
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 17 | Unit Rate: $3,200.00 | Extended: $54,400.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 17 | Unit Rate: $6,800.00 | Extended: $115,600.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 5 | Unit Rate: $14,500.00 | Extended: $72,500.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 19 | Unit Rate: $1,800.00 | Extended: $34,200.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 8 | Unit Rate: $24,000.00 | Extended: $192,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $468,700.00
+ESTIMATED TAX & SURCHARGES: $35,152.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $504,302.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-24673) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri Sterling
+Electronic Signature Verification ID: 0X9C8DF318
+Date Authorized: 2025-04-30

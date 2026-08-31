@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-96084
+DATE OF ISSUE: September 05, 2024
+REQUIRED DELIVERY DATE: September 19, 2024
+REQUISITION ID: REQ-90577
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Paramount Financial Advisors
+Corporate Procurement Division
+Address: 7135 Innovation Boulevard, Suite 211, Chicago, IL 60601
+Procurement Officer: Mateo Johansson (mateo.johansson@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Evergreen Asset Management
+Commercial Sales & Fulfillment
+Address: 9747 Enterprise Way, Suite 510, San Francisco, CA 94105
+Vendor Code: VEN-1606
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Paramount Financial Advisors Logistics Facility, 5390 Lexington Avenue, Suite 801, Sydney, NSW 2000
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 7 | Unit Rate: $14,500.00 | Extended: $101,500.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 14 | Unit Rate: $18,500.00 | Extended: $259,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $360,500.00
+ESTIMATED TAX & SURCHARGES: $27,037.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $387,987.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-96084) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mateo Johansson
+Electronic Signature Verification ID: 0XD0B30303
+Date Authorized: 2024-09-05

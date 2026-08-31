@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-57578
+INVOICE DATE: January 23, 2025
+PAYMENT DUE DATE: March 09, 2025
+PURCHASE ORDER REFERENCE: PO-REF-8786
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Pinnacle Industrial Supplies
+Billing Address: 8863 Silicon Drive, Suite 553, Seattle, WA 98101
+Tax ID / EIN: 59-1131971
+Contact: billing@pinnacleindu.com | Tel: +1-602-555-5186
+
+BILLED TO / CUSTOMER:
+Acrobyte Cloud Systems
+Billing Address: 5029 Market Street, Suite 874, Sydney, NSW 2000
+Shipping Address: 3957 Wall Street, Suite 264, Seattle, WA 98101
+Customer Account ID: CUST-67520
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - AI Model Fine-tuning & Production Deployment | Qty: 1 | Unit Price: $18,500.00 | Line Total: $18,500.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 1 | Unit Price: $7,500.00 | Line Total: $7,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $26,000.00
+ESTIMATED TAX (8.00%): $2,080.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $28,430.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 972147112
+Account Number: ****-****-2999
+Swift Code / BIC: PINNUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

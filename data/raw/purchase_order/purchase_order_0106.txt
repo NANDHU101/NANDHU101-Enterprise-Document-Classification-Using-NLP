@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-87517
+DATE OF ISSUE: October 12, 2024
+REQUIRED DELIVERY DATE: November 11, 2024
+REQUISITION ID: REQ-94712
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Starlight Media Group
+Corporate Procurement Division
+Address: 9131 Wall Street, Suite 299, San Francisco, CA 94105
+Procurement Officer: Lucas Johansson (lucas.johansson@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Vanguard Software Solutions LLC
+Commercial Sales & Fulfillment
+Address: 3454 Lexington Avenue, Suite 328, San Francisco, CA 94105
+Vendor Code: VEN-9819
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Starlight Media Group Logistics Facility, 762 Market Street, Suite 687, Chicago, IL 60601
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 11 | Unit Rate: $14,500.00 | Extended: $159,500.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 7 | Unit Rate: $4,600.00 | Extended: $32,200.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 3 | Unit Rate: $3,200.00 | Extended: $9,600.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 15 | Unit Rate: $1,800.00 | Extended: $27,000.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 14 | Unit Rate: $7,500.00 | Extended: $105,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $333,300.00
+ESTIMATED TAX & SURCHARGES: $24,997.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $358,547.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-87517) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Lucas Johansson
+Electronic Signature Verification ID: 0X98D094A9
+Date Authorized: 2024-10-12

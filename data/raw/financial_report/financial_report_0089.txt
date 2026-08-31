@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Optima Communications Inc.
+REPORTING PERIOD: Q3 Fiscal Year 2024 (Ended January 29, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2024, Optima Communications Inc. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $210.48M, reflecting a 20.8% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $210.48M
+Cost of Goods Sold (COGS) & Hosting:               ($95.68M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $114.80M  (Gross Margin: 54.5%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $21.91M
+  - Sales & Marketing (S&M):                        $17.04M
+  - General & Administrative (G&A):                 $9.74M
+Total Operating Expenses:                          ($48.68M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $66.12M  (EBITDA Margin: 31.4%)
+Provision for Corporate Income Taxes:              ($11.90M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $50.17M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.17
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $81.31M
+  - Accounts Receivable (Net of Allowances):        $71.14M
+  - Short-Term Liquid Marketable Securities:        $50.82M
+Total Current Assets:                               $203.26M
+Property, Plant & Equipment, Goodwill, IP:          $302.08M
+TOTAL CONSOLIDATED ASSETS:                          $505.34M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $79.24M
+  - Long-Term Senior Secured Debt Notes:            $150.75M
+TOTAL LIABILITIES:                                  $229.98M
+TOTAL SHAREHOLDERS' EQUITY:                         $275.36M
+TOTAL LIABILITIES AND EQUITY:                       $505.34M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $58.19M. Free Cash Flow (FCF) reached $42.98M after accounting for capital expenditures of $15.21M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Lucas Dubois (lucas.dubois@corporation.net)
+Date of Filing: 2023-01-29

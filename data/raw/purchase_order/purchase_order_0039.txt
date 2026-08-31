@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-27151
+DATE OF ISSUE: May 11, 2024
+REQUIRED DELIVERY DATE: June 10, 2024
+REQUISITION ID: REQ-40002
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Optima Communications Inc.
+Corporate Procurement Division
+Address: 979 Market Street, Suite 791, London, UK EC1A 1BB
+Procurement Officer: Liam Johansson (liam.johansson@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Apex Global Logistics Inc.
+Commercial Sales & Fulfillment
+Address: 7071 Technology Parkway, Suite 291, Singapore, SG 018981
+Vendor Code: VEN-2940
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Optima Communications Inc. Logistics Facility, 2965 Technology Parkway, Suite 285, Chicago, IL 60601
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 12 | Unit Rate: $18,500.00 | Extended: $222,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 11 | Unit Rate: $3,200.00 | Extended: $35,200.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 3 | Unit Rate: $1,800.00 | Extended: $5,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $262,600.00
+ESTIMATED TAX & SURCHARGES: $19,695.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $282,545.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-27151) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Liam Johansson
+Electronic Signature Verification ID: 0XD314D41C
+Date Authorized: 2024-05-11

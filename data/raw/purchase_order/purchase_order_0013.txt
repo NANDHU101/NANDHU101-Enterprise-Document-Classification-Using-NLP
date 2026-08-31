@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-82868
+DATE OF ISSUE: September 22, 2024
+REQUIRED DELIVERY DATE: October 22, 2024
+REQUISITION ID: REQ-33653
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Summit Biotech Labs
+Corporate Procurement Division
+Address: 7420 Enterprise Way, Suite 696, Singapore, SG 018981
+Procurement Officer: Dmitri Patel (dmitri.patel@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Starlight Media Group
+Commercial Sales & Fulfillment
+Address: 7289 Market Street, Suite 684, Austin, TX 78701
+Vendor Code: VEN-3856
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Summit Biotech Labs Logistics Facility, 7311 Market Street, Suite 156, Austin, TX 78701
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 11 | Unit Rate: $6,800.00 | Extended: $74,800.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 9 | Unit Rate: $4,600.00 | Extended: $41,400.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 2 | Unit Rate: $14,500.00 | Extended: $29,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 20 | Unit Rate: $3,200.00 | Extended: $64,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 12 | Unit Rate: $1,800.00 | Extended: $21,600.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $230,800.00
+ESTIMATED TAX & SURCHARGES: $17,310.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $248,560.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-82868) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri Patel
+Electronic Signature Verification ID: 0X64C39B6D
+Date Authorized: 2024-09-22

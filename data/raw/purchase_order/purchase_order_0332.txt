@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-22414
+DATE OF ISSUE: April 15, 2025
+REQUIRED DELIVERY DATE: May 06, 2025
+REQUISITION ID: REQ-85229
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Synergy Global Trading Ltd.
+Corporate Procurement Division
+Address: 3561 Enterprise Way, Suite 806, Singapore, SG 018981
+Procurement Officer: Sophia Chen (sophia.chen@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Trident Maritime Logistics
+Commercial Sales & Fulfillment
+Address: 9766 Lexington Avenue, Suite 699, Miami, FL 33101
+Vendor Code: VEN-1877
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Synergy Global Trading Ltd. Logistics Facility, 6521 Enterprise Way, Suite 814, Austin, TX 78701
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 5 | Unit Rate: $11,200.00 | Extended: $56,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 15 | Unit Rate: $4,600.00 | Extended: $69,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 11 | Unit Rate: $3,200.00 | Extended: $35,200.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 15 | Unit Rate: $1,800.00 | Extended: $27,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $187,200.00
+ESTIMATED TAX & SURCHARGES: $14,040.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $201,490.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-22414) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Sophia Chen
+Electronic Signature Verification ID: 0X1C1FDC0A
+Date Authorized: 2025-04-15

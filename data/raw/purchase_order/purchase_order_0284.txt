@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-59617
+DATE OF ISSUE: July 26, 2026
+REQUIRED DELIVERY DATE: August 25, 2026
+REQUISITION ID: REQ-42091
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+OmniCorp International
+Corporate Procurement Division
+Address: 7531 Silicon Drive, Suite 891, Boston, MA 02108
+Procurement Officer: Mateo Gupta (mateo.gupta@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Nexus Enterprise Technologies
+Commercial Sales & Fulfillment
+Address: 4124 Enterprise Way, Suite 650, Toronto, ON M5H 2N2
+Vendor Code: VEN-3433
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: OmniCorp International Logistics Facility, 4086 Lexington Avenue, Suite 174, London, UK EC1A 1BB
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 11 | Unit Rate: $4,600.00 | Extended: $50,600.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 6 | Unit Rate: $8,500.00 | Extended: $51,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 11 | Unit Rate: $18,500.00 | Extended: $203,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $305,100.00
+ESTIMATED TAX & SURCHARGES: $22,882.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $328,232.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-59617) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mateo Gupta
+Electronic Signature Verification ID: 0X4509B022
+Date Authorized: 2026-07-26

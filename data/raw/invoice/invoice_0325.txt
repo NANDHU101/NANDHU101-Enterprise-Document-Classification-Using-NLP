@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-54657
+INVOICE DATE: October 29, 2026
+PAYMENT DUE DATE: December 28, 2026
+PURCHASE ORDER REFERENCE: PO-REF-4036
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Frontier Renewable Energies
+Billing Address: 2183 Silicon Drive, Suite 405, Los Angeles, CA 90012
+Tax ID / EIN: 22-2978495
+Contact: billing@frontierrene.com | Tel: +1-710-555-4777
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 943 Enterprise Way, Suite 438, Los Angeles, CA 90012
+Shipping Address: 469 Technology Parkway, Suite 396, Singapore, SG 018981
+Customer Account ID: CUST-42949
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 9 | Unit Price: $14,500.00 | Line Total: $130,500.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 6 | Unit Price: $7,500.00 | Line Total: $45,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 6 | Unit Price: $4,600.00 | Line Total: $27,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $203,100.00
+ESTIMATED TAX (8.00%): $16,248.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $219,348.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 176093527
+Account Number: ****-****-2280
+Swift Code / BIC: FRONUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

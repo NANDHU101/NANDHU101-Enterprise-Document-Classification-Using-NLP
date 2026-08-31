@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: AeroTech Aerospace Industries
+REPORTING PERIOD: Q2 Fiscal Year 2025 (Ended August 27, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q2 FY2025, AeroTech Aerospace Industries demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $258.31M, reflecting a 21.6% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $258.31M
+Cost of Goods Sold (COGS) & Hosting:               ($98.56M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $159.74M  (Gross Margin: 61.8%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $24.18M
+  - Sales & Marketing (S&M):                        $18.81M
+  - General & Administrative (G&A):                 $10.75M
+Total Operating Expenses:                          ($53.74M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $106.01M  (EBITDA Margin: 41.0%)
+Provision for Corporate Income Taxes:              ($19.08M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $77.86M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.85
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $88.51M
+  - Accounts Receivable (Net of Allowances):        $77.45M
+  - Short-Term Liquid Marketable Securities:        $55.32M
+Total Current Assets:                               $221.28M
+Property, Plant & Equipment, Goodwill, IP:          $424.20M
+TOTAL CONSOLIDATED ASSETS:                          $645.47M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $48.45M
+  - Long-Term Senior Secured Debt Notes:            $192.31M
+TOTAL LIABILITIES:                                  $240.76M
+TOTAL SHAREHOLDERS' EQUITY:                         $404.72M
+TOTAL LIABILITIES AND EQUITY:                       $645.47M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $93.29M. Free Cash Flow (FCF) reached $68.90M after accounting for capital expenditures of $24.38M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Liam Rodriguez (liam.rodriguez@solutions.io)
+Date of Filing: 2025-08-27

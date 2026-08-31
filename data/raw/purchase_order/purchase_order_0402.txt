@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-80192
+DATE OF ISSUE: July 17, 2026
+REQUIRED DELIVERY DATE: August 16, 2026
+REQUISITION ID: REQ-49194
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 9296 Silicon Drive, Suite 343, Denver, CO 80202
+Procurement Officer: Olivia Patel (olivia.patel@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+BlueStone Capital Partners
+Commercial Sales & Fulfillment
+Address: 9648 Innovation Boulevard, Suite 494, Austin, TX 78701
+Vendor Code: VEN-3134
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 5766 Enterprise Way, Suite 629, San Francisco, CA 94105
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 7 | Unit Rate: $14,500.00 | Extended: $101,500.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 2 | Unit Rate: $7,500.00 | Extended: $15,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 16 | Unit Rate: $4,600.00 | Extended: $73,600.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 12 | Unit Rate: $8,500.00 | Extended: $102,000.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 16 | Unit Rate: $24,000.00 | Extended: $384,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $676,100.00
+ESTIMATED TAX & SURCHARGES: $50,707.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $727,257.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-80192) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia Patel
+Electronic Signature Verification ID: 0XFCF91C93
+Date Authorized: 2026-07-17

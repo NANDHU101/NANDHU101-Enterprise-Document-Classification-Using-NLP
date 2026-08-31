@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-13480
+DATE OF ISSUE: August 21, 2026
+REQUIRED DELIVERY DATE: October 20, 2026
+REQUISITION ID: REQ-87264
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Evergreen Asset Management
+Corporate Procurement Division
+Address: 9190 Technology Parkway, Suite 666, Atlanta, GA 30303
+Procurement Officer: Alexander Johansson (alexander.johansson@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+BlueStone Capital Partners
+Commercial Sales & Fulfillment
+Address: 3884 Technology Parkway, Suite 823, Chicago, IL 60601
+Vendor Code: VEN-9378
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Evergreen Asset Management Logistics Facility, 7254 Lexington Avenue, Suite 722, Chicago, IL 60601
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 16 | Unit Rate: $8,500.00 | Extended: $136,000.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 20 | Unit Rate: $1,250.00 | Extended: $25,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $161,000.00
+ESTIMATED TAX & SURCHARGES: $12,075.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $173,325.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-13480) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Alexander Johansson
+Electronic Signature Verification ID: 0XF6F15890
+Date Authorized: 2026-08-21

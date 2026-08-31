@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-92358
+DATE OF ISSUE: December 28, 2023
+REQUIRED DELIVERY DATE: January 27, 2024
+REQUISITION ID: REQ-83604
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+BlueStone Capital Partners
+Corporate Procurement Division
+Address: 4069 Enterprise Way, Suite 569, Austin, TX 78701
+Procurement Officer: James Sterling (james.sterling@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Trident Maritime Logistics
+Commercial Sales & Fulfillment
+Address: 1519 Market Street, Suite 840, San Francisco, CA 94105
+Vendor Code: VEN-3879
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: BlueStone Capital Partners Logistics Facility, 3385 Technology Parkway, Suite 852, Miami, FL 33101
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 9 | Unit Rate: $8,500.00 | Extended: $76,500.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 3 | Unit Rate: $1,250.00 | Extended: $3,750.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 10 | Unit Rate: $18,500.00 | Extended: $185,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 15 | Unit Rate: $4,600.00 | Extended: $69,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 15 | Unit Rate: $3,200.00 | Extended: $48,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $382,250.00
+ESTIMATED TAX & SURCHARGES: $28,668.75
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $411,168.75
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-92358) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: James Sterling
+Electronic Signature Verification ID: 0XFCDBE3C7
+Date Authorized: 2023-12-28

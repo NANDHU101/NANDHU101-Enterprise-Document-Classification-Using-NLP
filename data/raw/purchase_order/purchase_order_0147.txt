@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-60394
+DATE OF ISSUE: March 08, 2026
+REQUIRED DELIVERY DATE: March 29, 2026
+REQUISITION ID: REQ-81214
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Apex Global Logistics Inc.
+Corporate Procurement Division
+Address: 1446 Silicon Drive, Suite 660, Singapore, SG 018981
+Procurement Officer: Amina Rodriguez (amina.rodriguez@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Vanguard Software Solutions LLC
+Commercial Sales & Fulfillment
+Address: 7067 Innovation Boulevard, Suite 497, Chicago, IL 60601
+Vendor Code: VEN-5013
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Apex Global Logistics Inc. Logistics Facility, 765 Market Street, Suite 711, New York, NY 10001
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 20 | Unit Rate: $4,600.00 | Extended: $92,000.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 16 | Unit Rate: $7,500.00 | Extended: $120,000.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 3 | Unit Rate: $9,500.00 | Extended: $28,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $240,500.00
+ESTIMATED TAX & SURCHARGES: $18,037.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $258,987.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-60394) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Amina Rodriguez
+Electronic Signature Verification ID: 0XE0E12881
+Date Authorized: 2026-03-08

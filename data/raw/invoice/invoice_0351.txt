@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-10032
+INVOICE DATE: June 09, 2023
+PAYMENT DUE DATE: June 24, 2023
+PURCHASE ORDER REFERENCE: PO-REF-6297
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 5916 Wall Street, Suite 634, Singapore, SG 018981
+Tax ID / EIN: 50-9903425
+Contact: billing@omnicorpinte.com | Tel: +1-280-555-4504
+
+BILLED TO / CUSTOMER:
+Starlight Media Group
+Billing Address: 2821 Lexington Avenue, Suite 384, Singapore, SG 018981
+Shipping Address: 2441 Silicon Drive, Suite 673, Atlanta, GA 30303
+Customer Account ID: CUST-67887
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 8 | Unit Price: $9,500.00 | Line Total: $76,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 6 | Unit Price: $4,600.00 | Line Total: $27,600.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 5 | Unit Price: $1,800.00 | Line Total: $9,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $112,600.00
+ESTIMATED TAX (5.00%): $5,630.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $118,380.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 858324357
+Account Number: ****-****-8773
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

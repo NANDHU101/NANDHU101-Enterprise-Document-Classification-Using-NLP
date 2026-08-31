@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Starlight Media Group
+REPORTING PERIOD: Q2 Fiscal Year 2024 (Ended June 06, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q2 FY2024, Starlight Media Group demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $120.38M, reflecting a 10.6% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $120.38M
+Cost of Goods Sold (COGS) & Hosting:               ($63.86M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $56.52M  (Gross Margin: 47.0%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $13.75M
+  - Sales & Marketing (S&M):                        $10.69M
+  - General & Administrative (G&A):                 $6.11M
+Total Operating Expenses:                          ($30.55M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $25.98M  (EBITDA Margin: 21.6%)
+Provision for Corporate Income Taxes:              ($4.68M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $18.79M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.84
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $94.88M
+  - Accounts Receivable (Net of Allowances):        $83.02M
+  - Short-Term Liquid Marketable Securities:        $59.30M
+Total Current Assets:                               $237.19M
+Property, Plant & Equipment, Goodwill, IP:          $278.09M
+TOTAL CONSOLIDATED ASSETS:                          $515.28M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $57.37M
+  - Long-Term Senior Secured Debt Notes:            $146.89M
+TOTAL LIABILITIES:                                  $204.26M
+TOTAL SHAREHOLDERS' EQUITY:                         $311.02M
+TOTAL LIABILITIES AND EQUITY:                       $515.28M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $22.86M. Free Cash Flow (FCF) reached $16.89M after accounting for capital expenditures of $5.98M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Chen Thornton (chen.thornton@enterprise.com)
+Date of Filing: 2025-06-06

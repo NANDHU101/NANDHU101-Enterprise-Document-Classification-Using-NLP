@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-53846
+DATE OF ISSUE: March 25, 2023
+REQUIRED DELIVERY DATE: May 24, 2023
+REQUISITION ID: REQ-65680
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+BlueStone Capital Partners
+Corporate Procurement Division
+Address: 9801 Enterprise Way, Suite 316, Seattle, WA 98101
+Procurement Officer: Hannah Johansson (hannah.johansson@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Apex Global Logistics Inc.
+Commercial Sales & Fulfillment
+Address: 543 Innovation Boulevard, Suite 760, Denver, CO 80202
+Vendor Code: VEN-8209
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: BlueStone Capital Partners Logistics Facility, 3556 Market Street, Suite 514, Singapore, SG 018981
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 3 | Unit Rate: $14,500.00 | Extended: $43,500.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 12 | Unit Rate: $11,200.00 | Extended: $134,400.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 3 | Unit Rate: $1,800.00 | Extended: $5,400.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 9 | Unit Rate: $7,500.00 | Extended: $67,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $250,800.00
+ESTIMATED TAX & SURCHARGES: $18,810.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $270,410.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-53846) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Hannah Johansson
+Electronic Signature Verification ID: 0X8893AA69
+Date Authorized: 2023-03-25

@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-62803
+INVOICE DATE: July 02, 2026
+PAYMENT DUE DATE: August 31, 2026
+PURCHASE ORDER REFERENCE: PO-REF-7893
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Trident Maritime Logistics
+Billing Address: 4923 Market Street, Suite 612, Toronto, ON M5H 2N2
+Tax ID / EIN: 49-4262346
+Contact: billing@tridentmarit.com | Tel: +1-379-555-4119
+
+BILLED TO / CUSTOMER:
+Quantum Dynamics Corp.
+Billing Address: 1875 Technology Parkway, Suite 899, Singapore, SG 018981
+Shipping Address: 3754 Wall Street, Suite 244, Toronto, ON M5H 2N2
+Customer Account ID: CUST-66344
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 2 | Unit Price: $9,500.00 | Line Total: $19,000.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 9 | Unit Price: $18,500.00 | Line Total: $166,500.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 5 | Unit Price: $7,500.00 | Line Total: $37,500.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 3 | Unit Price: $4,600.00 | Line Total: $13,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $236,800.00
+ESTIMATED TAX (8.25%): $19,536.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $256,836.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 707029070
+Account Number: ****-****-2686
+Swift Code / BIC: TRIDUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

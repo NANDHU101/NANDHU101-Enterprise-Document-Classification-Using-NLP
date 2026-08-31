@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Horizon Health Systems
+REPORTING PERIOD: Q4 Fiscal Year 2024 (Ended August 21, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2024, Horizon Health Systems demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $187.71M, reflecting a 19.5% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $187.71M
+Cost of Goods Sold (COGS) & Hosting:               ($79.56M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $108.15M  (Gross Margin: 57.6%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $25.25M
+  - Sales & Marketing (S&M):                        $19.64M
+  - General & Administrative (G&A):                 $11.22M
+Total Operating Expenses:                          ($56.12M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $52.03M  (EBITDA Margin: 27.7%)
+Provision for Corporate Income Taxes:              ($9.37M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $39.15M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.21
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $117.70M
+  - Accounts Receivable (Net of Allowances):        $102.99M
+  - Short-Term Liquid Marketable Securities:        $73.56M
+Total Current Assets:                               $294.26M
+Property, Plant & Equipment, Goodwill, IP:          $519.05M
+TOTAL CONSOLIDATED ASSETS:                          $813.31M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $103.85M
+  - Long-Term Senior Secured Debt Notes:            $270.50M
+TOTAL LIABILITIES:                                  $374.35M
+TOTAL SHAREHOLDERS' EQUITY:                         $438.96M
+TOTAL LIABILITIES AND EQUITY:                       $813.31M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $45.79M. Free Cash Flow (FCF) reached $33.82M after accounting for capital expenditures of $11.97M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Rachel Kim (rachel.kim@solutions.io)
+Date of Filing: 2026-08-21

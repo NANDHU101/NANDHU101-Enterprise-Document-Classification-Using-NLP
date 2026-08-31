@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-27864
+DATE OF ISSUE: February 03, 2023
+REQUIRED DELIVERY DATE: February 24, 2023
+REQUISITION ID: REQ-18876
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Optima Communications Inc.
+Corporate Procurement Division
+Address: 2112 Lexington Avenue, Suite 538, Sydney, NSW 2000
+Procurement Officer: Olivia Johansson (olivia.johansson@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Pinnacle Industrial Supplies
+Commercial Sales & Fulfillment
+Address: 7575 Wall Street, Suite 110, Sydney, NSW 2000
+Vendor Code: VEN-8168
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Optima Communications Inc. Logistics Facility, 7093 Technology Parkway, Suite 589, Toronto, ON M5H 2N2
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 2 | Unit Rate: $14,500.00 | Extended: $29,000.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 9 | Unit Rate: $1,250.00 | Extended: $11,250.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 8 | Unit Rate: $6,800.00 | Extended: $54,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $94,650.00
+ESTIMATED TAX & SURCHARGES: $7,098.75
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $102,198.75
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-27864) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia Johansson
+Electronic Signature Verification ID: 0XAC137F71
+Date Authorized: 2023-02-03

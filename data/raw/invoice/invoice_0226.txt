@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-62645
+INVOICE DATE: June 07, 2025
+PAYMENT DUE DATE: June 22, 2025
+PURCHASE ORDER REFERENCE: PO-REF-3692
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Nexus Enterprise Technologies
+Billing Address: 9019 Enterprise Way, Suite 733, Toronto, ON M5H 2N2
+Tax ID / EIN: 93-8417942
+Contact: billing@nexusenterpr.com | Tel: +1-914-555-6656
+
+BILLED TO / CUSTOMER:
+Frontier Renewable Energies
+Billing Address: 6727 Silicon Drive, Suite 408, Seattle, WA 98101
+Shipping Address: 1480 Market Street, Suite 442, Los Angeles, CA 90012
+Customer Account ID: CUST-61117
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 7 | Unit Price: $1,250.00 | Line Total: $8,750.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 7 | Unit Price: $18,500.00 | Line Total: $129,500.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 9 | Unit Price: $3,200.00 | Line Total: $28,800.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 5 | Unit Price: $6,800.00 | Line Total: $34,000.00
+  - Annual ERP Software Subscription & Support | Qty: 6 | Unit Price: $24,000.00 | Line Total: $144,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $345,050.00
+ESTIMATED TAX (8.25%): $28,466.62
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $373,516.62
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 579091840
+Account Number: ****-****-4360
+Swift Code / BIC: NEXUUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

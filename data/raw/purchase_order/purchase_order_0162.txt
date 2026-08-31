@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-85768
+DATE OF ISSUE: January 16, 2025
+REQUIRED DELIVERY DATE: February 06, 2025
+REQUISITION ID: REQ-38519
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Atlas Manufacturing Co.
+Corporate Procurement Division
+Address: 3337 Wall Street, Suite 764, New York, NY 10001
+Procurement Officer: Marcus Novak (marcus.novak@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+BlueStone Capital Partners
+Commercial Sales & Fulfillment
+Address: 8663 Silicon Drive, Suite 900, Chicago, IL 60601
+Vendor Code: VEN-3564
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Atlas Manufacturing Co. Logistics Facility, 4721 Silicon Drive, Suite 819, Seattle, WA 98101
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 6 | Unit Rate: $1,800.00 | Extended: $10,800.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 14 | Unit Rate: $24,000.00 | Extended: $336,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $346,800.00
+ESTIMATED TAX & SURCHARGES: $26,010.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $373,060.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-85768) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Marcus Novak
+Electronic Signature Verification ID: 0XCF80B3F8
+Date Authorized: 2025-01-16

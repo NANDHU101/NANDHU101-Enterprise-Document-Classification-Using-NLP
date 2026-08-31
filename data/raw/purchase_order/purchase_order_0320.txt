@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-92406
+DATE OF ISSUE: June 13, 2024
+REQUIRED DELIVERY DATE: July 04, 2024
+REQUISITION ID: REQ-98893
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 1856 Wall Street, Suite 517, New York, NY 10001
+Procurement Officer: Marcus Kim (marcus.kim@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Apex Global Logistics Inc.
+Commercial Sales & Fulfillment
+Address: 2509 Lexington Avenue, Suite 217, Miami, FL 33101
+Vendor Code: VEN-8662
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 2172 Innovation Boulevard, Suite 447, Sydney, NSW 2000
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 9 | Unit Rate: $14,500.00 | Extended: $130,500.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 4 | Unit Rate: $1,800.00 | Extended: $7,200.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 3 | Unit Rate: $7,500.00 | Extended: $22,500.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 7 | Unit Rate: $11,200.00 | Extended: $78,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $238,600.00
+ESTIMATED TAX & SURCHARGES: $17,895.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $257,295.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-92406) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Marcus Kim
+Electronic Signature Verification ID: 0XDF13EE0C
+Date Authorized: 2024-06-13

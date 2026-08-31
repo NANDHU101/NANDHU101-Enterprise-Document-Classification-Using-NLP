@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-74937
+DATE OF ISSUE: July 12, 2025
+REQUIRED DELIVERY DATE: August 02, 2025
+REQUISITION ID: REQ-36233
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+AeroTech Aerospace Industries
+Corporate Procurement Division
+Address: 9981 Enterprise Way, Suite 294, London, UK EC1A 1BB
+Procurement Officer: James Washington (james.washington@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Evergreen Asset Management
+Commercial Sales & Fulfillment
+Address: 9922 Market Street, Suite 229, Austin, TX 78701
+Vendor Code: VEN-7593
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: AeroTech Aerospace Industries Logistics Facility, 261 Market Street, Suite 168, New York, NY 10001
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 7 | Unit Rate: $8,500.00 | Extended: $59,500.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 3 | Unit Rate: $14,500.00 | Extended: $43,500.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 18 | Unit Rate: $24,000.00 | Extended: $432,000.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 10 | Unit Rate: $9,500.00 | Extended: $95,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $630,000.00
+ESTIMATED TAX & SURCHARGES: $47,250.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $678,050.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-74937) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: James Washington
+Electronic Signature Verification ID: 0X5A22C21E
+Date Authorized: 2025-07-12

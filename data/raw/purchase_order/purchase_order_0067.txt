@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-50853
+DATE OF ISSUE: December 10, 2023
+REQUIRED DELIVERY DATE: February 08, 2024
+REQUISITION ID: REQ-88097
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 2165 Market Street, Suite 555, Sydney, NSW 2000
+Procurement Officer: Elena Nakamura (elena.nakamura@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Optima Communications Inc.
+Commercial Sales & Fulfillment
+Address: 1976 Market Street, Suite 452, Toronto, ON M5H 2N2
+Vendor Code: VEN-3655
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 3797 Lexington Avenue, Suite 663, Toronto, ON M5H 2N2
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 13 | Unit Rate: $18,500.00 | Extended: $240,500.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 13 | Unit Rate: $3,200.00 | Extended: $41,600.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 18 | Unit Rate: $1,250.00 | Extended: $22,500.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 7 | Unit Rate: $6,800.00 | Extended: $47,600.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 4 | Unit Rate: $4,600.00 | Extended: $18,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $370,600.00
+ESTIMATED TAX & SURCHARGES: $27,795.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $398,845.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-50853) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Elena Nakamura
+Electronic Signature Verification ID: 0X1191073F
+Date Authorized: 2023-12-10

@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-31823
+DATE OF ISSUE: February 13, 2024
+REQUIRED DELIVERY DATE: April 13, 2024
+REQUISITION ID: REQ-62862
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Apex Global Logistics Inc.
+Corporate Procurement Division
+Address: 7529 Technology Parkway, Suite 213, Miami, FL 33101
+Procurement Officer: David Sterling (david.sterling@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Starlight Media Group
+Commercial Sales & Fulfillment
+Address: 179 Market Street, Suite 633, Los Angeles, CA 90012
+Vendor Code: VEN-2474
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Apex Global Logistics Inc. Logistics Facility, 2087 Wall Street, Suite 515, San Francisco, CA 94105
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 3 | Unit Rate: $1,250.00 | Extended: $3,750.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 2 | Unit Rate: $14,500.00 | Extended: $29,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 2 | Unit Rate: $18,500.00 | Extended: $37,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 19 | Unit Rate: $6,800.00 | Extended: $129,200.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $198,950.00
+ESTIMATED TAX & SURCHARGES: $14,921.25
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $214,671.25
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-31823) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: David Sterling
+Electronic Signature Verification ID: 0XDC5EC79B
+Date Authorized: 2024-02-13

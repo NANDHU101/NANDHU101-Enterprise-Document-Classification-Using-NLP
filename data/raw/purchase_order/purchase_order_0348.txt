@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-56835
+DATE OF ISSUE: August 02, 2025
+REQUIRED DELIVERY DATE: October 01, 2025
+REQUISITION ID: REQ-44729
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Trident Maritime Logistics
+Corporate Procurement Division
+Address: 8223 Silicon Drive, Suite 483, Singapore, SG 018981
+Procurement Officer: Dmitri Chen (dmitri.chen@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Acrobyte Cloud Systems
+Commercial Sales & Fulfillment
+Address: 4566 Lexington Avenue, Suite 765, Chicago, IL 60601
+Vendor Code: VEN-4922
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Trident Maritime Logistics Logistics Facility, 4773 Silicon Drive, Suite 829, Los Angeles, CA 90012
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 16 | Unit Rate: $1,800.00 | Extended: $28,800.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 19 | Unit Rate: $14,500.00 | Extended: $275,500.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 12 | Unit Rate: $6,800.00 | Extended: $81,600.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $385,900.00
+ESTIMATED TAX & SURCHARGES: $28,942.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $415,642.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-56835) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri Chen
+Electronic Signature Verification ID: 0X6593862C
+Date Authorized: 2025-08-02

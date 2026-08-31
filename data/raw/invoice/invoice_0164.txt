@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-33020
+INVOICE DATE: November 07, 2024
+PAYMENT DUE DATE: December 22, 2024
+PURCHASE ORDER REFERENCE: PO-REF-4178
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Evergreen Asset Management
+Billing Address: 5893 Market Street, Suite 387, Austin, TX 78701
+Tax ID / EIN: 13-6690033
+Contact: billing@evergreenass.com | Tel: +1-584-555-9753
+
+BILLED TO / CUSTOMER:
+Optima Communications Inc.
+Billing Address: 2819 Enterprise Way, Suite 498, Miami, FL 33101
+Shipping Address: 3170 Enterprise Way, Suite 869, San Francisco, CA 94105
+Customer Account ID: CUST-50407
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 8 | Unit Price: $4,600.00 | Line Total: $36,800.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 9 | Unit Price: $1,250.00 | Line Total: $11,250.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 6 | Unit Price: $3,200.00 | Line Total: $19,200.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 8 | Unit Price: $6,800.00 | Line Total: $54,400.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 7 | Unit Price: $7,500.00 | Line Total: $52,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $174,150.00
+ESTIMATED TAX (5.00%): $8,707.50
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $183,207.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 719975993
+Account Number: ****-****-6434
+Swift Code / BIC: EVERUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

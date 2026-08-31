@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-27168
+DATE OF ISSUE: September 19, 2026
+REQUIRED DELIVERY DATE: October 19, 2026
+REQUISITION ID: REQ-48718
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Frontier Renewable Energies
+Corporate Procurement Division
+Address: 4947 Wall Street, Suite 161, Austin, TX 78701
+Procurement Officer: David Vance (david.vance@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Horizon Health Systems
+Commercial Sales & Fulfillment
+Address: 3450 Market Street, Suite 780, Toronto, ON M5H 2N2
+Vendor Code: VEN-3220
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Frontier Renewable Energies Logistics Facility, 7859 Lexington Avenue, Suite 883, Atlanta, GA 30303
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 5 | Unit Rate: $8,500.00 | Extended: $42,500.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 4 | Unit Rate: $1,800.00 | Extended: $7,200.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 7 | Unit Rate: $11,200.00 | Extended: $78,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $128,100.00
+ESTIMATED TAX & SURCHARGES: $9,607.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $137,957.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-27168) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: David Vance
+Electronic Signature Verification ID: 0XAF7A61FA
+Date Authorized: 2026-09-19

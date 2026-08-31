@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-34937
+DATE OF ISSUE: July 02, 2025
+REQUIRED DELIVERY DATE: August 31, 2025
+REQUISITION ID: REQ-20553
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+OmniCorp International
+Corporate Procurement Division
+Address: 5148 Enterprise Way, Suite 459, Denver, CO 80202
+Procurement Officer: Liam Sterling (liam.sterling@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Optima Communications Inc.
+Commercial Sales & Fulfillment
+Address: 3372 Wall Street, Suite 177, San Francisco, CA 94105
+Vendor Code: VEN-6195
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: OmniCorp International Logistics Facility, 7819 Silicon Drive, Suite 767, Seattle, WA 98101
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 11 | Unit Rate: $1,800.00 | Extended: $19,800.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 2 | Unit Rate: $4,600.00 | Extended: $9,200.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 10 | Unit Rate: $6,800.00 | Extended: $68,000.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 6 | Unit Rate: $9,500.00 | Extended: $57,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 2 | Unit Rate: $18,500.00 | Extended: $37,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $191,000.00
+ESTIMATED TAX & SURCHARGES: $14,325.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $205,775.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-34937) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Liam Sterling
+Electronic Signature Verification ID: 0XD6E6921D
+Date Authorized: 2025-07-02

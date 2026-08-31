@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Horizon Health Systems
+REPORTING PERIOD: Q2 Fiscal Year 2023 (Ended September 10, 2024)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q2 FY2023, Horizon Health Systems demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $326.68M, reflecting a 14.7% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $326.68M
+Cost of Goods Sold (COGS) & Hosting:               ($135.59M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $191.10M  (Gross Margin: 58.5%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $48.05M
+  - Sales & Marketing (S&M):                        $37.37M
+  - General & Administrative (G&A):                 $21.36M
+Total Operating Expenses:                          ($106.78M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $84.31M  (EBITDA Margin: 25.8%)
+Provision for Corporate Income Taxes:              ($15.18M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $60.39M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.43
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $97.85M
+  - Accounts Receivable (Net of Allowances):        $85.62M
+  - Short-Term Liquid Marketable Securities:        $61.16M
+Total Current Assets:                               $244.63M
+Property, Plant & Equipment, Goodwill, IP:          $303.73M
+TOTAL CONSOLIDATED ASSETS:                          $548.36M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $89.35M
+  - Long-Term Senior Secured Debt Notes:            $259.33M
+TOTAL LIABILITIES:                                  $348.68M
+TOTAL SHAREHOLDERS' EQUITY:                         $199.69M
+TOTAL LIABILITIES AND EQUITY:                       $548.36M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $74.20M. Free Cash Flow (FCF) reached $54.80M after accounting for capital expenditures of $19.39M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Elena Al-Mansoor (elena.al-mansoor@solutions.io)
+Date of Filing: 2024-09-10

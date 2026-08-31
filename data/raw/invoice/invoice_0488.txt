@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-41732
+INVOICE DATE: February 09, 2026
+PAYMENT DUE DATE: February 24, 2026
+PURCHASE ORDER REFERENCE: PO-REF-5980
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Acrobyte Cloud Systems
+Billing Address: 7497 Lexington Avenue, Suite 118, London, UK EC1A 1BB
+Tax ID / EIN: 87-1796771
+Contact: billing@acrobyteclou.com | Tel: +1-719-555-7033
+
+BILLED TO / CUSTOMER:
+Vanguard Software Solutions LLC
+Billing Address: 9348 Enterprise Way, Suite 166, London, UK EC1A 1BB
+Shipping Address: 4840 Wall Street, Suite 286, Miami, FL 33101
+Customer Account ID: CUST-12067
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 9 | Unit Price: $14,500.00 | Line Total: $130,500.00
+  - Data Warehouse ETL Migration Consulting | Qty: 9 | Unit Price: $11,200.00 | Line Total: $100,800.00
+  - Annual ERP Software Subscription & Support | Qty: 3 | Unit Price: $24,000.00 | Line Total: $72,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 7 | Unit Price: $6,800.00 | Line Total: $47,600.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 1 | Unit Price: $4,600.00 | Line Total: $4,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $355,500.00
+ESTIMATED TAX (8.00%): $28,440.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $384,090.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 210031414
+Account Number: ****-****-7071
+Swift Code / BIC: ACROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

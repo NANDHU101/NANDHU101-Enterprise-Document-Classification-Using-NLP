@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-38014
+INVOICE DATE: November 13, 2025
+PAYMENT DUE DATE: December 28, 2025
+PURCHASE ORDER REFERENCE: PO-REF-2520
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 5907 Market Street, Suite 874, New York, NY 10001
+Tax ID / EIN: 93-3092954
+Contact: billing@omnicorpinte.com | Tel: +1-659-555-5881
+
+BILLED TO / CUSTOMER:
+Summit Biotech Labs
+Billing Address: 9478 Lexington Avenue, Suite 564, New York, NY 10001
+Shipping Address: 5653 Technology Parkway, Suite 863, Toronto, ON M5H 2N2
+Customer Account ID: CUST-86230
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - AI Model Fine-tuning & Production Deployment | Qty: 9 | Unit Price: $18,500.00 | Line Total: $166,500.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 10 | Unit Price: $3,200.00 | Line Total: $32,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 5 | Unit Price: $1,250.00 | Line Total: $6,250.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 4 | Unit Price: $7,500.00 | Line Total: $30,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $234,750.00
+ESTIMATED TAX (8.25%): $19,366.88
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $254,616.88
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 378911373
+Account Number: ****-****-9314
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-18199
+DATE OF ISSUE: November 23, 2026
+REQUIRED DELIVERY DATE: December 23, 2026
+REQUISITION ID: REQ-61096
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 512 Enterprise Way, Suite 450, Austin, TX 78701
+Procurement Officer: Mateo Sterling (mateo.sterling@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Atlas Manufacturing Co.
+Commercial Sales & Fulfillment
+Address: 3073 Lexington Avenue, Suite 342, Atlanta, GA 30303
+Vendor Code: VEN-8714
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 9787 Wall Street, Suite 897, London, UK EC1A 1BB
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 16 | Unit Rate: $18,500.00 | Extended: $296,000.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 9 | Unit Rate: $1,250.00 | Extended: $11,250.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $307,250.00
+ESTIMATED TAX & SURCHARGES: $23,043.75
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $330,743.75
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-18199) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mateo Sterling
+Electronic Signature Verification ID: 0XDCC782FE
+Date Authorized: 2026-11-23

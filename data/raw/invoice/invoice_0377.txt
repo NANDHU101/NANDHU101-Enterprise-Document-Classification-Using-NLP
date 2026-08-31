@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-77694
+INVOICE DATE: August 31, 2026
+PAYMENT DUE DATE: October 30, 2026
+PURCHASE ORDER REFERENCE: PO-REF-8762
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Horizon Health Systems
+Billing Address: 6934 Market Street, Suite 513, Toronto, ON M5H 2N2
+Tax ID / EIN: 17-7858320
+Contact: billing@horizonhealt.com | Tel: +1-562-555-3292
+
+BILLED TO / CUSTOMER:
+Starlight Media Group
+Billing Address: 7585 Silicon Drive, Suite 119, Chicago, IL 60601
+Shipping Address: 3413 Technology Parkway, Suite 833, Dallas, TX 75201
+Customer Account ID: CUST-43545
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 6 | Unit Price: $14,500.00 | Line Total: $87,000.00
+  - Annual ERP Software Subscription & Support | Qty: 3 | Unit Price: $24,000.00 | Line Total: $72,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 5 | Unit Price: $4,600.00 | Line Total: $23,000.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 6 | Unit Price: $18,500.00 | Line Total: $111,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $293,000.00
+ESTIMATED TAX (8.25%): $24,172.50
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $317,522.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 704824173
+Account Number: ****-****-7447
+Swift Code / BIC: HORIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

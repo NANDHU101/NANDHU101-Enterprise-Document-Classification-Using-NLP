@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-67372
+DATE OF ISSUE: May 17, 2025
+REQUIRED DELIVERY DATE: June 07, 2025
+REQUISITION ID: REQ-62901
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Vanguard Software Solutions LLC
+Corporate Procurement Division
+Address: 2070 Wall Street, Suite 127, Chicago, IL 60601
+Procurement Officer: Dmitri Sinclair (dmitri.sinclair@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+BlueStone Capital Partners
+Commercial Sales & Fulfillment
+Address: 2790 Technology Parkway, Suite 895, Seattle, WA 98101
+Vendor Code: VEN-6741
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Vanguard Software Solutions LLC Logistics Facility, 1126 Innovation Boulevard, Suite 504, Chicago, IL 60601
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 16 | Unit Rate: $8,500.00 | Extended: $136,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 4 | Unit Rate: $4,600.00 | Extended: $18,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $154,400.00
+ESTIMATED TAX & SURCHARGES: $11,580.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $166,430.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-67372) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri Sinclair
+Electronic Signature Verification ID: 0XF8706FF9
+Date Authorized: 2025-05-17

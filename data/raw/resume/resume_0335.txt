@@ -1,0 +1,43 @@
+CURRICULUM VITAE / RESUME
+================================================================================
+HANNAH O'CONNOR
+Chicago, IL | Phone: +1 (854) 293-9958 | Email: hannah.o'connor@solutions.io
+LinkedIn: linkedin.com/in/hannah-o'connor-921 | GitHub: github.com/hannaho'connor | Portfolio: hannaho'connordev.io
+
+PROFESSIONAL SUMMARY:
+Results-driven Principal Full Stack Cloud Developer with over 11 years of experience architecting large-scale distributed systems, machine learning pipelines, and cloud-native infrastructure. Proven track record of optimizing system throughput, reducing latency, and delivering multi-million-dollar software initiatives.
+
+CORE TECHNICAL COMPETENCIES:
+* Languages & Frameworks: Microservices, TensorFlow, CI/CD, GCP, Scikit-Learn, Python, Git, Financial Modeling, P&L Management, KPI Tracking
+* Tools & Infrastructure: Docker, Kubernetes, Terraform, Helm, Prometheus, Grafana, PostgreSQL, Redis, Apache Kafka
+* Methodologies: Agile/Scrum, Test-Driven Development (TDD), CI/CD, MLOps, Zero-Trust Architecture
+
+PROFESSIONAL WORK EXPERIENCE:
+
+Starlight Media Group — Chicago, IL
+Position: Lead / Staff Principal Full Stack Cloud Developer (2021 – Present)
+- Architected enterprise-grade microservices handling 24M daily requests with 99.99% uptime.
+- Spearheaded the design and deployment of automated end-to-end NLP and data processing pipelines, reducing operational latency by 30%.
+- Mentored a cross-functional engineering team of 10 developers and championed best practices in code quality and automated testing.
+- Partnered with executive leadership to define technical roadmaps, quarterly OKRs, and system scalability goals.
+
+Paramount Financial Advisors — Remote / Hybrid
+Position: Senior Software / Data Engineer (2020 – 2021)
+- Built high-throughput ETL data streaming pipelines utilizing Apache Spark, Kafka, and Python to ingest 5TB+ daily telemetry.
+- Implemented automated monitoring, alerting, and automated rollback strategies using Prometheus and Kubernetes.
+- Improved database indexing and caching layers, cutting average API response times from 450ms to 65ms.
+
+OmniCorp International — Chicago, IL
+Position: Software Engineer (2018 – 2020)
+- Developed customer-facing REST APIs and reactive web interfaces using modern frameworks.
+- Authored comprehensive unit and integration test suites, increasing code coverage from 62% to 94%.
+
+EDUCATION:
+- Bachelor of Engineering in Information Technology | University of Cambridge (Class of 2018)
+- Juris Doctor (JD) in Corporate Law & Intellectual Property | University of California, Berkeley (Class of 2016)
+
+CERTIFICATIONS & HONORS:
+- AWS Certified Solutions Architect – Professional (SAP-C02)
+- Certified Kubernetes Administrator (CKA) - Cloud Native Computing Foundation
+- First Place Winner: Enterprise Hackathon 2024
+- Published Co-author: "Scalable Text Classification for Enterprise Document Pipelines"

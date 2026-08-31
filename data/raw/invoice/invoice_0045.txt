@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-77621
+INVOICE DATE: August 06, 2024
+PAYMENT DUE DATE: August 21, 2024
+PURCHASE ORDER REFERENCE: PO-REF-3042
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+AeroTech Aerospace Industries
+Billing Address: 8324 Wall Street, Suite 495, Seattle, WA 98101
+Tax ID / EIN: 20-7289990
+Contact: billing@aerotechaero.com | Tel: +1-429-555-1461
+
+BILLED TO / CUSTOMER:
+Frontier Renewable Energies
+Billing Address: 5321 Market Street, Suite 831, Singapore, SG 018981
+Shipping Address: 5593 Silicon Drive, Suite 240, Austin, TX 78701
+Customer Account ID: CUST-15020
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 3 | Unit Price: $24,000.00 | Line Total: $72,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 7 | Unit Price: $4,600.00 | Line Total: $32,200.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 2 | Unit Price: $9,500.00 | Line Total: $19,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $123,200.00
+ESTIMATED TAX (8.00%): $9,856.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $133,556.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 157184151
+Account Number: ****-****-7495
+Swift Code / BIC: AEROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

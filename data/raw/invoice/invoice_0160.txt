@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-82134
+INVOICE DATE: March 31, 2023
+PAYMENT DUE DATE: April 30, 2023
+PURCHASE ORDER REFERENCE: PO-REF-7235
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Paramount Financial Advisors
+Billing Address: 3423 Market Street, Suite 883, Miami, FL 33101
+Tax ID / EIN: 42-1204812
+Contact: billing@paramountfin.com | Tel: +1-669-555-9153
+
+BILLED TO / CUSTOMER:
+Horizon Health Systems
+Billing Address: 8269 Enterprise Way, Suite 105, Toronto, ON M5H 2N2
+Shipping Address: 8184 Technology Parkway, Suite 702, Seattle, WA 98101
+Customer Account ID: CUST-96438
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 3 | Unit Price: $7,500.00 | Line Total: $22,500.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 3 | Unit Price: $18,500.00 | Line Total: $55,500.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 1 | Unit Price: $3,200.00 | Line Total: $3,200.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 7 | Unit Price: $6,800.00 | Line Total: $47,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $128,800.00
+ESTIMATED TAX (8.25%): $10,626.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $139,776.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 226222619
+Account Number: ****-****-3155
+Swift Code / BIC: PARAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

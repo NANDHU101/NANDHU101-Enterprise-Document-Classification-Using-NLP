@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-82365
+INVOICE DATE: January 02, 2024
+PAYMENT DUE DATE: February 16, 2024
+PURCHASE ORDER REFERENCE: PO-REF-8904
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Evergreen Asset Management
+Billing Address: 186 Silicon Drive, Suite 248, San Francisco, CA 94105
+Tax ID / EIN: 70-8304421
+Contact: billing@evergreenass.com | Tel: +1-290-555-2049
+
+BILLED TO / CUSTOMER:
+Starlight Media Group
+Billing Address: 4410 Technology Parkway, Suite 181, Boston, MA 02108
+Shipping Address: 718 Lexington Avenue, Suite 510, Atlanta, GA 30303
+Customer Account ID: CUST-90473
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 3 | Unit Price: $24,000.00 | Line Total: $72,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 2 | Unit Price: $6,800.00 | Line Total: $13,600.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 4 | Unit Price: $7,500.00 | Line Total: $30,000.00
+  - Data Warehouse ETL Migration Consulting | Qty: 8 | Unit Price: $11,200.00 | Line Total: $89,600.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 3 | Unit Price: $1,800.00 | Line Total: $5,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $210,600.00
+ESTIMATED TAX (5.00%): $10,530.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $221,280.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 272591127
+Account Number: ****-****-7375
+Swift Code / BIC: EVERUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

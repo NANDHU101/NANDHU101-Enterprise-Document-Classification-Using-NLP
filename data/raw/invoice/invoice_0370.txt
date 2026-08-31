@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-14236
+INVOICE DATE: November 30, 2025
+PAYMENT DUE DATE: January 29, 2026
+PURCHASE ORDER REFERENCE: PO-REF-7657
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Trident Maritime Logistics
+Billing Address: 7309 Innovation Boulevard, Suite 227, Toronto, ON M5H 2N2
+Tax ID / EIN: 23-3449200
+Contact: billing@tridentmarit.com | Tel: +1-468-555-2831
+
+BILLED TO / CUSTOMER:
+Nexus Enterprise Technologies
+Billing Address: 2868 Wall Street, Suite 772, Atlanta, GA 30303
+Shipping Address: 5667 Technology Parkway, Suite 348, Sydney, NSW 2000
+Customer Account ID: CUST-73254
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 10 | Unit Price: $8,500.00 | Line Total: $85,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 9 | Unit Price: $1,800.00 | Line Total: $16,200.00
+  - Annual ERP Software Subscription & Support | Qty: 1 | Unit Price: $24,000.00 | Line Total: $24,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 8 | Unit Price: $9,500.00 | Line Total: $76,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 8 | Unit Price: $6,800.00 | Line Total: $54,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $255,600.00
+ESTIMATED TAX (5.00%): $12,780.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $268,730.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 528884094
+Account Number: ****-****-9381
+Swift Code / BIC: TRIDUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

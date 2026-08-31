@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-39504
+INVOICE DATE: October 10, 2025
+PAYMENT DUE DATE: December 09, 2025
+PURCHASE ORDER REFERENCE: PO-REF-7618
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Synergy Global Trading Ltd.
+Billing Address: 3194 Lexington Avenue, Suite 733, New York, NY 10001
+Tax ID / EIN: 38-3324853
+Contact: billing@synergygloba.com | Tel: +1-824-555-9247
+
+BILLED TO / CUSTOMER:
+Summit Biotech Labs
+Billing Address: 1419 Enterprise Way, Suite 849, Miami, FL 33101
+Shipping Address: 6797 Market Street, Suite 724, Boston, MA 02108
+Customer Account ID: CUST-42760
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 5 | Unit Price: $4,600.00 | Line Total: $23,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 1 | Unit Price: $3,200.00 | Line Total: $3,200.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 9 | Unit Price: $18,500.00 | Line Total: $166,500.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 6 | Unit Price: $1,800.00 | Line Total: $10,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $203,500.00
+ESTIMATED TAX (10.00%): $20,350.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $224,000.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 549113543
+Account Number: ****-****-7722
+Swift Code / BIC: SYNEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

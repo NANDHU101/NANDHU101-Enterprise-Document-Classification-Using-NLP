@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-47167
+INVOICE DATE: July 14, 2025
+PAYMENT DUE DATE: September 12, 2025
+PURCHASE ORDER REFERENCE: PO-REF-6681
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Summit Biotech Labs
+Billing Address: 3311 Enterprise Way, Suite 772, Toronto, ON M5H 2N2
+Tax ID / EIN: 33-1439863
+Contact: billing@summitbiotec.com | Tel: +1-830-555-8405
+
+BILLED TO / CUSTOMER:
+Nexus Enterprise Technologies
+Billing Address: 4603 Innovation Boulevard, Suite 179, Toronto, ON M5H 2N2
+Shipping Address: 1140 Lexington Avenue, Suite 779, Dallas, TX 75201
+Customer Account ID: CUST-70477
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 8 | Unit Price: $6,800.00 | Line Total: $54,400.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 2 | Unit Price: $18,500.00 | Line Total: $37,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $91,400.00
+ESTIMATED TAX (8.25%): $7,540.50
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $99,090.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 519292087
+Account Number: ****-****-8825
+Swift Code / BIC: SUMMUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

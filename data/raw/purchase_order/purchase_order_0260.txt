@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-35757
+DATE OF ISSUE: July 04, 2026
+REQUIRED DELIVERY DATE: July 25, 2026
+REQUISITION ID: REQ-48801
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Horizon Health Systems
+Corporate Procurement Division
+Address: 9365 Innovation Boulevard, Suite 754, Miami, FL 33101
+Procurement Officer: Olivia O'Connor (olivia.o'connor@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+AeroTech Aerospace Industries
+Commercial Sales & Fulfillment
+Address: 3972 Enterprise Way, Suite 870, Miami, FL 33101
+Vendor Code: VEN-9951
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Horizon Health Systems Logistics Facility, 1364 Innovation Boulevard, Suite 462, San Francisco, CA 94105
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 15 | Unit Rate: $1,800.00 | Extended: $27,000.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 9 | Unit Rate: $9,500.00 | Extended: $85,500.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 20 | Unit Rate: $11,200.00 | Extended: $224,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 2 | Unit Rate: $18,500.00 | Extended: $37,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $373,500.00
+ESTIMATED TAX & SURCHARGES: $28,012.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $401,962.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-35757) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia O'Connor
+Electronic Signature Verification ID: 0XEC461101
+Date Authorized: 2026-07-04

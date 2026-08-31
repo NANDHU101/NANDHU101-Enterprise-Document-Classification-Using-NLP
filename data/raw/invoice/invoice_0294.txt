@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-68652
+INVOICE DATE: November 25, 2024
+PAYMENT DUE DATE: January 09, 2025
+PURCHASE ORDER REFERENCE: PO-REF-3149
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Paramount Financial Advisors
+Billing Address: 9064 Silicon Drive, Suite 900, Toronto, ON M5H 2N2
+Tax ID / EIN: 21-9370358
+Contact: billing@paramountfin.com | Tel: +1-296-555-8451
+
+BILLED TO / CUSTOMER:
+Summit Biotech Labs
+Billing Address: 5239 Technology Parkway, Suite 402, Sydney, NSW 2000
+Shipping Address: 2745 Market Street, Suite 690, Chicago, IL 60601
+Customer Account ID: CUST-57622
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 4 | Unit Price: $7,500.00 | Line Total: $30,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 4 | Unit Price: $1,800.00 | Line Total: $7,200.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 10 | Unit Price: $1,250.00 | Line Total: $12,500.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 10 | Unit Price: $18,500.00 | Line Total: $185,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $234,700.00
+ESTIMATED TAX (5.00%): $11,735.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $246,585.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 253139764
+Account Number: ****-****-6071
+Swift Code / BIC: PARAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-10854
+INVOICE DATE: November 09, 2025
+PAYMENT DUE DATE: January 08, 2026
+PURCHASE ORDER REFERENCE: PO-REF-6229
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+BlueStone Capital Partners
+Billing Address: 5343 Silicon Drive, Suite 583, Los Angeles, CA 90012
+Tax ID / EIN: 23-6034195
+Contact: billing@bluestonecap.com | Tel: +1-824-555-4445
+
+BILLED TO / CUSTOMER:
+Starlight Media Group
+Billing Address: 9455 Lexington Avenue, Suite 431, Austin, TX 78701
+Shipping Address: 2662 Technology Parkway, Suite 505, Toronto, ON M5H 2N2
+Customer Account ID: CUST-32515
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 2 | Unit Price: $3,200.00 | Line Total: $6,400.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 8 | Unit Price: $6,800.00 | Line Total: $54,400.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 6 | Unit Price: $8,500.00 | Line Total: $51,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 9 | Unit Price: $1,800.00 | Line Total: $16,200.00
+  - Annual ERP Software Subscription & Support | Qty: 3 | Unit Price: $24,000.00 | Line Total: $72,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $200,000.00
+ESTIMATED TAX (8.00%): $16,000.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $216,000.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 638781819
+Account Number: ****-****-6003
+Swift Code / BIC: BLUEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

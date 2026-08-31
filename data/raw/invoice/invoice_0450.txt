@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-23277
+INVOICE DATE: December 27, 2026
+PAYMENT DUE DATE: February 10, 2027
+PURCHASE ORDER REFERENCE: PO-REF-3391
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Paramount Financial Advisors
+Billing Address: 5784 Enterprise Way, Suite 391, Boston, MA 02108
+Tax ID / EIN: 57-1854234
+Contact: billing@paramountfin.com | Tel: +1-729-555-3020
+
+BILLED TO / CUSTOMER:
+Horizon Health Systems
+Billing Address: 7282 Silicon Drive, Suite 543, Denver, CO 80202
+Shipping Address: 8520 Market Street, Suite 898, Dallas, TX 75201
+Customer Account ID: CUST-81826
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 4 | Unit Price: $1,250.00 | Line Total: $5,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 9 | Unit Price: $9,500.00 | Line Total: $85,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $90,500.00
+ESTIMATED TAX (8.25%): $7,466.25
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $97,966.25
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 957394843
+Account Number: ****-****-8541
+Swift Code / BIC: PARAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

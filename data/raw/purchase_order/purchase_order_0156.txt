@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-81657
+DATE OF ISSUE: February 01, 2026
+REQUIRED DELIVERY DATE: February 15, 2026
+REQUISITION ID: REQ-79236
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Optima Communications Inc.
+Corporate Procurement Division
+Address: 8567 Wall Street, Suite 529, Miami, FL 33101
+Procurement Officer: Mateo Rodriguez (mateo.rodriguez@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+AeroTech Aerospace Industries
+Commercial Sales & Fulfillment
+Address: 8895 Market Street, Suite 514, Atlanta, GA 30303
+Vendor Code: VEN-5254
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Optima Communications Inc. Logistics Facility, 399 Wall Street, Suite 200, Singapore, SG 018981
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 9 | Unit Rate: $1,250.00 | Extended: $11,250.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 11 | Unit Rate: $18,500.00 | Extended: $203,500.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 9 | Unit Rate: $1,800.00 | Extended: $16,200.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $230,950.00
+ESTIMATED TAX & SURCHARGES: $17,321.25
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $248,721.25
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-81657) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mateo Rodriguez
+Electronic Signature Verification ID: 0XE109FD54
+Date Authorized: 2026-02-01

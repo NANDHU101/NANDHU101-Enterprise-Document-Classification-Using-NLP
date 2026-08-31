@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-15300
+INVOICE DATE: November 30, 2024
+PAYMENT DUE DATE: January 29, 2025
+PURCHASE ORDER REFERENCE: PO-REF-9410
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Atlas Manufacturing Co.
+Billing Address: 5021 Technology Parkway, Suite 800, Austin, TX 78701
+Tax ID / EIN: 48-5171713
+Contact: billing@atlasmanufac.com | Tel: +1-735-555-8007
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 4941 Enterprise Way, Suite 664, New York, NY 10001
+Shipping Address: 1353 Market Street, Suite 210, Los Angeles, CA 90012
+Customer Account ID: CUST-76932
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - AI Model Fine-tuning & Production Deployment | Qty: 8 | Unit Price: $18,500.00 | Line Total: $148,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 9 | Unit Price: $6,800.00 | Line Total: $61,200.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 9 | Unit Price: $3,200.00 | Line Total: $28,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $238,000.00
+ESTIMATED TAX (5.00%): $11,900.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $250,250.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 960652062
+Account Number: ****-****-8825
+Swift Code / BIC: ATLAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

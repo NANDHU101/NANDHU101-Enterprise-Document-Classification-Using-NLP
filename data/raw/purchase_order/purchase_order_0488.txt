@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-98791
+DATE OF ISSUE: April 24, 2025
+REQUIRED DELIVERY DATE: May 24, 2025
+REQUISITION ID: REQ-35191
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Paramount Financial Advisors
+Corporate Procurement Division
+Address: 5358 Innovation Boulevard, Suite 844, Los Angeles, CA 90012
+Procurement Officer: James Chen (james.chen@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Nexus Enterprise Technologies
+Commercial Sales & Fulfillment
+Address: 3489 Market Street, Suite 255, Denver, CO 80202
+Vendor Code: VEN-4825
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Paramount Financial Advisors Logistics Facility, 7162 Silicon Drive, Suite 508, Dallas, TX 75201
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 20 | Unit Rate: $7,500.00 | Extended: $150,000.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 20 | Unit Rate: $8,500.00 | Extended: $170,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $320,000.00
+ESTIMATED TAX & SURCHARGES: $24,000.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $344,250.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-98791) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: James Chen
+Electronic Signature Verification ID: 0X8D32C7E6
+Date Authorized: 2025-04-24

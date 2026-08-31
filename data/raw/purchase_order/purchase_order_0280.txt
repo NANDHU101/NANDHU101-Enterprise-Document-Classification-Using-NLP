@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-40228
+DATE OF ISSUE: April 15, 2026
+REQUIRED DELIVERY DATE: May 06, 2026
+REQUISITION ID: REQ-58977
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Vanguard Software Solutions LLC
+Corporate Procurement Division
+Address: 3797 Innovation Boulevard, Suite 598, Miami, FL 33101
+Procurement Officer: Mateo Vance (mateo.vance@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Pinnacle Industrial Supplies
+Commercial Sales & Fulfillment
+Address: 1488 Enterprise Way, Suite 102, New York, NY 10001
+Vendor Code: VEN-1952
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Vanguard Software Solutions LLC Logistics Facility, 455 Technology Parkway, Suite 695, London, UK EC1A 1BB
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 15 | Unit Rate: $1,250.00 | Extended: $18,750.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 5 | Unit Rate: $3,200.00 | Extended: $16,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 20 | Unit Rate: $18,500.00 | Extended: $370,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 3 | Unit Rate: $6,800.00 | Extended: $20,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $425,150.00
+ESTIMATED TAX & SURCHARGES: $31,886.25
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $457,286.25
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-40228) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mateo Vance
+Electronic Signature Verification ID: 0XB5E55D3A
+Date Authorized: 2026-04-15

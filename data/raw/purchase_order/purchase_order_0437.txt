@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-32912
+DATE OF ISSUE: February 18, 2025
+REQUIRED DELIVERY DATE: March 11, 2025
+REQUISITION ID: REQ-81057
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Evergreen Asset Management
+Corporate Procurement Division
+Address: 7227 Enterprise Way, Suite 218, San Francisco, CA 94105
+Procurement Officer: Rachel O'Connor (rachel.o'connor@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+AeroTech Aerospace Industries
+Commercial Sales & Fulfillment
+Address: 1318 Wall Street, Suite 327, Toronto, ON M5H 2N2
+Vendor Code: VEN-4617
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Evergreen Asset Management Logistics Facility, 859 Innovation Boulevard, Suite 124, Chicago, IL 60601
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 15 | Unit Rate: $3,200.00 | Extended: $48,000.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 10 | Unit Rate: $11,200.00 | Extended: $112,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 10 | Unit Rate: $6,800.00 | Extended: $68,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $228,000.00
+ESTIMATED TAX & SURCHARGES: $17,100.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $245,550.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-32912) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Rachel O'Connor
+Electronic Signature Verification ID: 0XAAE14459
+Date Authorized: 2025-02-18

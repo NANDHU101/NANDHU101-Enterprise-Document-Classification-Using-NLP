@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-24553
+INVOICE DATE: October 03, 2023
+PAYMENT DUE DATE: October 18, 2023
+PURCHASE ORDER REFERENCE: PO-REF-8730
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Frontier Renewable Energies
+Billing Address: 4874 Lexington Avenue, Suite 243, New York, NY 10001
+Tax ID / EIN: 18-6267395
+Contact: billing@frontierrene.com | Tel: +1-569-555-8304
+
+BILLED TO / CUSTOMER:
+AeroTech Aerospace Industries
+Billing Address: 3619 Technology Parkway, Suite 579, Boston, MA 02108
+Shipping Address: 3830 Innovation Boulevard, Suite 441, Boston, MA 02108
+Customer Account ID: CUST-36081
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 10 | Unit Price: $6,800.00 | Line Total: $68,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 5 | Unit Price: $1,800.00 | Line Total: $9,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 10 | Unit Price: $3,200.00 | Line Total: $32,000.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 4 | Unit Price: $7,500.00 | Line Total: $30,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $139,000.00
+ESTIMATED TAX (5.00%): $6,950.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $146,450.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 697724623
+Account Number: ****-****-9700
+Swift Code / BIC: FRONUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

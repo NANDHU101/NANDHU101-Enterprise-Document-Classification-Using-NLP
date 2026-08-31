@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-49270
+INVOICE DATE: May 31, 2025
+PAYMENT DUE DATE: July 15, 2025
+PURCHASE ORDER REFERENCE: PO-REF-1149
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Apex Global Logistics Inc.
+Billing Address: 3714 Wall Street, Suite 532, San Francisco, CA 94105
+Tax ID / EIN: 90-5019180
+Contact: billing@apexgloballo.com | Tel: +1-729-555-5454
+
+BILLED TO / CUSTOMER:
+Paramount Financial Advisors
+Billing Address: 4764 Lexington Avenue, Suite 644, London, UK EC1A 1BB
+Shipping Address: 4504 Innovation Boulevard, Suite 170, Seattle, WA 98101
+Customer Account ID: CUST-33908
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 4 | Unit Price: $1,250.00 | Line Total: $5,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 7 | Unit Price: $9,500.00 | Line Total: $66,500.00
+  - Data Warehouse ETL Migration Consulting | Qty: 9 | Unit Price: $11,200.00 | Line Total: $100,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $172,300.00
+ESTIMATED TAX (10.00%): $17,230.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $190,030.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 989516564
+Account Number: ****-****-7199
+Swift Code / BIC: APEXUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

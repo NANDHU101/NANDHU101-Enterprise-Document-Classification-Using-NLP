@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-79526
+INVOICE DATE: January 25, 2023
+PAYMENT DUE DATE: March 11, 2023
+PURCHASE ORDER REFERENCE: PO-REF-8122
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+AeroTech Aerospace Industries
+Billing Address: 7654 Silicon Drive, Suite 867, Dallas, TX 75201
+Tax ID / EIN: 40-4270310
+Contact: billing@aerotechaero.com | Tel: +1-732-555-6528
+
+BILLED TO / CUSTOMER:
+Quantum Dynamics Corp.
+Billing Address: 3047 Wall Street, Suite 110, Los Angeles, CA 90012
+Shipping Address: 238 Silicon Drive, Suite 112, San Francisco, CA 94105
+Customer Account ID: CUST-63903
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 2 | Unit Price: $1,800.00 | Line Total: $3,600.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 9 | Unit Price: $18,500.00 | Line Total: $166,500.00
+  - Data Warehouse ETL Migration Consulting | Qty: 6 | Unit Price: $11,200.00 | Line Total: $67,200.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 7 | Unit Price: $9,500.00 | Line Total: $66,500.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 10 | Unit Price: $1,250.00 | Line Total: $12,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $316,300.00
+ESTIMATED TAX (8.25%): $26,094.75
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $342,744.75
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 374173441
+Account Number: ****-****-7408
+Swift Code / BIC: AEROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

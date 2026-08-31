@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-97777
+DATE OF ISSUE: April 20, 2023
+REQUIRED DELIVERY DATE: May 20, 2023
+REQUISITION ID: REQ-33148
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Acrobyte Cloud Systems
+Corporate Procurement Division
+Address: 293 Wall Street, Suite 252, New York, NY 10001
+Procurement Officer: Marcus Kovacs (marcus.kovacs@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Trident Maritime Logistics
+Commercial Sales & Fulfillment
+Address: 5801 Lexington Avenue, Suite 678, Chicago, IL 60601
+Vendor Code: VEN-8758
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Acrobyte Cloud Systems Logistics Facility, 2778 Lexington Avenue, Suite 741, Toronto, ON M5H 2N2
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 17 | Unit Rate: $1,250.00 | Extended: $21,250.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 3 | Unit Rate: $18,500.00 | Extended: $55,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $76,750.00
+ESTIMATED TAX & SURCHARGES: $5,756.25
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $82,756.25
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-97777) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Marcus Kovacs
+Electronic Signature Verification ID: 0X4AC9EB16
+Date Authorized: 2023-04-20

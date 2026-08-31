@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Synergy Global Trading Ltd.
+REPORTING PERIOD: Q1 Fiscal Year 2024 (Ended July 23, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2024, Synergy Global Trading Ltd. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $431.46M, reflecting a 13.2% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $431.46M
+Cost of Goods Sold (COGS) & Hosting:               ($184.99M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $246.47M  (Gross Margin: 57.1%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $51.84M
+  - Sales & Marketing (S&M):                        $40.32M
+  - General & Administrative (G&A):                 $23.04M
+Total Operating Expenses:                          ($115.21M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $131.26M  (EBITDA Margin: 30.4%)
+Provision for Corporate Income Taxes:              ($23.63M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $108.92M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.27
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $60.38M
+  - Accounts Receivable (Net of Allowances):        $52.83M
+  - Short-Term Liquid Marketable Securities:        $37.74M
+Total Current Assets:                               $150.95M
+Property, Plant & Equipment, Goodwill, IP:          $357.68M
+TOTAL CONSOLIDATED ASSETS:                          $508.63M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $57.03M
+  - Long-Term Senior Secured Debt Notes:            $132.04M
+TOTAL LIABILITIES:                                  $189.08M
+TOTAL SHAREHOLDERS' EQUITY:                         $319.55M
+TOTAL LIABILITIES AND EQUITY:                       $508.63M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $115.51M. Free Cash Flow (FCF) reached $85.32M after accounting for capital expenditures of $30.19M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Chen Sterling (chen.sterling@globaltech.org)
+Date of Filing: 2026-07-23

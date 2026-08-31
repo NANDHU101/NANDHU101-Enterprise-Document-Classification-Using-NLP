@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Pinnacle Industrial Supplies
+REPORTING PERIOD: Q3 Fiscal Year 2023 (Ended August 04, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2023, Pinnacle Industrial Supplies demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $122.38M, reflecting a 21.4% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $122.38M
+Cost of Goods Sold (COGS) & Hosting:               ($61.11M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $61.27M  (Gross Margin: 50.1%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $17.02M
+  - Sales & Marketing (S&M):                        $13.24M
+  - General & Administrative (G&A):                 $7.56M
+Total Operating Expenses:                          ($37.82M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $23.44M  (EBITDA Margin: 19.2%)
+Provision for Corporate Income Taxes:              ($4.22M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $16.91M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.33
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $83.24M
+  - Accounts Receivable (Net of Allowances):        $72.84M
+  - Short-Term Liquid Marketable Securities:        $52.03M
+Total Current Assets:                               $208.10M
+Property, Plant & Equipment, Goodwill, IP:          $395.63M
+TOTAL CONSOLIDATED ASSETS:                          $603.73M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $102.98M
+  - Long-Term Senior Secured Debt Notes:            $219.79M
+TOTAL LIABILITIES:                                  $322.76M
+TOTAL SHAREHOLDERS' EQUITY:                         $280.97M
+TOTAL LIABILITIES AND EQUITY:                       $603.73M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $20.63M. Free Cash Flow (FCF) reached $15.24M after accounting for capital expenditures of $5.39M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Lucas Rodriguez (lucas.rodriguez@corporation.net)
+Date of Filing: 2025-08-04

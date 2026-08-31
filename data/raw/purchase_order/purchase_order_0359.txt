@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-88333
+DATE OF ISSUE: April 25, 2026
+REQUIRED DELIVERY DATE: May 09, 2026
+REQUISITION ID: REQ-12263
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Acrobyte Cloud Systems
+Corporate Procurement Division
+Address: 1064 Silicon Drive, Suite 819, Sydney, NSW 2000
+Procurement Officer: David Washington (david.washington@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+BlueStone Capital Partners
+Commercial Sales & Fulfillment
+Address: 8725 Lexington Avenue, Suite 263, Austin, TX 78701
+Vendor Code: VEN-5096
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Acrobyte Cloud Systems Logistics Facility, 2295 Silicon Drive, Suite 226, London, UK EC1A 1BB
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 4 | Unit Rate: $3,200.00 | Extended: $12,800.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 5 | Unit Rate: $1,250.00 | Extended: $6,250.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 2 | Unit Rate: $1,800.00 | Extended: $3,600.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 15 | Unit Rate: $24,000.00 | Extended: $360,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $382,650.00
+ESTIMATED TAX & SURCHARGES: $28,698.75
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $411,598.75
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-88333) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: David Washington
+Electronic Signature Verification ID: 0X778D2BB9
+Date Authorized: 2026-04-25

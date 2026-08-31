@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-50060
+DATE OF ISSUE: November 14, 2026
+REQUIRED DELIVERY DATE: November 28, 2026
+REQUISITION ID: REQ-63248
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Starlight Media Group
+Corporate Procurement Division
+Address: 9735 Enterprise Way, Suite 727, Miami, FL 33101
+Procurement Officer: Elena Al-Mansoor (elena.al-mansoor@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Horizon Health Systems
+Commercial Sales & Fulfillment
+Address: 4649 Enterprise Way, Suite 639, London, UK EC1A 1BB
+Vendor Code: VEN-2581
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Starlight Media Group Logistics Facility, 2735 Enterprise Way, Suite 303, London, UK EC1A 1BB
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 17 | Unit Rate: $9,500.00 | Extended: $161,500.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 18 | Unit Rate: $14,500.00 | Extended: $261,000.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 20 | Unit Rate: $8,500.00 | Extended: $170,000.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 5 | Unit Rate: $24,000.00 | Extended: $120,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $712,500.00
+ESTIMATED TAX & SURCHARGES: $53,437.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $766,187.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-50060) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Elena Al-Mansoor
+Electronic Signature Verification ID: 0X2C6386F7
+Date Authorized: 2026-11-14

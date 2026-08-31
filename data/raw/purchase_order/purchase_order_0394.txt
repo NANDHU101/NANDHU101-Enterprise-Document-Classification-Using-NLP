@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-71398
+DATE OF ISSUE: April 21, 2026
+REQUIRED DELIVERY DATE: May 12, 2026
+REQUISITION ID: REQ-96597
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Evergreen Asset Management
+Corporate Procurement Division
+Address: 632 Innovation Boulevard, Suite 768, Los Angeles, CA 90012
+Procurement Officer: Rachel Kovacs (rachel.kovacs@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Pinnacle Industrial Supplies
+Commercial Sales & Fulfillment
+Address: 2851 Wall Street, Suite 267, Seattle, WA 98101
+Vendor Code: VEN-4798
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Evergreen Asset Management Logistics Facility, 3255 Lexington Avenue, Suite 347, Toronto, ON M5H 2N2
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 13 | Unit Rate: $4,600.00 | Extended: $59,800.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 5 | Unit Rate: $14,500.00 | Extended: $72,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $132,300.00
+ESTIMATED TAX & SURCHARGES: $9,922.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $142,472.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-71398) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Rachel Kovacs
+Electronic Signature Verification ID: 0X1D486241
+Date Authorized: 2026-04-21

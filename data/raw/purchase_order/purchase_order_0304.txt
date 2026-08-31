@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-55716
+DATE OF ISSUE: March 17, 2026
+REQUIRED DELIVERY DATE: April 16, 2026
+REQUISITION ID: REQ-11096
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+OmniCorp International
+Corporate Procurement Division
+Address: 7188 Innovation Boulevard, Suite 307, Sydney, NSW 2000
+Procurement Officer: Rachel O'Connor (rachel.o'connor@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Trident Maritime Logistics
+Commercial Sales & Fulfillment
+Address: 7437 Enterprise Way, Suite 397, Los Angeles, CA 90012
+Vendor Code: VEN-3285
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: OmniCorp International Logistics Facility, 1650 Enterprise Way, Suite 227, Miami, FL 33101
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 4 | Unit Rate: $11,200.00 | Extended: $44,800.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 4 | Unit Rate: $14,500.00 | Extended: $58,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $102,800.00
+ESTIMATED TAX & SURCHARGES: $7,710.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $110,760.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-55716) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Rachel O'Connor
+Electronic Signature Verification ID: 0XCF3B21FB
+Date Authorized: 2026-03-17

@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-19046
+INVOICE DATE: March 06, 2023
+PAYMENT DUE DATE: April 20, 2023
+PURCHASE ORDER REFERENCE: PO-REF-8734
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Frontier Renewable Energies
+Billing Address: 3748 Silicon Drive, Suite 874, New York, NY 10001
+Tax ID / EIN: 12-6005700
+Contact: billing@frontierrene.com | Tel: +1-674-555-9920
+
+BILLED TO / CUSTOMER:
+Nexus Enterprise Technologies
+Billing Address: 7048 Enterprise Way, Suite 335, Atlanta, GA 30303
+Shipping Address: 4155 Innovation Boulevard, Suite 258, Boston, MA 02108
+Customer Account ID: CUST-46129
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 8 | Unit Price: $3,200.00 | Line Total: $25,600.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 7 | Unit Price: $6,800.00 | Line Total: $47,600.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 7 | Unit Price: $1,800.00 | Line Total: $12,600.00
+  - Data Warehouse ETL Migration Consulting | Qty: 2 | Unit Price: $11,200.00 | Line Total: $22,400.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 9 | Unit Price: $7,500.00 | Line Total: $67,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $175,700.00
+ESTIMATED TAX (8.00%): $14,056.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $190,106.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 667840357
+Account Number: ****-****-3086
+Swift Code / BIC: FRONUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

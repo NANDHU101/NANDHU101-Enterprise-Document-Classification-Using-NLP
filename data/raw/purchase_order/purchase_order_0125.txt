@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-47387
+DATE OF ISSUE: February 10, 2026
+REQUIRED DELIVERY DATE: April 11, 2026
+REQUISITION ID: REQ-23307
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+AeroTech Aerospace Industries
+Corporate Procurement Division
+Address: 8486 Enterprise Way, Suite 209, Singapore, SG 018981
+Procurement Officer: Priya Novak (priya.novak@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Starlight Media Group
+Commercial Sales & Fulfillment
+Address: 5936 Innovation Boulevard, Suite 589, Dallas, TX 75201
+Vendor Code: VEN-4080
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: AeroTech Aerospace Industries Logistics Facility, 4892 Wall Street, Suite 490, Singapore, SG 018981
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 15 | Unit Rate: $3,200.00 | Extended: $48,000.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 12 | Unit Rate: $8,500.00 | Extended: $102,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 8 | Unit Rate: $4,600.00 | Extended: $36,800.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 12 | Unit Rate: $24,000.00 | Extended: $288,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $474,800.00
+ESTIMATED TAX & SURCHARGES: $35,610.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $511,210.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-47387) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Priya Novak
+Electronic Signature Verification ID: 0X8F1ED1EA
+Date Authorized: 2026-02-10

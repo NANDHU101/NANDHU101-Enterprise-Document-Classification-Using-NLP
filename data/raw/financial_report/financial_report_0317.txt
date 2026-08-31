@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Paramount Financial Advisors
+REPORTING PERIOD: Q1 Fiscal Year 2025 (Ended October 23, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2025, Paramount Financial Advisors demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $235.80M, reflecting a 11.5% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $235.80M
+Cost of Goods Sold (COGS) & Hosting:               ($117.95M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $117.86M  (Gross Margin: 50.0%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $28.62M
+  - Sales & Marketing (S&M):                        $22.26M
+  - General & Administrative (G&A):                 $12.72M
+Total Operating Expenses:                          ($63.59M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $54.26M  (EBITDA Margin: 23.0%)
+Provision for Corporate Income Taxes:              ($9.77M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $41.92M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.65
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $56.18M
+  - Accounts Receivable (Net of Allowances):        $49.16M
+  - Short-Term Liquid Marketable Securities:        $35.11M
+Total Current Assets:                               $140.45M
+Property, Plant & Equipment, Goodwill, IP:          $581.03M
+TOTAL CONSOLIDATED ASSETS:                          $721.48M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $66.27M
+  - Long-Term Senior Secured Debt Notes:            $124.93M
+TOTAL LIABILITIES:                                  $191.20M
+TOTAL SHAREHOLDERS' EQUITY:                         $530.27M
+TOTAL LIABILITIES AND EQUITY:                       $721.48M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $47.75M. Free Cash Flow (FCF) reached $35.27M after accounting for capital expenditures of $12.48M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Alexander Rodriguez (alexander.rodriguez@corporation.net)
+Date of Filing: 2025-10-23

@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-45532
+INVOICE DATE: September 17, 2026
+PAYMENT DUE DATE: November 01, 2026
+PURCHASE ORDER REFERENCE: PO-REF-9179
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Acrobyte Cloud Systems
+Billing Address: 2470 Market Street, Suite 230, Boston, MA 02108
+Tax ID / EIN: 33-7459520
+Contact: billing@acrobyteclou.com | Tel: +1-561-555-6231
+
+BILLED TO / CUSTOMER:
+Evergreen Asset Management
+Billing Address: 8197 Innovation Boulevard, Suite 810, Denver, CO 80202
+Shipping Address: 6882 Enterprise Way, Suite 751, Toronto, ON M5H 2N2
+Customer Account ID: CUST-53707
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 3 | Unit Price: $6,800.00 | Line Total: $20,400.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 6 | Unit Price: $8,500.00 | Line Total: $51,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 3 | Unit Price: $1,250.00 | Line Total: $3,750.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 7 | Unit Price: $3,200.00 | Line Total: $22,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $97,550.00
+ESTIMATED TAX (10.00%): $9,755.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $107,805.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 880296481
+Account Number: ****-****-5562
+Swift Code / BIC: ACROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

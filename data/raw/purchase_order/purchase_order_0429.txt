@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-85200
+DATE OF ISSUE: December 11, 2026
+REQUIRED DELIVERY DATE: February 09, 2027
+REQUISITION ID: REQ-87583
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Nexus Enterprise Technologies
+Corporate Procurement Division
+Address: 7028 Innovation Boulevard, Suite 332, Chicago, IL 60601
+Procurement Officer: Elena Vance (elena.vance@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+AeroTech Aerospace Industries
+Commercial Sales & Fulfillment
+Address: 3907 Technology Parkway, Suite 777, Dallas, TX 75201
+Vendor Code: VEN-9503
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Nexus Enterprise Technologies Logistics Facility, 5064 Lexington Avenue, Suite 847, Miami, FL 33101
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 10 | Unit Rate: $3,200.00 | Extended: $32,000.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 11 | Unit Rate: $8,500.00 | Extended: $93,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $125,500.00
+ESTIMATED TAX & SURCHARGES: $9,412.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $135,362.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-85200) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Elena Vance
+Electronic Signature Verification ID: 0X783B729A
+Date Authorized: 2026-12-11

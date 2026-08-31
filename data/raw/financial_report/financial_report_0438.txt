@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: OmniCorp International
+REPORTING PERIOD: Q1 Fiscal Year 2022 (Ended July 24, 2024)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2022, OmniCorp International demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $89.15M, reflecting a 9.4% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $89.15M
+Cost of Goods Sold (COGS) & Hosting:               ($42.90M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $46.25M  (Gross Margin: 51.9%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $12.68M
+  - Sales & Marketing (S&M):                        $9.86M
+  - General & Administrative (G&A):                 $5.63M
+Total Operating Expenses:                          ($28.17M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $18.08M  (EBITDA Margin: 20.3%)
+Provision for Corporate Income Taxes:              ($3.25M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $15.00M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.06
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $117.53M
+  - Accounts Receivable (Net of Allowances):        $102.83M
+  - Short-Term Liquid Marketable Securities:        $73.45M
+Total Current Assets:                               $293.81M
+Property, Plant & Equipment, Goodwill, IP:          $482.24M
+TOTAL CONSOLIDATED ASSETS:                          $776.06M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $97.49M
+  - Long-Term Senior Secured Debt Notes:            $207.56M
+TOTAL LIABILITIES:                                  $305.05M
+TOTAL SHAREHOLDERS' EQUITY:                         $471.01M
+TOTAL LIABILITIES AND EQUITY:                       $776.06M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $15.91M. Free Cash Flow (FCF) reached $11.75M after accounting for capital expenditures of $4.16M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Lucas Sterling (lucas.sterling@solutions.io)
+Date of Filing: 2024-07-24

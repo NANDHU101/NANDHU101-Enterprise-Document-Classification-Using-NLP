@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-11231
+INVOICE DATE: January 15, 2026
+PAYMENT DUE DATE: March 01, 2026
+PURCHASE ORDER REFERENCE: PO-REF-2742
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Quantum Dynamics Corp.
+Billing Address: 1015 Enterprise Way, Suite 373, London, UK EC1A 1BB
+Tax ID / EIN: 90-3064864
+Contact: billing@quantumdynam.com | Tel: +1-221-555-1729
+
+BILLED TO / CUSTOMER:
+OmniCorp International
+Billing Address: 1784 Enterprise Way, Suite 205, Chicago, IL 60601
+Shipping Address: 8481 Silicon Drive, Suite 245, Atlanta, GA 30303
+Customer Account ID: CUST-10158
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 8 | Unit Price: $14,500.00 | Line Total: $116,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 10 | Unit Price: $3,200.00 | Line Total: $32,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $148,000.00
+ESTIMATED TAX (10.00%): $14,800.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $162,950.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 265907416
+Account Number: ****-****-4994
+Swift Code / BIC: QUANUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

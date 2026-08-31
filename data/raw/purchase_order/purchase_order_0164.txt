@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-50613
+DATE OF ISSUE: January 31, 2026
+REQUIRED DELIVERY DATE: February 14, 2026
+REQUISITION ID: REQ-26027
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Optima Communications Inc.
+Corporate Procurement Division
+Address: 5343 Innovation Boulevard, Suite 665, Seattle, WA 98101
+Procurement Officer: Marcus Sterling (marcus.sterling@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Synergy Global Trading Ltd.
+Commercial Sales & Fulfillment
+Address: 5620 Wall Street, Suite 883, London, UK EC1A 1BB
+Vendor Code: VEN-2821
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Optima Communications Inc. Logistics Facility, 2341 Enterprise Way, Suite 178, Toronto, ON M5H 2N2
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 17 | Unit Rate: $8,500.00 | Extended: $144,500.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 15 | Unit Rate: $24,000.00 | Extended: $360,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $504,500.00
+ESTIMATED TAX & SURCHARGES: $37,837.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $542,787.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-50613) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Marcus Sterling
+Electronic Signature Verification ID: 0XF7E4A92A
+Date Authorized: 2026-01-31

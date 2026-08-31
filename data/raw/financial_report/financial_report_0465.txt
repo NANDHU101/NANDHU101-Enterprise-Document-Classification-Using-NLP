@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Horizon Health Systems
+REPORTING PERIOD: Q1 Fiscal Year 2022 (Ended January 15, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2022, Horizon Health Systems demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $265.92M, reflecting a 19.1% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $265.92M
+Cost of Goods Sold (COGS) & Hosting:               ($108.14M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $157.78M  (Gross Margin: 59.3%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $29.51M
+  - Sales & Marketing (S&M):                        $22.95M
+  - General & Administrative (G&A):                 $13.11M
+Total Operating Expenses:                          ($65.57M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $92.21M  (EBITDA Margin: 34.7%)
+Provision for Corporate Income Taxes:              ($16.60M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $74.70M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.03
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $56.37M
+  - Accounts Receivable (Net of Allowances):        $49.32M
+  - Short-Term Liquid Marketable Securities:        $35.23M
+Total Current Assets:                               $140.93M
+Property, Plant & Equipment, Goodwill, IP:          $339.52M
+TOTAL CONSOLIDATED ASSETS:                          $480.45M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $94.56M
+  - Long-Term Senior Secured Debt Notes:            $100.35M
+TOTAL LIABILITIES:                                  $194.90M
+TOTAL SHAREHOLDERS' EQUITY:                         $285.54M
+TOTAL LIABILITIES AND EQUITY:                       $480.45M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $81.14M. Free Cash Flow (FCF) reached $59.93M after accounting for capital expenditures of $21.21M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Priya Dubois (priya.dubois@enterprise.com)
+Date of Filing: 2026-01-15

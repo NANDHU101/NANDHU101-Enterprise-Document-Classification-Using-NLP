@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Atlas Manufacturing Co.
+REPORTING PERIOD: Q4 Fiscal Year 2025 (Ended January 15, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2025, Atlas Manufacturing Co. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $327.90M, reflecting a 16.0% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $327.90M
+Cost of Goods Sold (COGS) & Hosting:               ($143.14M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $184.76M  (Gross Margin: 56.3%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $33.22M
+  - Sales & Marketing (S&M):                        $25.84M
+  - General & Administrative (G&A):                 $14.77M
+Total Operating Expenses:                          ($73.83M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $110.92M  (EBITDA Margin: 33.8%)
+Provision for Corporate Income Taxes:              ($19.97M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $87.04M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.29
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $87.47M
+  - Accounts Receivable (Net of Allowances):        $76.54M
+  - Short-Term Liquid Marketable Securities:        $54.67M
+Total Current Assets:                               $218.67M
+Property, Plant & Equipment, Goodwill, IP:          $326.47M
+TOTAL CONSOLIDATED ASSETS:                          $545.14M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $94.16M
+  - Long-Term Senior Secured Debt Notes:            $153.74M
+TOTAL LIABILITIES:                                  $247.90M
+TOTAL SHAREHOLDERS' EQUITY:                         $297.25M
+TOTAL LIABILITIES AND EQUITY:                       $545.14M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $97.61M. Free Cash Flow (FCF) reached $72.10M after accounting for capital expenditures of $25.51M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Sophia Al-Mansoor (sophia.al-mansoor@solutions.io)
+Date of Filing: 2025-01-15

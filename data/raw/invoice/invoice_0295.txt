@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-33486
+INVOICE DATE: June 12, 2024
+PAYMENT DUE DATE: August 11, 2024
+PURCHASE ORDER REFERENCE: PO-REF-8548
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Frontier Renewable Energies
+Billing Address: 5238 Wall Street, Suite 798, San Francisco, CA 94105
+Tax ID / EIN: 62-9488305
+Contact: billing@frontierrene.com | Tel: +1-660-555-5306
+
+BILLED TO / CUSTOMER:
+Nexus Enterprise Technologies
+Billing Address: 799 Enterprise Way, Suite 158, Dallas, TX 75201
+Shipping Address: 4111 Lexington Avenue, Suite 674, Singapore, SG 018981
+Customer Account ID: CUST-11041
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 10 | Unit Price: $4,600.00 | Line Total: $46,000.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 8 | Unit Price: $18,500.00 | Line Total: $148,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 1 | Unit Price: $3,200.00 | Line Total: $3,200.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 6 | Unit Price: $8,500.00 | Line Total: $51,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $248,200.00
+ESTIMATED TAX (8.25%): $20,476.50
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $269,176.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 493775775
+Account Number: ****-****-9396
+Swift Code / BIC: FRONUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-65193
+INVOICE DATE: January 31, 2026
+PAYMENT DUE DATE: April 01, 2026
+PURCHASE ORDER REFERENCE: PO-REF-9012
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+AeroTech Aerospace Industries
+Billing Address: 3974 Market Street, Suite 450, Dallas, TX 75201
+Tax ID / EIN: 64-1134702
+Contact: billing@aerotechaero.com | Tel: +1-644-555-8867
+
+BILLED TO / CUSTOMER:
+Quantum Dynamics Corp.
+Billing Address: 4842 Wall Street, Suite 184, Denver, CO 80202
+Shipping Address: 7127 Technology Parkway, Suite 256, Miami, FL 33101
+Customer Account ID: CUST-77009
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 7 | Unit Price: $11,200.00 | Line Total: $78,400.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 3 | Unit Price: $1,800.00 | Line Total: $5,400.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 2 | Unit Price: $9,500.00 | Line Total: $19,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $102,800.00
+ESTIMATED TAX (5.00%): $5,140.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $107,940.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 636871915
+Account Number: ****-****-1223
+Swift Code / BIC: AEROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

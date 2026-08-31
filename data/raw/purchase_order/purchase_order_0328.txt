@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-81364
+DATE OF ISSUE: December 10, 2025
+REQUIRED DELIVERY DATE: February 08, 2026
+REQUISITION ID: REQ-74780
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Trident Maritime Logistics
+Corporate Procurement Division
+Address: 7051 Technology Parkway, Suite 323, London, UK EC1A 1BB
+Procurement Officer: Chen Vance (chen.vance@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+BlueStone Capital Partners
+Commercial Sales & Fulfillment
+Address: 113 Wall Street, Suite 213, Dallas, TX 75201
+Vendor Code: VEN-2173
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Trident Maritime Logistics Logistics Facility, 7588 Innovation Boulevard, Suite 199, Toronto, ON M5H 2N2
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 14 | Unit Rate: $14,500.00 | Extended: $203,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 4 | Unit Rate: $18,500.00 | Extended: $74,000.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 11 | Unit Rate: $24,000.00 | Extended: $264,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $541,000.00
+ESTIMATED TAX & SURCHARGES: $40,575.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $582,025.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-81364) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Chen Vance
+Electronic Signature Verification ID: 0XBF27966D
+Date Authorized: 2025-12-10

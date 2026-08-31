@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-23613
+DATE OF ISSUE: April 02, 2024
+REQUIRED DELIVERY DATE: May 02, 2024
+REQUISITION ID: REQ-41167
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Synergy Global Trading Ltd.
+Corporate Procurement Division
+Address: 2468 Enterprise Way, Suite 481, Boston, MA 02108
+Procurement Officer: Liam Sinclair (liam.sinclair@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Atlas Manufacturing Co.
+Commercial Sales & Fulfillment
+Address: 5826 Enterprise Way, Suite 893, New York, NY 10001
+Vendor Code: VEN-6636
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Synergy Global Trading Ltd. Logistics Facility, 8062 Lexington Avenue, Suite 408, Miami, FL 33101
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 12 | Unit Rate: $1,800.00 | Extended: $21,600.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 13 | Unit Rate: $9,500.00 | Extended: $123,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $145,100.00
+ESTIMATED TAX & SURCHARGES: $10,882.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $156,432.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-23613) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Liam Sinclair
+Electronic Signature Verification ID: 0XE5369970
+Date Authorized: 2024-04-02

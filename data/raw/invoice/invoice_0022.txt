@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-62521
+INVOICE DATE: June 01, 2023
+PAYMENT DUE DATE: June 16, 2023
+PURCHASE ORDER REFERENCE: PO-REF-9056
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+AeroTech Aerospace Industries
+Billing Address: 5103 Enterprise Way, Suite 161, Miami, FL 33101
+Tax ID / EIN: 88-2664863
+Contact: billing@aerotechaero.com | Tel: +1-981-555-4404
+
+BILLED TO / CUSTOMER:
+BlueStone Capital Partners
+Billing Address: 3557 Wall Street, Suite 183, Dallas, TX 75201
+Shipping Address: 2673 Technology Parkway, Suite 665, Austin, TX 78701
+Customer Account ID: CUST-19838
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 2 | Unit Price: $3,200.00 | Line Total: $6,400.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 4 | Unit Price: $7,500.00 | Line Total: $30,000.00
+  - Annual ERP Software Subscription & Support | Qty: 2 | Unit Price: $24,000.00 | Line Total: $48,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $84,400.00
+ESTIMATED TAX (10.00%): $8,440.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $92,990.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 419280490
+Account Number: ****-****-8025
+Swift Code / BIC: AEROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

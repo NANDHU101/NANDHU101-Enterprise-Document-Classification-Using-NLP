@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-32052
+DATE OF ISSUE: July 22, 2023
+REQUIRED DELIVERY DATE: August 12, 2023
+REQUISITION ID: REQ-87141
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Horizon Health Systems
+Corporate Procurement Division
+Address: 5227 Enterprise Way, Suite 574, London, UK EC1A 1BB
+Procurement Officer: Marcus Gupta (marcus.gupta@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Pinnacle Industrial Supplies
+Commercial Sales & Fulfillment
+Address: 7807 Technology Parkway, Suite 807, London, UK EC1A 1BB
+Vendor Code: VEN-2543
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Horizon Health Systems Logistics Facility, 6354 Enterprise Way, Suite 145, Los Angeles, CA 90012
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 5 | Unit Rate: $6,800.00 | Extended: $34,000.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 5 | Unit Rate: $1,250.00 | Extended: $6,250.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 18 | Unit Rate: $11,200.00 | Extended: $201,600.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 15 | Unit Rate: $8,500.00 | Extended: $127,500.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 8 | Unit Rate: $1,800.00 | Extended: $14,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $383,750.00
+ESTIMATED TAX & SURCHARGES: $28,781.25
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $413,331.25
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-32052) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Marcus Gupta
+Electronic Signature Verification ID: 0XC575DD69
+Date Authorized: 2023-07-22

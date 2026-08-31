@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-83793
+INVOICE DATE: April 27, 2024
+PAYMENT DUE DATE: June 26, 2024
+PURCHASE ORDER REFERENCE: PO-REF-3014
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 7796 Market Street, Suite 312, Atlanta, GA 30303
+Tax ID / EIN: 40-7881736
+Contact: billing@omnicorpinte.com | Tel: +1-816-555-8537
+
+BILLED TO / CUSTOMER:
+Atlas Manufacturing Co.
+Billing Address: 5917 Silicon Drive, Suite 890, New York, NY 10001
+Shipping Address: 8715 Technology Parkway, Suite 166, Austin, TX 78701
+Customer Account ID: CUST-17957
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 6 | Unit Price: $24,000.00 | Line Total: $144,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 6 | Unit Price: $9,500.00 | Line Total: $57,000.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 1 | Unit Price: $14,500.00 | Line Total: $14,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $215,500.00
+ESTIMATED TAX (8.25%): $17,778.75
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $233,628.75
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 693288872
+Account Number: ****-****-1645
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

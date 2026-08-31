@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-41312
+DATE OF ISSUE: September 08, 2026
+REQUIRED DELIVERY DATE: September 29, 2026
+REQUISITION ID: REQ-81382
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Frontier Renewable Energies
+Corporate Procurement Division
+Address: 1395 Lexington Avenue, Suite 197, London, UK EC1A 1BB
+Procurement Officer: Hannah Gupta (hannah.gupta@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Nexus Enterprise Technologies
+Commercial Sales & Fulfillment
+Address: 5358 Silicon Drive, Suite 366, Denver, CO 80202
+Vendor Code: VEN-5444
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Frontier Renewable Energies Logistics Facility, 6529 Lexington Avenue, Suite 354, Boston, MA 02108
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 3 | Unit Rate: $11,200.00 | Extended: $33,600.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 4 | Unit Rate: $1,800.00 | Extended: $7,200.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 19 | Unit Rate: $14,500.00 | Extended: $275,500.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 13 | Unit Rate: $24,000.00 | Extended: $312,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $628,300.00
+ESTIMATED TAX & SURCHARGES: $47,122.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $676,222.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-41312) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Hannah Gupta
+Electronic Signature Verification ID: 0XAA2ED905
+Date Authorized: 2026-09-08

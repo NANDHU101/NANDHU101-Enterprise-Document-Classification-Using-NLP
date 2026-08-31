@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-33699
+INVOICE DATE: March 09, 2023
+PAYMENT DUE DATE: April 23, 2023
+PURCHASE ORDER REFERENCE: PO-REF-9640
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Quantum Dynamics Corp.
+Billing Address: 990 Lexington Avenue, Suite 873, Chicago, IL 60601
+Tax ID / EIN: 24-1881193
+Contact: billing@quantumdynam.com | Tel: +1-371-555-8602
+
+BILLED TO / CUSTOMER:
+Pinnacle Industrial Supplies
+Billing Address: 6633 Innovation Boulevard, Suite 587, Chicago, IL 60601
+Shipping Address: 8824 Technology Parkway, Suite 799, Atlanta, GA 30303
+Customer Account ID: CUST-61127
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 3 | Unit Price: $3,200.00 | Line Total: $9,600.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 8 | Unit Price: $7,500.00 | Line Total: $60,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $69,600.00
+ESTIMATED TAX (10.00%): $6,960.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $77,060.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 326405706
+Account Number: ****-****-6653
+Swift Code / BIC: QUANUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

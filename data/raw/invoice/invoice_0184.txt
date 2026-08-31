@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-23686
+INVOICE DATE: January 05, 2026
+PAYMENT DUE DATE: February 04, 2026
+PURCHASE ORDER REFERENCE: PO-REF-1859
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Optima Communications Inc.
+Billing Address: 5443 Technology Parkway, Suite 342, San Francisco, CA 94105
+Tax ID / EIN: 62-4354702
+Contact: billing@optimacommun.com | Tel: +1-584-555-4615
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 1304 Innovation Boulevard, Suite 596, Miami, FL 33101
+Shipping Address: 990 Innovation Boulevard, Suite 321, Austin, TX 78701
+Customer Account ID: CUST-89879
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 2 | Unit Price: $1,250.00 | Line Total: $2,500.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 2 | Unit Price: $4,600.00 | Line Total: $9,200.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 4 | Unit Price: $9,500.00 | Line Total: $38,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $49,700.00
+ESTIMATED TAX (10.00%): $4,970.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $55,020.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 347028515
+Account Number: ****-****-2804
+Swift Code / BIC: OPTIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

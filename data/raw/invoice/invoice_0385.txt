@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-77973
+INVOICE DATE: October 01, 2026
+PAYMENT DUE DATE: October 31, 2026
+PURCHASE ORDER REFERENCE: PO-REF-3480
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Atlas Manufacturing Co.
+Billing Address: 660 Lexington Avenue, Suite 247, Singapore, SG 018981
+Tax ID / EIN: 62-1780131
+Contact: billing@atlasmanufac.com | Tel: +1-752-555-7177
+
+BILLED TO / CUSTOMER:
+Horizon Health Systems
+Billing Address: 9905 Lexington Avenue, Suite 273, Los Angeles, CA 90012
+Shipping Address: 2691 Market Street, Suite 457, New York, NY 10001
+Customer Account ID: CUST-39189
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 4 | Unit Price: $8,500.00 | Line Total: $34,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 5 | Unit Price: $3,200.00 | Line Total: $16,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 7 | Unit Price: $1,250.00 | Line Total: $8,750.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 6 | Unit Price: $4,600.00 | Line Total: $27,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $86,350.00
+ESTIMATED TAX (8.25%): $7,123.88
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $93,823.88
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 130598303
+Account Number: ****-****-8708
+Swift Code / BIC: ATLAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

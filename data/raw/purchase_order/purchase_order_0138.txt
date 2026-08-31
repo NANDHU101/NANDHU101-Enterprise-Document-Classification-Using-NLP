@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-17418
+DATE OF ISSUE: December 19, 2026
+REQUIRED DELIVERY DATE: February 17, 2027
+REQUISITION ID: REQ-93137
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Quantum Dynamics Corp.
+Corporate Procurement Division
+Address: 2466 Technology Parkway, Suite 383, Toronto, ON M5H 2N2
+Procurement Officer: Lucas O'Connor (lucas.o'connor@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Nexus Enterprise Technologies
+Commercial Sales & Fulfillment
+Address: 9012 Innovation Boulevard, Suite 701, New York, NY 10001
+Vendor Code: VEN-8776
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Quantum Dynamics Corp. Logistics Facility, 2574 Lexington Avenue, Suite 361, Atlanta, GA 30303
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 9 | Unit Rate: $3,200.00 | Extended: $28,800.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 19 | Unit Rate: $24,000.00 | Extended: $456,000.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 4 | Unit Rate: $11,200.00 | Extended: $44,800.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $529,600.00
+ESTIMATED TAX & SURCHARGES: $39,720.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $569,570.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-17418) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Lucas O'Connor
+Electronic Signature Verification ID: 0XED94B1CC
+Date Authorized: 2026-12-19

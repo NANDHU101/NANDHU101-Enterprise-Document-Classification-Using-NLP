@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-44479
+INVOICE DATE: October 08, 2023
+PAYMENT DUE DATE: November 22, 2023
+PURCHASE ORDER REFERENCE: PO-REF-2423
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Trident Maritime Logistics
+Billing Address: 1313 Lexington Avenue, Suite 422, London, UK EC1A 1BB
+Tax ID / EIN: 14-8270870
+Contact: billing@tridentmarit.com | Tel: +1-302-555-9540
+
+BILLED TO / CUSTOMER:
+Atlas Manufacturing Co.
+Billing Address: 5302 Technology Parkway, Suite 671, Singapore, SG 018981
+Shipping Address: 683 Lexington Avenue, Suite 108, Dallas, TX 75201
+Customer Account ID: CUST-42232
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 4 | Unit Price: $11,200.00 | Line Total: $44,800.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 2 | Unit Price: $8,500.00 | Line Total: $17,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $61,800.00
+ESTIMATED TAX (8.25%): $5,098.50
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $67,048.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 777127299
+Account Number: ****-****-9402
+Swift Code / BIC: TRIDUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

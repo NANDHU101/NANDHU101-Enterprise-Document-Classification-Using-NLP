@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Evergreen Asset Management
+REPORTING PERIOD: Q3 Fiscal Year 2025 (Ended September 07, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2025, Evergreen Asset Management demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $298.11M, reflecting a 23.5% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $298.11M
+Cost of Goods Sold (COGS) & Hosting:               ($155.17M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $142.93M  (Gross Margin: 47.9%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $43.46M
+  - Sales & Marketing (S&M):                        $33.80M
+  - General & Administrative (G&A):                 $19.32M
+Total Operating Expenses:                          ($96.58M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $46.35M  (EBITDA Margin: 15.5%)
+Provision for Corporate Income Taxes:              ($8.34M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $35.80M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.09
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $55.95M
+  - Accounts Receivable (Net of Allowances):        $48.95M
+  - Short-Term Liquid Marketable Securities:        $34.97M
+Total Current Assets:                               $139.87M
+Property, Plant & Equipment, Goodwill, IP:          $517.89M
+TOTAL CONSOLIDATED ASSETS:                          $657.76M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $103.33M
+  - Long-Term Senior Secured Debt Notes:            $165.85M
+TOTAL LIABILITIES:                                  $269.18M
+TOTAL SHAREHOLDERS' EQUITY:                         $388.59M
+TOTAL LIABILITIES AND EQUITY:                       $657.76M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $40.79M. Free Cash Flow (FCF) reached $30.13M after accounting for capital expenditures of $10.66M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Liam Thornton (liam.thornton@corporation.net)
+Date of Filing: 2026-09-07

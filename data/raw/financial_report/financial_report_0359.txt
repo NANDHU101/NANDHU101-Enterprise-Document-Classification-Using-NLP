@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Paramount Financial Advisors
+REPORTING PERIOD: Q4 Fiscal Year 2024 (Ended January 01, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2024, Paramount Financial Advisors demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $200.29M, reflecting a 19.0% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $200.29M
+Cost of Goods Sold (COGS) & Hosting:               ($73.31M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $126.97M  (Gross Margin: 63.4%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $26.16M
+  - Sales & Marketing (S&M):                        $20.35M
+  - General & Administrative (G&A):                 $11.63M
+Total Operating Expenses:                          ($58.14M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $68.84M  (EBITDA Margin: 34.4%)
+Provision for Corporate Income Taxes:              ($12.39M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $54.70M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.17
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $104.60M
+  - Accounts Receivable (Net of Allowances):        $91.53M
+  - Short-Term Liquid Marketable Securities:        $65.38M
+Total Current Assets:                               $261.51M
+Property, Plant & Equipment, Goodwill, IP:          $512.11M
+TOTAL CONSOLIDATED ASSETS:                          $773.62M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $70.33M
+  - Long-Term Senior Secured Debt Notes:            $221.36M
+TOTAL LIABILITIES:                                  $291.69M
+TOTAL SHAREHOLDERS' EQUITY:                         $481.92M
+TOTAL LIABILITIES AND EQUITY:                       $773.62M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $60.58M. Free Cash Flow (FCF) reached $44.74M after accounting for capital expenditures of $15.83M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Fatima Sterling (fatima.sterling@solutions.io)
+Date of Filing: 2026-01-01

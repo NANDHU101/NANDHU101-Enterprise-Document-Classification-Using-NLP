@@ -1,0 +1,47 @@
+STRATEGIC VENDOR PARTNERSHIP AGREEMENT
+================================================================================
+CONTRACT IDENTIFIER: AGR-2022-2837
+EFFECTIVE DATE: November 03, 2023
+EXPIRATION DATE: October 18, 2026
+
+THIS AGREEMENT is entered into as of the Effective Date by and between:
+1. PARTY A / CLIENT: Trident Maritime Logistics, having its principal place of business at 8388 Enterprise Way, Suite 418, Atlanta, GA 30303 ("Client"), and
+2. PARTY B / SERVICE PROVIDER: Horizon Health Systems, having its principal office at 6014 Enterprise Way, Suite 565, Chicago, IL 60601 ("Provider").
+
+RECITALS:
+WHEREAS, Client desires to retain Provider to furnish enterprise technical services and intellectual deliverables, and Provider possesses the requisite expertise, personnel, and facilities to perform such obligations;
+
+NOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:
+
+SECTION 1. SCOPE OF SERVICES & DELIVERABLES
+Provider shall render professional technical execution, architecture, and deployment services as outlined in subsequent Statements of Work (SOW). All work product shall comply with strict industry standards and benchmarks.
+
+SECTION 2. COMPENSATION AND PAYMENT TERMS
+Client agrees to pay Provider a total contract baseline fee of $120,000.00 payable in quarterly disbursements upon milestone verification. Invoices are payable within thirty (30) calendar days of formal acceptance.
+
+SECTION 3. CONFIDENTIALITY AND PROPRIETARY RIGHTS
+Both parties acknowledge that in the course of performance, they may receive confidential and proprietary trade secret information. Each party covenants to hold such information in strict confidence and not disclose it to unauthorized third parties for a period of five (5) years following termination.
+
+SECTION 4. INTELLECTUAL PROPERTY INDEMNIFICATION
+All custom deliverables created exclusively for Client under this Agreement shall constitute "work made for hire" and become Client's exclusive property upon full payment. Provider warrants that deliverables do not infringe any third-party patents, copyrights, or trade secrets.
+
+SECTION 5. LIMITATION OF LIABILITY
+Except for breaches of Section 3 (Confidentiality) or indemnification obligations, neither party's aggregate liability arising under this Agreement shall exceed the total fees paid under this Agreement during the preceding twelve (12) months.
+
+SECTION 6. TERMINATION
+Either party may terminate this Agreement for material breach upon thirty (30) days prior written notice if such breach remains uncured. In the event of bankruptcy or insolvency, termination is immediate.
+
+SECTION 7. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement shall be governed by, construed, and enforced in accordance with the substantive laws of the State of Delaware, without regard to conflict of law principles. Any unresolved disputes shall be submitted to binding arbitration under the rules of the American Arbitration Association (AAA).
+
+IN WITNESS WHEREOF, the authorized representatives of the parties have executed this Agreement.
+
+FOR: Trident Maritime Logistics
+Signature: /s/ Lucas Nakamura
+Name: Lucas Nakamura | Title: Chief Executive Officer / Vice President
+Date: 2023-11-03
+
+FOR: Horizon Health Systems
+Signature: /s/ Kavita Gupta
+Name: Kavita Gupta | Title: Managing Director / General Counsel
+Date: 2023-11-03

@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-35198
+INVOICE DATE: March 11, 2025
+PAYMENT DUE DATE: May 10, 2025
+PURCHASE ORDER REFERENCE: PO-REF-3784
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Nexus Enterprise Technologies
+Billing Address: 2678 Lexington Avenue, Suite 816, Toronto, ON M5H 2N2
+Tax ID / EIN: 75-2612629
+Contact: billing@nexusenterpr.com | Tel: +1-708-555-4666
+
+BILLED TO / CUSTOMER:
+Vanguard Software Solutions LLC
+Billing Address: 4748 Market Street, Suite 446, Atlanta, GA 30303
+Shipping Address: 2767 Lexington Avenue, Suite 563, Denver, CO 80202
+Customer Account ID: CUST-57022
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 5 | Unit Price: $24,000.00 | Line Total: $120,000.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 10 | Unit Price: $7,500.00 | Line Total: $75,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $195,000.00
+ESTIMATED TAX (5.00%): $9,750.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $205,100.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 750867643
+Account Number: ****-****-5259
+Swift Code / BIC: NEXUUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

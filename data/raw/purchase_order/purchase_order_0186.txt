@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-94268
+DATE OF ISSUE: June 18, 2026
+REQUIRED DELIVERY DATE: July 18, 2026
+REQUISITION ID: REQ-70807
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Atlas Manufacturing Co.
+Corporate Procurement Division
+Address: 7798 Lexington Avenue, Suite 497, Sydney, NSW 2000
+Procurement Officer: Chen Kovacs (chen.kovacs@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+BlueStone Capital Partners
+Commercial Sales & Fulfillment
+Address: 8674 Wall Street, Suite 530, Denver, CO 80202
+Vendor Code: VEN-1518
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Atlas Manufacturing Co. Logistics Facility, 7013 Silicon Drive, Suite 313, London, UK EC1A 1BB
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 13 | Unit Rate: $3,200.00 | Extended: $41,600.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 10 | Unit Rate: $14,500.00 | Extended: $145,000.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 11 | Unit Rate: $8,500.00 | Extended: $93,500.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 5 | Unit Rate: $1,800.00 | Extended: $9,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $289,100.00
+ESTIMATED TAX & SURCHARGES: $21,682.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $311,582.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-94268) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Chen Kovacs
+Electronic Signature Verification ID: 0XDA4000C5
+Date Authorized: 2026-06-18

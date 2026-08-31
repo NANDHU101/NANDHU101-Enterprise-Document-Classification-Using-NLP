@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-68168
+DATE OF ISSUE: May 11, 2023
+REQUIRED DELIVERY DATE: June 10, 2023
+REQUISITION ID: REQ-52823
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+OmniCorp International
+Corporate Procurement Division
+Address: 9540 Innovation Boulevard, Suite 102, Sydney, NSW 2000
+Procurement Officer: Fatima Kovacs (fatima.kovacs@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Pinnacle Industrial Supplies
+Commercial Sales & Fulfillment
+Address: 6052 Technology Parkway, Suite 241, New York, NY 10001
+Vendor Code: VEN-7297
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: OmniCorp International Logistics Facility, 1307 Lexington Avenue, Suite 408, Los Angeles, CA 90012
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 17 | Unit Rate: $7,500.00 | Extended: $127,500.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 14 | Unit Rate: $24,000.00 | Extended: $336,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 15 | Unit Rate: $1,800.00 | Extended: $27,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $490,500.00
+ESTIMATED TAX & SURCHARGES: $36,787.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $527,537.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-68168) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Fatima Kovacs
+Electronic Signature Verification ID: 0X1435AA87
+Date Authorized: 2023-05-11

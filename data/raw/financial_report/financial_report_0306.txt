@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: BlueStone Capital Partners
+REPORTING PERIOD: Q4 Fiscal Year 2022 (Ended July 10, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2022, BlueStone Capital Partners demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $341.03M, reflecting a 12.8% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $341.03M
+Cost of Goods Sold (COGS) & Hosting:               ($151.85M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $189.18M  (Gross Margin: 55.5%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $49.61M
+  - Sales & Marketing (S&M):                        $38.58M
+  - General & Administrative (G&A):                 $22.05M
+Total Operating Expenses:                          ($110.24M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $78.94M  (EBITDA Margin: 23.1%)
+Provision for Corporate Income Taxes:              ($14.21M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $65.79M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.40
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $57.32M
+  - Accounts Receivable (Net of Allowances):        $50.15M
+  - Short-Term Liquid Marketable Securities:        $35.82M
+Total Current Assets:                               $143.29M
+Property, Plant & Equipment, Goodwill, IP:          $529.72M
+TOTAL CONSOLIDATED ASSETS:                          $673.01M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $72.31M
+  - Long-Term Senior Secured Debt Notes:            $240.48M
+TOTAL LIABILITIES:                                  $312.79M
+TOTAL SHAREHOLDERS' EQUITY:                         $360.23M
+TOTAL LIABILITIES AND EQUITY:                       $673.01M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $69.46M. Free Cash Flow (FCF) reached $51.31M after accounting for capital expenditures of $18.16M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Marcus Al-Mansoor (marcus.al-mansoor@solutions.io)
+Date of Filing: 2026-07-10

@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-14244
+DATE OF ISSUE: February 06, 2025
+REQUIRED DELIVERY DATE: February 27, 2025
+REQUISITION ID: REQ-34167
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 6612 Wall Street, Suite 179, Denver, CO 80202
+Procurement Officer: Sophia Washington (sophia.washington@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Summit Biotech Labs
+Commercial Sales & Fulfillment
+Address: 1092 Innovation Boulevard, Suite 125, Los Angeles, CA 90012
+Vendor Code: VEN-2170
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 7482 Innovation Boulevard, Suite 877, Sydney, NSW 2000
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 2 | Unit Rate: $7,500.00 | Extended: $15,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 7 | Unit Rate: $3,200.00 | Extended: $22,400.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 15 | Unit Rate: $18,500.00 | Extended: $277,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $314,900.00
+ESTIMATED TAX & SURCHARGES: $23,617.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $339,317.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-14244) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Sophia Washington
+Electronic Signature Verification ID: 0X14F299EF
+Date Authorized: 2025-02-06

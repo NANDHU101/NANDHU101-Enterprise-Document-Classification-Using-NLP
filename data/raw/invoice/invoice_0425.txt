@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-82093
+INVOICE DATE: March 24, 2023
+PAYMENT DUE DATE: April 23, 2023
+PURCHASE ORDER REFERENCE: PO-REF-2113
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+AeroTech Aerospace Industries
+Billing Address: 2594 Enterprise Way, Suite 742, New York, NY 10001
+Tax ID / EIN: 89-5721396
+Contact: billing@aerotechaero.com | Tel: +1-472-555-7132
+
+BILLED TO / CUSTOMER:
+Apex Global Logistics Inc.
+Billing Address: 8470 Innovation Boulevard, Suite 306, Austin, TX 78701
+Shipping Address: 4298 Wall Street, Suite 434, Seattle, WA 98101
+Customer Account ID: CUST-44123
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 10 | Unit Price: $14,500.00 | Line Total: $145,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 8 | Unit Price: $6,800.00 | Line Total: $54,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $199,400.00
+ESTIMATED TAX (5.00%): $9,970.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $209,720.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 526470378
+Account Number: ****-****-4486
+Swift Code / BIC: AEROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

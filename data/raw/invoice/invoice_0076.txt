@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-41722
+INVOICE DATE: September 10, 2026
+PAYMENT DUE DATE: October 10, 2026
+PURCHASE ORDER REFERENCE: PO-REF-5139
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+AeroTech Aerospace Industries
+Billing Address: 9327 Lexington Avenue, Suite 762, Dallas, TX 75201
+Tax ID / EIN: 61-6563269
+Contact: billing@aerotechaero.com | Tel: +1-640-555-2735
+
+BILLED TO / CUSTOMER:
+OmniCorp International
+Billing Address: 272 Market Street, Suite 327, Chicago, IL 60601
+Shipping Address: 8466 Lexington Avenue, Suite 671, Los Angeles, CA 90012
+Customer Account ID: CUST-86089
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 9 | Unit Price: $1,800.00 | Line Total: $16,200.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 9 | Unit Price: $8,500.00 | Line Total: $76,500.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 7 | Unit Price: $4,600.00 | Line Total: $32,200.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 9 | Unit Price: $7,500.00 | Line Total: $67,500.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 1 | Unit Price: $6,800.00 | Line Total: $6,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $199,200.00
+ESTIMATED TAX (8.25%): $16,434.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $215,634.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 278604592
+Account Number: ****-****-1725
+Swift Code / BIC: AEROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

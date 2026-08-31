@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-86426
+DATE OF ISSUE: September 21, 2026
+REQUIRED DELIVERY DATE: November 20, 2026
+REQUISITION ID: REQ-50048
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Evergreen Asset Management
+Corporate Procurement Division
+Address: 2177 Wall Street, Suite 746, Dallas, TX 75201
+Procurement Officer: Mei Chen (mei.chen@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Atlas Manufacturing Co.
+Commercial Sales & Fulfillment
+Address: 2537 Wall Street, Suite 487, New York, NY 10001
+Vendor Code: VEN-7957
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Evergreen Asset Management Logistics Facility, 3011 Enterprise Way, Suite 292, London, UK EC1A 1BB
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 4 | Unit Rate: $14,500.00 | Extended: $58,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 20 | Unit Rate: $6,800.00 | Extended: $136,000.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 10 | Unit Rate: $9,500.00 | Extended: $95,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 4 | Unit Rate: $1,800.00 | Extended: $7,200.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $296,200.00
+ESTIMATED TAX & SURCHARGES: $22,215.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $318,665.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-86426) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mei Chen
+Electronic Signature Verification ID: 0X55292253
+Date Authorized: 2026-09-21

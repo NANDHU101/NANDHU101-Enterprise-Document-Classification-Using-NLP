@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: OmniCorp International
+REPORTING PERIOD: Q1 Fiscal Year 2024 (Ended December 06, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2024, OmniCorp International demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $355.30M, reflecting a 9.5% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $355.30M
+Cost of Goods Sold (COGS) & Hosting:               ($153.24M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $202.06M  (Gross Margin: 56.9%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $52.10M
+  - Sales & Marketing (S&M):                        $40.52M
+  - General & Administrative (G&A):                 $23.16M
+Total Operating Expenses:                          ($115.78M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $86.28M  (EBITDA Margin: 24.3%)
+Provision for Corporate Income Taxes:              ($15.53M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $62.87M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.30
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $111.64M
+  - Accounts Receivable (Net of Allowances):        $97.69M
+  - Short-Term Liquid Marketable Securities:        $69.78M
+Total Current Assets:                               $279.11M
+Property, Plant & Equipment, Goodwill, IP:          $564.52M
+TOTAL CONSOLIDATED ASSETS:                          $843.63M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $86.18M
+  - Long-Term Senior Secured Debt Notes:            $100.30M
+TOTAL LIABILITIES:                                  $186.49M
+TOTAL SHAREHOLDERS' EQUITY:                         $657.14M
+TOTAL LIABILITIES AND EQUITY:                       $843.63M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $75.93M. Free Cash Flow (FCF) reached $56.08M after accounting for capital expenditures of $19.85M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Mateo Sinclair (mateo.sinclair@enterprise.com)
+Date of Filing: 2025-12-06

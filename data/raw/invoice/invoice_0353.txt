@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-43166
+INVOICE DATE: July 04, 2026
+PAYMENT DUE DATE: July 19, 2026
+PURCHASE ORDER REFERENCE: PO-REF-5492
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+AeroTech Aerospace Industries
+Billing Address: 2609 Lexington Avenue, Suite 281, London, UK EC1A 1BB
+Tax ID / EIN: 26-2389566
+Contact: billing@aerotechaero.com | Tel: +1-629-555-2956
+
+BILLED TO / CUSTOMER:
+Evergreen Asset Management
+Billing Address: 1018 Innovation Boulevard, Suite 827, Dallas, TX 75201
+Shipping Address: 1121 Wall Street, Suite 657, San Francisco, CA 94105
+Customer Account ID: CUST-46369
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 10 | Unit Price: $6,800.00 | Line Total: $68,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 8 | Unit Price: $4,600.00 | Line Total: $36,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $104,800.00
+ESTIMATED TAX (10.00%): $10,480.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $115,430.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 496783962
+Account Number: ****-****-1472
+Swift Code / BIC: AEROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

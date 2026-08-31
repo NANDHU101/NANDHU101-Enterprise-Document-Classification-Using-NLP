@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Horizon Health Systems
+REPORTING PERIOD: Q4 Fiscal Year 2022 (Ended April 15, 2024)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2022, Horizon Health Systems demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $290.30M, reflecting a 11.1% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $290.30M
+Cost of Goods Sold (COGS) & Hosting:               ($153.98M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $136.32M  (Gross Margin: 47.0%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $40.47M
+  - Sales & Marketing (S&M):                        $31.48M
+  - General & Administrative (G&A):                 $17.99M
+Total Operating Expenses:                          ($89.93M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $46.39M  (EBITDA Margin: 16.0%)
+Provision for Corporate Income Taxes:              ($8.35M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $37.94M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.47
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $62.62M
+  - Accounts Receivable (Net of Allowances):        $54.79M
+  - Short-Term Liquid Marketable Securities:        $39.14M
+Total Current Assets:                               $156.55M
+Property, Plant & Equipment, Goodwill, IP:          $580.06M
+TOTAL CONSOLIDATED ASSETS:                          $736.61M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $40.22M
+  - Long-Term Senior Secured Debt Notes:            $105.49M
+TOTAL LIABILITIES:                                  $145.72M
+TOTAL SHAREHOLDERS' EQUITY:                         $590.89M
+TOTAL LIABILITIES AND EQUITY:                       $736.61M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $40.82M. Free Cash Flow (FCF) reached $30.15M after accounting for capital expenditures of $10.67M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Marcus O'Connor (marcus.o'connor@corporation.net)
+Date of Filing: 2024-04-15

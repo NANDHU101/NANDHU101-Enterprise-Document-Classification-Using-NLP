@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Evergreen Asset Management
+REPORTING PERIOD: Q3 Fiscal Year 2025 (Ended July 14, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2025, Evergreen Asset Management demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $437.29M, reflecting a 18.2% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $437.29M
+Cost of Goods Sold (COGS) & Hosting:               ($224.17M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $213.12M  (Gross Margin: 48.7%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $58.10M
+  - Sales & Marketing (S&M):                        $45.19M
+  - General & Administrative (G&A):                 $25.82M
+Total Operating Expenses:                          ($129.11M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $84.00M  (EBITDA Margin: 19.2%)
+Provision for Corporate Income Taxes:              ($15.12M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $66.51M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.81
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $73.43M
+  - Accounts Receivable (Net of Allowances):        $64.25M
+  - Short-Term Liquid Marketable Securities:        $45.89M
+Total Current Assets:                               $183.58M
+Property, Plant & Equipment, Goodwill, IP:          $257.67M
+TOTAL CONSOLIDATED ASSETS:                          $441.24M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $47.44M
+  - Long-Term Senior Secured Debt Notes:            $198.46M
+TOTAL LIABILITIES:                                  $245.91M
+TOTAL SHAREHOLDERS' EQUITY:                         $195.34M
+TOTAL LIABILITIES AND EQUITY:                       $441.24M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $73.92M. Free Cash Flow (FCF) reached $54.60M after accounting for capital expenditures of $19.32M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Chen Gupta (chen.gupta@enterprise.com)
+Date of Filing: 2023-07-14

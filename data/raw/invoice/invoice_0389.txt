@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-99204
+INVOICE DATE: February 04, 2023
+PAYMENT DUE DATE: March 06, 2023
+PURCHASE ORDER REFERENCE: PO-REF-4634
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Paramount Financial Advisors
+Billing Address: 3807 Silicon Drive, Suite 869, Sydney, NSW 2000
+Tax ID / EIN: 29-8113803
+Contact: billing@paramountfin.com | Tel: +1-407-555-5561
+
+BILLED TO / CUSTOMER:
+Starlight Media Group
+Billing Address: 901 Innovation Boulevard, Suite 499, Chicago, IL 60601
+Shipping Address: 8648 Innovation Boulevard, Suite 587, Sydney, NSW 2000
+Customer Account ID: CUST-71342
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 9 | Unit Price: $9,500.00 | Line Total: $85,500.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 1 | Unit Price: $7,500.00 | Line Total: $7,500.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 9 | Unit Price: $3,200.00 | Line Total: $28,800.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 6 | Unit Price: $6,800.00 | Line Total: $40,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $162,600.00
+ESTIMATED TAX (8.00%): $13,008.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $175,758.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 830570612
+Account Number: ****-****-3713
+Swift Code / BIC: PARAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

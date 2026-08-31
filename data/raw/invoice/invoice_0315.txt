@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-53997
+INVOICE DATE: October 01, 2025
+PAYMENT DUE DATE: November 15, 2025
+PURCHASE ORDER REFERENCE: PO-REF-8415
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+BlueStone Capital Partners
+Billing Address: 3708 Lexington Avenue, Suite 465, Austin, TX 78701
+Tax ID / EIN: 73-1518494
+Contact: billing@bluestonecap.com | Tel: +1-450-555-8056
+
+BILLED TO / CUSTOMER:
+OmniCorp International
+Billing Address: 5988 Technology Parkway, Suite 191, London, UK EC1A 1BB
+Shipping Address: 3275 Innovation Boulevard, Suite 210, Dallas, TX 75201
+Customer Account ID: CUST-45903
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - AI Model Fine-tuning & Production Deployment | Qty: 8 | Unit Price: $18,500.00 | Line Total: $148,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 1 | Unit Price: $4,600.00 | Line Total: $4,600.00
+  - Annual ERP Software Subscription & Support | Qty: 6 | Unit Price: $24,000.00 | Line Total: $144,000.00
+  - Data Warehouse ETL Migration Consulting | Qty: 5 | Unit Price: $11,200.00 | Line Total: $56,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $352,600.00
+ESTIMATED TAX (8.25%): $29,089.50
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $382,189.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 258806824
+Account Number: ****-****-7722
+Swift Code / BIC: BLUEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-64358
+DATE OF ISSUE: February 22, 2025
+REQUIRED DELIVERY DATE: March 24, 2025
+REQUISITION ID: REQ-28837
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Vanguard Software Solutions LLC
+Corporate Procurement Division
+Address: 3404 Technology Parkway, Suite 516, Los Angeles, CA 90012
+Procurement Officer: Liam Novak (liam.novak@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Evergreen Asset Management
+Commercial Sales & Fulfillment
+Address: 8855 Innovation Boulevard, Suite 624, New York, NY 10001
+Vendor Code: VEN-4823
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Vanguard Software Solutions LLC Logistics Facility, 5314 Silicon Drive, Suite 142, Denver, CO 80202
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 10 | Unit Rate: $3,200.00 | Extended: $32,000.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 4 | Unit Rate: $24,000.00 | Extended: $96,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 18 | Unit Rate: $18,500.00 | Extended: $333,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $461,000.00
+ESTIMATED TAX & SURCHARGES: $34,575.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $496,375.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-64358) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Liam Novak
+Electronic Signature Verification ID: 0XCAEDB77C
+Date Authorized: 2025-02-22

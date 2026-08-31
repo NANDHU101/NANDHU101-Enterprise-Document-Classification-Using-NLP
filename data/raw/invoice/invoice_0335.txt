@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-79174
+INVOICE DATE: May 28, 2026
+PAYMENT DUE DATE: July 27, 2026
+PURCHASE ORDER REFERENCE: PO-REF-1842
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Summit Biotech Labs
+Billing Address: 5866 Enterprise Way, Suite 178, Los Angeles, CA 90012
+Tax ID / EIN: 56-9122764
+Contact: billing@summitbiotec.com | Tel: +1-819-555-4774
+
+BILLED TO / CUSTOMER:
+Atlas Manufacturing Co.
+Billing Address: 7455 Silicon Drive, Suite 335, Atlanta, GA 30303
+Shipping Address: 9428 Silicon Drive, Suite 228, Singapore, SG 018981
+Customer Account ID: CUST-80466
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 6 | Unit Price: $11,200.00 | Line Total: $67,200.00
+  - Annual ERP Software Subscription & Support | Qty: 4 | Unit Price: $24,000.00 | Line Total: $96,000.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 6 | Unit Price: $14,500.00 | Line Total: $87,000.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 4 | Unit Price: $18,500.00 | Line Total: $74,000.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 8 | Unit Price: $7,500.00 | Line Total: $60,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $384,200.00
+ESTIMATED TAX (8.25%): $31,696.50
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $415,896.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 488566940
+Account Number: ****-****-2305
+Swift Code / BIC: SUMMUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Synergy Global Trading Ltd.
+REPORTING PERIOD: Q3 Fiscal Year 2023 (Ended March 17, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2023, Synergy Global Trading Ltd. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $210.43M, reflecting a 12.5% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $210.43M
+Cost of Goods Sold (COGS) & Hosting:               ($98.74M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $111.69M  (Gross Margin: 53.1%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $21.27M
+  - Sales & Marketing (S&M):                        $16.54M
+  - General & Administrative (G&A):                 $9.45M
+Total Operating Expenses:                          ($47.27M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $64.42M  (EBITDA Margin: 30.6%)
+Provision for Corporate Income Taxes:              ($11.60M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $50.57M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.14
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $66.45M
+  - Accounts Receivable (Net of Allowances):        $58.15M
+  - Short-Term Liquid Marketable Securities:        $41.53M
+Total Current Assets:                               $166.14M
+Property, Plant & Equipment, Goodwill, IP:          $332.61M
+TOTAL CONSOLIDATED ASSETS:                          $498.75M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $45.10M
+  - Long-Term Senior Secured Debt Notes:            $257.24M
+TOTAL LIABILITIES:                                  $302.34M
+TOTAL SHAREHOLDERS' EQUITY:                         $196.40M
+TOTAL LIABILITIES AND EQUITY:                       $498.75M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $56.69M. Free Cash Flow (FCF) reached $41.87M after accounting for capital expenditures of $14.82M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Chen Novak (chen.novak@corporation.net)
+Date of Filing: 2026-03-17

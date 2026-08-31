@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-55919
+INVOICE DATE: August 05, 2024
+PAYMENT DUE DATE: September 04, 2024
+PURCHASE ORDER REFERENCE: PO-REF-5902
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Crestline Retail Distribution
+Billing Address: 3619 Innovation Boulevard, Suite 478, San Francisco, CA 94105
+Tax ID / EIN: 96-9829103
+Contact: billing@crestlineret.com | Tel: +1-612-555-9502
+
+BILLED TO / CUSTOMER:
+Summit Biotech Labs
+Billing Address: 6568 Silicon Drive, Suite 698, Chicago, IL 60601
+Shipping Address: 8272 Lexington Avenue, Suite 550, Atlanta, GA 30303
+Customer Account ID: CUST-74165
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 6 | Unit Price: $9,500.00 | Line Total: $57,000.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 8 | Unit Price: $14,500.00 | Line Total: $116,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 2 | Unit Price: $8,500.00 | Line Total: $17,000.00
+  - Data Warehouse ETL Migration Consulting | Qty: 3 | Unit Price: $11,200.00 | Line Total: $33,600.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 7 | Unit Price: $18,500.00 | Line Total: $129,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $353,100.00
+ESTIMATED TAX (10.00%): $35,310.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $388,410.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 239654428
+Account Number: ****-****-8802
+Swift Code / BIC: CRESUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

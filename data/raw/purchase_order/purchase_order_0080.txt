@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-54752
+DATE OF ISSUE: October 30, 2023
+REQUIRED DELIVERY DATE: November 20, 2023
+REQUISITION ID: REQ-46524
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Horizon Health Systems
+Corporate Procurement Division
+Address: 1114 Lexington Avenue, Suite 147, Singapore, SG 018981
+Procurement Officer: Rachel Moretti (rachel.moretti@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Apex Global Logistics Inc.
+Commercial Sales & Fulfillment
+Address: 5950 Silicon Drive, Suite 549, Austin, TX 78701
+Vendor Code: VEN-9798
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Horizon Health Systems Logistics Facility, 1130 Market Street, Suite 476, Sydney, NSW 2000
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 12 | Unit Rate: $7,500.00 | Extended: $90,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 15 | Unit Rate: $1,800.00 | Extended: $27,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 8 | Unit Rate: $18,500.00 | Extended: $148,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $265,000.00
+ESTIMATED TAX & SURCHARGES: $19,875.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $285,125.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-54752) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Rachel Moretti
+Electronic Signature Verification ID: 0X6352E578
+Date Authorized: 2023-10-30

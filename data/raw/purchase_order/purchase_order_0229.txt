@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-87539
+DATE OF ISSUE: December 23, 2025
+REQUIRED DELIVERY DATE: January 22, 2026
+REQUISITION ID: REQ-69015
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Horizon Health Systems
+Corporate Procurement Division
+Address: 8715 Lexington Avenue, Suite 764, Los Angeles, CA 90012
+Procurement Officer: Kavita Al-Mansoor (kavita.al-mansoor@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+OmniCorp International
+Commercial Sales & Fulfillment
+Address: 8014 Market Street, Suite 773, Boston, MA 02108
+Vendor Code: VEN-9956
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Horizon Health Systems Logistics Facility, 4853 Market Street, Suite 634, Atlanta, GA 30303
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 18 | Unit Rate: $11,200.00 | Extended: $201,600.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 17 | Unit Rate: $1,800.00 | Extended: $30,600.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 4 | Unit Rate: $4,600.00 | Extended: $18,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $250,600.00
+ESTIMATED TAX & SURCHARGES: $18,795.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $270,195.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-87539) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Kavita Al-Mansoor
+Electronic Signature Verification ID: 0X1CAA73C9
+Date Authorized: 2025-12-23

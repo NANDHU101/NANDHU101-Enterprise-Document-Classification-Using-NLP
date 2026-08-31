@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-42653
+DATE OF ISSUE: April 27, 2023
+REQUIRED DELIVERY DATE: May 18, 2023
+REQUISITION ID: REQ-40800
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Optima Communications Inc.
+Corporate Procurement Division
+Address: 575 Technology Parkway, Suite 833, Chicago, IL 60601
+Procurement Officer: Liam Gupta (liam.gupta@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Frontier Renewable Energies
+Commercial Sales & Fulfillment
+Address: 2259 Market Street, Suite 653, Austin, TX 78701
+Vendor Code: VEN-5849
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Optima Communications Inc. Logistics Facility, 7611 Market Street, Suite 695, Toronto, ON M5H 2N2
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 9 | Unit Rate: $8,500.00 | Extended: $76,500.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 20 | Unit Rate: $3,200.00 | Extended: $64,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $140,500.00
+ESTIMATED TAX & SURCHARGES: $10,537.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $151,837.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-42653) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Liam Gupta
+Electronic Signature Verification ID: 0XDF3B5AA8
+Date Authorized: 2023-04-27

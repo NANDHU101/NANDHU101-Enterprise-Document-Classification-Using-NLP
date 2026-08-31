@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-19225
+DATE OF ISSUE: August 29, 2025
+REQUIRED DELIVERY DATE: September 12, 2025
+REQUISITION ID: REQ-73636
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Vanguard Software Solutions LLC
+Corporate Procurement Division
+Address: 225 Market Street, Suite 708, New York, NY 10001
+Procurement Officer: Dmitri Vance (dmitri.vance@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Evergreen Asset Management
+Commercial Sales & Fulfillment
+Address: 9478 Wall Street, Suite 239, Toronto, ON M5H 2N2
+Vendor Code: VEN-5894
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Vanguard Software Solutions LLC Logistics Facility, 8789 Enterprise Way, Suite 283, Chicago, IL 60601
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 6 | Unit Rate: $14,500.00 | Extended: $87,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 5 | Unit Rate: $1,800.00 | Extended: $9,000.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 18 | Unit Rate: $11,200.00 | Extended: $201,600.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 20 | Unit Rate: $6,800.00 | Extended: $136,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 10 | Unit Rate: $18,500.00 | Extended: $185,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $618,600.00
+ESTIMATED TAX & SURCHARGES: $46,395.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $665,445.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-19225) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri Vance
+Electronic Signature Verification ID: 0X1C0575AB
+Date Authorized: 2025-08-29

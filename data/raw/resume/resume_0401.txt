@@ -1,0 +1,43 @@
+CURRICULUM VITAE / RESUME
+================================================================================
+RACHEL KIM
+New York, NY | Phone: +1 (338) 717-4843 | Email: rachel.kim@solutions.io
+LinkedIn: linkedin.com/in/rachel-kim-899 | GitHub: github.com/rachelkim | Portfolio: rachelkimdev.io
+
+PROFESSIONAL SUMMARY:
+Results-driven Corporate Financial & Quantitative Analyst with over 8 years of experience architecting large-scale distributed systems, machine learning pipelines, and cloud-native infrastructure. Proven track record of optimizing system throughput, reducing latency, and delivering multi-million-dollar software initiatives.
+
+CORE TECHNICAL COMPETENCIES:
+* Languages & Frameworks: Kubernetes, Git, PostgreSQL, PyTorch, System Design, TensorFlow, Spark, Budget Allocation, Market Analysis, Strategic Planning
+* Tools & Infrastructure: Docker, Kubernetes, Terraform, Helm, Prometheus, Grafana, PostgreSQL, Redis, Apache Kafka
+* Methodologies: Agile/Scrum, Test-Driven Development (TDD), CI/CD, MLOps, Zero-Trust Architecture
+
+PROFESSIONAL WORK EXPERIENCE:
+
+Starlight Media Group — New York, NY
+Position: Lead / Staff Corporate Financial (2021 – Present)
+- Architected enterprise-grade microservices handling 62M daily requests with 99.99% uptime.
+- Spearheaded the design and deployment of automated end-to-end NLP and data processing pipelines, reducing operational latency by 28%.
+- Mentored a cross-functional engineering team of 12 developers and championed best practices in code quality and automated testing.
+- Partnered with executive leadership to define technical roadmaps, quarterly OKRs, and system scalability goals.
+
+BlueStone Capital Partners — Remote / Hybrid
+Position: Senior Software / Data Engineer (2019 – 2021)
+- Built high-throughput ETL data streaming pipelines utilizing Apache Spark, Kafka, and Python to ingest 5TB+ daily telemetry.
+- Implemented automated monitoring, alerting, and automated rollback strategies using Prometheus and Kubernetes.
+- Improved database indexing and caching layers, cutting average API response times from 450ms to 65ms.
+
+OmniCorp International — New York, NY
+Position: Software Engineer (2017 – 2019)
+- Developed customer-facing REST APIs and reactive web interfaces using modern frameworks.
+- Authored comprehensive unit and integration test suites, increasing code coverage from 62% to 94%.
+
+EDUCATION:
+- Juris Doctor (JD) in Corporate Law & Intellectual Property | University of Texas at Austin (Class of 2017)
+- Juris Doctor (JD) in Corporate Law & Intellectual Property | Massachusetts Institute of Technology (MIT) (Class of 2014)
+
+CERTIFICATIONS & HONORS:
+- AWS Certified Solutions Architect – Professional (SAP-C02)
+- Certified Kubernetes Administrator (CKA) - Cloud Native Computing Foundation
+- First Place Winner: Enterprise Hackathon 2024
+- Published Co-author: "Scalable Text Classification for Enterprise Document Pipelines"

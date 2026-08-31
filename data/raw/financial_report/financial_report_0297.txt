@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: OmniCorp International
+REPORTING PERIOD: Q4 Fiscal Year 2022 (Ended March 15, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2022, OmniCorp International demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $315.22M, reflecting a 15.7% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $315.22M
+Cost of Goods Sold (COGS) & Hosting:               ($147.91M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $167.31M  (Gross Margin: 53.1%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $29.40M
+  - Sales & Marketing (S&M):                        $22.87M
+  - General & Administrative (G&A):                 $13.07M
+Total Operating Expenses:                          ($65.34M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $101.98M  (EBITDA Margin: 32.4%)
+Provision for Corporate Income Taxes:              ($18.36M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $81.78M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.90
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $57.56M
+  - Accounts Receivable (Net of Allowances):        $50.36M
+  - Short-Term Liquid Marketable Securities:        $35.97M
+Total Current Assets:                               $143.90M
+Property, Plant & Equipment, Goodwill, IP:          $591.57M
+TOTAL CONSOLIDATED ASSETS:                          $735.47M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $76.85M
+  - Long-Term Senior Secured Debt Notes:            $211.15M
+TOTAL LIABILITIES:                                  $288.00M
+TOTAL SHAREHOLDERS' EQUITY:                         $447.47M
+TOTAL LIABILITIES AND EQUITY:                       $735.47M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $89.74M. Free Cash Flow (FCF) reached $66.28M after accounting for capital expenditures of $23.45M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Priya Sterling (priya.sterling@solutions.io)
+Date of Filing: 2026-03-15

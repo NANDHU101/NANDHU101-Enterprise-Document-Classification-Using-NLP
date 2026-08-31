@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-50380
+INVOICE DATE: April 02, 2025
+PAYMENT DUE DATE: May 02, 2025
+PURCHASE ORDER REFERENCE: PO-REF-1406
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Vanguard Software Solutions LLC
+Billing Address: 5306 Enterprise Way, Suite 623, Miami, FL 33101
+Tax ID / EIN: 17-7057663
+Contact: billing@vanguardsoft.com | Tel: +1-607-555-3423
+
+BILLED TO / CUSTOMER:
+Horizon Health Systems
+Billing Address: 7106 Wall Street, Suite 481, Atlanta, GA 30303
+Shipping Address: 299 Wall Street, Suite 459, Boston, MA 02108
+Customer Account ID: CUST-50381
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 10 | Unit Price: $11,200.00 | Line Total: $112,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 9 | Unit Price: $8,500.00 | Line Total: $76,500.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 4 | Unit Price: $6,800.00 | Line Total: $27,200.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 5 | Unit Price: $1,250.00 | Line Total: $6,250.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 4 | Unit Price: $14,500.00 | Line Total: $58,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $279,950.00
+ESTIMATED TAX (5.00%): $13,997.50
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $293,947.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 308789137
+Account Number: ****-****-9035
+Swift Code / BIC: VANGUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

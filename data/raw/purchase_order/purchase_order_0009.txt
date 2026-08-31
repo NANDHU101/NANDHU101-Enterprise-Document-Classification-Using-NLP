@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-86865
+DATE OF ISSUE: June 23, 2026
+REQUIRED DELIVERY DATE: August 22, 2026
+REQUISITION ID: REQ-37413
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Optima Communications Inc.
+Corporate Procurement Division
+Address: 1240 Enterprise Way, Suite 277, Seattle, WA 98101
+Procurement Officer: David Sinclair (david.sinclair@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Evergreen Asset Management
+Commercial Sales & Fulfillment
+Address: 9002 Silicon Drive, Suite 208, Singapore, SG 018981
+Vendor Code: VEN-3190
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Optima Communications Inc. Logistics Facility, 3219 Silicon Drive, Suite 229, San Francisco, CA 94105
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 6 | Unit Rate: $4,600.00 | Extended: $27,600.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 2 | Unit Rate: $18,500.00 | Extended: $37,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 6 | Unit Rate: $6,800.00 | Extended: $40,800.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 13 | Unit Rate: $24,000.00 | Extended: $312,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 18 | Unit Rate: $1,800.00 | Extended: $32,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $449,800.00
+ESTIMATED TAX & SURCHARGES: $33,735.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $484,335.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-86865) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: David Sinclair
+Electronic Signature Verification ID: 0X433F117B
+Date Authorized: 2026-06-23

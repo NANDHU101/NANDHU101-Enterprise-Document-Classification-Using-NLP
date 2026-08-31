@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-20031
+INVOICE DATE: February 02, 2025
+PAYMENT DUE DATE: February 17, 2025
+PURCHASE ORDER REFERENCE: PO-REF-6350
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Crestline Retail Distribution
+Billing Address: 1398 Silicon Drive, Suite 543, Sydney, NSW 2000
+Tax ID / EIN: 24-4215246
+Contact: billing@crestlineret.com | Tel: +1-784-555-5275
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 5067 Enterprise Way, Suite 652, Los Angeles, CA 90012
+Shipping Address: 4093 Lexington Avenue, Suite 150, Toronto, ON M5H 2N2
+Customer Account ID: CUST-59051
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 7 | Unit Price: $7,500.00 | Line Total: $52,500.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 9 | Unit Price: $18,500.00 | Line Total: $166,500.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 2 | Unit Price: $8,500.00 | Line Total: $17,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $236,000.00
+ESTIMATED TAX (8.25%): $19,470.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $255,820.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 297493711
+Account Number: ****-****-5208
+Swift Code / BIC: CRESUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

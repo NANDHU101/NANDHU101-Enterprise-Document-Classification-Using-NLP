@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-50629
+INVOICE DATE: June 08, 2025
+PAYMENT DUE DATE: July 23, 2025
+PURCHASE ORDER REFERENCE: PO-REF-2069
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+BlueStone Capital Partners
+Billing Address: 2196 Enterprise Way, Suite 243, Austin, TX 78701
+Tax ID / EIN: 98-8882149
+Contact: billing@bluestonecap.com | Tel: +1-980-555-1638
+
+BILLED TO / CUSTOMER:
+Evergreen Asset Management
+Billing Address: 1102 Enterprise Way, Suite 314, Toronto, ON M5H 2N2
+Shipping Address: 4901 Wall Street, Suite 524, Miami, FL 33101
+Customer Account ID: CUST-30641
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 8 | Unit Price: $6,800.00 | Line Total: $54,400.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 1 | Unit Price: $8,500.00 | Line Total: $8,500.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 5 | Unit Price: $1,800.00 | Line Total: $9,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $71,900.00
+ESTIMATED TAX (8.25%): $5,931.75
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $77,831.75
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 706212352
+Account Number: ****-****-1151
+Swift Code / BIC: BLUEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

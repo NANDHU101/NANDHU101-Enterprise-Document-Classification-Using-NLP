@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-27770
+DATE OF ISSUE: October 24, 2024
+REQUIRED DELIVERY DATE: November 23, 2024
+REQUISITION ID: REQ-19494
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Pinnacle Industrial Supplies
+Corporate Procurement Division
+Address: 4866 Market Street, Suite 551, Toronto, ON M5H 2N2
+Procurement Officer: Mei Sinclair (mei.sinclair@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Frontier Renewable Energies
+Commercial Sales & Fulfillment
+Address: 1891 Silicon Drive, Suite 437, Atlanta, GA 30303
+Vendor Code: VEN-8910
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Pinnacle Industrial Supplies Logistics Facility, 9134 Enterprise Way, Suite 685, Seattle, WA 98101
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 11 | Unit Rate: $3,200.00 | Extended: $35,200.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 2 | Unit Rate: $1,800.00 | Extended: $3,600.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 19 | Unit Rate: $11,200.00 | Extended: $212,800.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 8 | Unit Rate: $4,600.00 | Extended: $36,800.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 19 | Unit Rate: $18,500.00 | Extended: $351,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $639,900.00
+ESTIMATED TAX & SURCHARGES: $47,992.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $688,342.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-27770) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mei Sinclair
+Electronic Signature Verification ID: 0X21E99EC4
+Date Authorized: 2024-10-24

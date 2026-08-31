@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-86850
+DATE OF ISSUE: December 16, 2025
+REQUIRED DELIVERY DATE: January 06, 2026
+REQUISITION ID: REQ-21736
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Evergreen Asset Management
+Corporate Procurement Division
+Address: 9901 Enterprise Way, Suite 490, London, UK EC1A 1BB
+Procurement Officer: Mei Vance (mei.vance@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Optima Communications Inc.
+Commercial Sales & Fulfillment
+Address: 4239 Technology Parkway, Suite 235, Chicago, IL 60601
+Vendor Code: VEN-4337
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Evergreen Asset Management Logistics Facility, 9221 Lexington Avenue, Suite 706, Seattle, WA 98101
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 5 | Unit Rate: $4,600.00 | Extended: $23,000.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 10 | Unit Rate: $7,500.00 | Extended: $75,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 16 | Unit Rate: $3,200.00 | Extended: $51,200.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 6 | Unit Rate: $6,800.00 | Extended: $40,800.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $190,000.00
+ESTIMATED TAX & SURCHARGES: $14,250.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $204,700.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-86850) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mei Vance
+Electronic Signature Verification ID: 0X83146DAE
+Date Authorized: 2025-12-16

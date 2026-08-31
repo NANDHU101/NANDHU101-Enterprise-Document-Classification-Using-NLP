@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-14205
+DATE OF ISSUE: April 28, 2023
+REQUIRED DELIVERY DATE: May 28, 2023
+REQUISITION ID: REQ-87137
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+OmniCorp International
+Corporate Procurement Division
+Address: 8056 Lexington Avenue, Suite 227, Denver, CO 80202
+Procurement Officer: Fatima Washington (fatima.washington@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Paramount Financial Advisors
+Commercial Sales & Fulfillment
+Address: 4233 Market Street, Suite 866, New York, NY 10001
+Vendor Code: VEN-5303
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: OmniCorp International Logistics Facility, 9693 Technology Parkway, Suite 886, Los Angeles, CA 90012
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 20 | Unit Rate: $24,000.00 | Extended: $480,000.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 2 | Unit Rate: $11,200.00 | Extended: $22,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $502,400.00
+ESTIMATED TAX & SURCHARGES: $37,680.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $540,330.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-14205) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Fatima Washington
+Electronic Signature Verification ID: 0X9D522457
+Date Authorized: 2023-04-28

@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-49816
+DATE OF ISSUE: September 22, 2025
+REQUIRED DELIVERY DATE: November 21, 2025
+REQUISITION ID: REQ-50901
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Synergy Global Trading Ltd.
+Corporate Procurement Division
+Address: 259 Wall Street, Suite 187, Sydney, NSW 2000
+Procurement Officer: Hannah Thornton (hannah.thornton@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Atlas Manufacturing Co.
+Commercial Sales & Fulfillment
+Address: 3892 Technology Parkway, Suite 751, Boston, MA 02108
+Vendor Code: VEN-2897
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Synergy Global Trading Ltd. Logistics Facility, 7389 Silicon Drive, Suite 784, Miami, FL 33101
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 4 | Unit Rate: $8,500.00 | Extended: $34,000.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 10 | Unit Rate: $1,250.00 | Extended: $12,500.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 4 | Unit Rate: $14,500.00 | Extended: $58,000.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 8 | Unit Rate: $24,000.00 | Extended: $192,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $296,500.00
+ESTIMATED TAX & SURCHARGES: $22,237.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $318,987.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-49816) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Hannah Thornton
+Electronic Signature Verification ID: 0X1091E9B1
+Date Authorized: 2025-09-22

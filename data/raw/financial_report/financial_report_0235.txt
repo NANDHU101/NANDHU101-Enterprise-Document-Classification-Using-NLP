@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Vanguard Software Solutions LLC
+REPORTING PERIOD: Q3 Fiscal Year 2022 (Ended February 18, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2022, Vanguard Software Solutions LLC demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $116.97M, reflecting a 21.3% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $116.97M
+Cost of Goods Sold (COGS) & Hosting:               ($46.20M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $70.77M  (Gross Margin: 60.5%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $17.15M
+  - Sales & Marketing (S&M):                        $13.34M
+  - General & Administrative (G&A):                 $7.62M
+Total Operating Expenses:                          ($38.12M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $32.65M  (EBITDA Margin: 27.9%)
+Provision for Corporate Income Taxes:              ($5.88M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $23.93M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.59
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $99.36M
+  - Accounts Receivable (Net of Allowances):        $86.94M
+  - Short-Term Liquid Marketable Securities:        $62.10M
+Total Current Assets:                               $248.39M
+Property, Plant & Equipment, Goodwill, IP:          $454.72M
+TOTAL CONSOLIDATED ASSETS:                          $703.11M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $47.86M
+  - Long-Term Senior Secured Debt Notes:            $235.43M
+TOTAL LIABILITIES:                                  $283.29M
+TOTAL SHAREHOLDERS' EQUITY:                         $419.82M
+TOTAL LIABILITIES AND EQUITY:                       $703.11M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $28.74M. Free Cash Flow (FCF) reached $21.23M after accounting for capital expenditures of $7.51M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Mateo Rodriguez (mateo.rodriguez@globaltech.org)
+Date of Filing: 2025-02-18

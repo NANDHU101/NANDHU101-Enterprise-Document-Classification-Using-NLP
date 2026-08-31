@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-58918
+INVOICE DATE: September 15, 2025
+PAYMENT DUE DATE: November 14, 2025
+PURCHASE ORDER REFERENCE: PO-REF-6535
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+AeroTech Aerospace Industries
+Billing Address: 3351 Enterprise Way, Suite 242, Toronto, ON M5H 2N2
+Tax ID / EIN: 26-6589281
+Contact: billing@aerotechaero.com | Tel: +1-255-555-2481
+
+BILLED TO / CUSTOMER:
+Pinnacle Industrial Supplies
+Billing Address: 5167 Silicon Drive, Suite 244, Toronto, ON M5H 2N2
+Shipping Address: 5770 Innovation Boulevard, Suite 269, Atlanta, GA 30303
+Customer Account ID: CUST-70370
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 7 | Unit Price: $1,250.00 | Line Total: $8,750.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 7 | Unit Price: $14,500.00 | Line Total: $101,500.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 5 | Unit Price: $9,500.00 | Line Total: $47,500.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 10 | Unit Price: $8,500.00 | Line Total: $85,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $242,750.00
+ESTIMATED TAX (10.00%): $24,275.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $267,025.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 740864045
+Account Number: ****-****-9586
+Swift Code / BIC: AEROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

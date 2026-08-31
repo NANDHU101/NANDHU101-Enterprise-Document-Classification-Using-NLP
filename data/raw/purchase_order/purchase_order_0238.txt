@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-48653
+DATE OF ISSUE: October 28, 2023
+REQUIRED DELIVERY DATE: December 27, 2023
+REQUISITION ID: REQ-91877
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Nexus Enterprise Technologies
+Corporate Procurement Division
+Address: 8334 Enterprise Way, Suite 255, New York, NY 10001
+Procurement Officer: James Novak (james.novak@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+AeroTech Aerospace Industries
+Commercial Sales & Fulfillment
+Address: 2905 Technology Parkway, Suite 795, Denver, CO 80202
+Vendor Code: VEN-1927
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Nexus Enterprise Technologies Logistics Facility, 688 Lexington Avenue, Suite 881, Singapore, SG 018981
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 6 | Unit Rate: $7,500.00 | Extended: $45,000.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 9 | Unit Rate: $9,500.00 | Extended: $85,500.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 6 | Unit Rate: $6,800.00 | Extended: $40,800.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 16 | Unit Rate: $1,250.00 | Extended: $20,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 6 | Unit Rate: $1,800.00 | Extended: $10,800.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $202,100.00
+ESTIMATED TAX & SURCHARGES: $15,157.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $217,507.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-48653) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: James Novak
+Electronic Signature Verification ID: 0X7DAC7E27
+Date Authorized: 2023-10-28

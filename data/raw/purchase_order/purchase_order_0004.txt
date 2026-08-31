@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-57946
+DATE OF ISSUE: February 22, 2023
+REQUIRED DELIVERY DATE: April 23, 2023
+REQUISITION ID: REQ-24836
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Summit Biotech Labs
+Corporate Procurement Division
+Address: 7984 Enterprise Way, Suite 268, Denver, CO 80202
+Procurement Officer: Mateo O'Connor (mateo.o'connor@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Evergreen Asset Management
+Commercial Sales & Fulfillment
+Address: 868 Technology Parkway, Suite 821, Los Angeles, CA 90012
+Vendor Code: VEN-6465
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Summit Biotech Labs Logistics Facility, 9635 Technology Parkway, Suite 138, Chicago, IL 60601
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 11 | Unit Rate: $1,250.00 | Extended: $13,750.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 10 | Unit Rate: $7,500.00 | Extended: $75,000.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 9 | Unit Rate: $11,200.00 | Extended: $100,800.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 2 | Unit Rate: $4,600.00 | Extended: $9,200.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $198,750.00
+ESTIMATED TAX & SURCHARGES: $14,906.25
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $213,906.25
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-57946) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mateo O'Connor
+Electronic Signature Verification ID: 0X2604C332
+Date Authorized: 2023-02-22

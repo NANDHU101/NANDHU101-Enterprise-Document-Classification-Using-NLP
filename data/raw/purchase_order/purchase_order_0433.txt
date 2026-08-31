@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-96692
+DATE OF ISSUE: September 28, 2023
+REQUIRED DELIVERY DATE: November 27, 2023
+REQUISITION ID: REQ-97400
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Pinnacle Industrial Supplies
+Corporate Procurement Division
+Address: 1414 Silicon Drive, Suite 213, Toronto, ON M5H 2N2
+Procurement Officer: Sophia Thornton (sophia.thornton@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Quantum Dynamics Corp.
+Commercial Sales & Fulfillment
+Address: 1007 Market Street, Suite 434, Singapore, SG 018981
+Vendor Code: VEN-7948
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Pinnacle Industrial Supplies Logistics Facility, 1309 Innovation Boulevard, Suite 699, San Francisco, CA 94105
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 6 | Unit Rate: $6,800.00 | Extended: $40,800.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 3 | Unit Rate: $7,500.00 | Extended: $22,500.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 12 | Unit Rate: $3,200.00 | Extended: $38,400.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 2 | Unit Rate: $11,200.00 | Extended: $22,400.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 7 | Unit Rate: $9,500.00 | Extended: $66,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $190,600.00
+ESTIMATED TAX & SURCHARGES: $14,295.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $205,345.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-96692) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Sophia Thornton
+Electronic Signature Verification ID: 0X85AD231B
+Date Authorized: 2023-09-28

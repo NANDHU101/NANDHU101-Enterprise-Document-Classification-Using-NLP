@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: OmniCorp International
+REPORTING PERIOD: Q1 Fiscal Year 2023 (Ended June 02, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2023, OmniCorp International demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $439.00M, reflecting a 22.8% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $439.00M
+Cost of Goods Sold (COGS) & Hosting:               ($232.45M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $206.54M  (Gross Margin: 47.0%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $44.98M
+  - Sales & Marketing (S&M):                        $34.99M
+  - General & Administrative (G&A):                 $19.99M
+Total Operating Expenses:                          ($99.96M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $106.58M  (EBITDA Margin: 24.3%)
+Provision for Corporate Income Taxes:              ($19.19M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $77.77M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.10
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $99.01M
+  - Accounts Receivable (Net of Allowances):        $86.63M
+  - Short-Term Liquid Marketable Securities:        $61.88M
+Total Current Assets:                               $247.52M
+Property, Plant & Equipment, Goodwill, IP:          $383.42M
+TOTAL CONSOLIDATED ASSETS:                          $630.93M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $88.80M
+  - Long-Term Senior Secured Debt Notes:            $123.06M
+TOTAL LIABILITIES:                                  $211.86M
+TOTAL SHAREHOLDERS' EQUITY:                         $419.07M
+TOTAL LIABILITIES AND EQUITY:                       $630.93M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $93.79M. Free Cash Flow (FCF) reached $69.28M after accounting for capital expenditures of $24.51M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Mei Patel (mei.patel@corporation.net)
+Date of Filing: 2023-06-02

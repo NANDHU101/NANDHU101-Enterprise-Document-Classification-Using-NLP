@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-42790
+DATE OF ISSUE: March 11, 2026
+REQUIRED DELIVERY DATE: March 25, 2026
+REQUISITION ID: REQ-34619
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Pinnacle Industrial Supplies
+Corporate Procurement Division
+Address: 6606 Enterprise Way, Suite 693, Austin, TX 78701
+Procurement Officer: Lucas Sinclair (lucas.sinclair@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Apex Global Logistics Inc.
+Commercial Sales & Fulfillment
+Address: 6510 Innovation Boulevard, Suite 573, New York, NY 10001
+Vendor Code: VEN-5542
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Pinnacle Industrial Supplies Logistics Facility, 2969 Market Street, Suite 352, Boston, MA 02108
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 5 | Unit Rate: $24,000.00 | Extended: $120,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 16 | Unit Rate: $3,200.00 | Extended: $51,200.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 3 | Unit Rate: $11,200.00 | Extended: $33,600.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $204,800.00
+ESTIMATED TAX & SURCHARGES: $15,360.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $220,410.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-42790) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Lucas Sinclair
+Electronic Signature Verification ID: 0X2125E8C9
+Date Authorized: 2026-03-11

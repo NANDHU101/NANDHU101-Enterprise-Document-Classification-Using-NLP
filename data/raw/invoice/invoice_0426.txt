@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-69198
+INVOICE DATE: July 01, 2025
+PAYMENT DUE DATE: August 30, 2025
+PURCHASE ORDER REFERENCE: PO-REF-1472
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Evergreen Asset Management
+Billing Address: 3865 Enterprise Way, Suite 358, Sydney, NSW 2000
+Tax ID / EIN: 37-9574824
+Contact: billing@evergreenass.com | Tel: +1-224-555-6077
+
+BILLED TO / CUSTOMER:
+BlueStone Capital Partners
+Billing Address: 302 Technology Parkway, Suite 285, Singapore, SG 018981
+Shipping Address: 5571 Technology Parkway, Suite 837, Denver, CO 80202
+Customer Account ID: CUST-60930
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 7 | Unit Price: $3,200.00 | Line Total: $22,400.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 2 | Unit Price: $8,500.00 | Line Total: $17,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 4 | Unit Price: $1,250.00 | Line Total: $5,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $44,400.00
+ESTIMATED TAX (8.00%): $3,552.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $48,302.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 597979740
+Account Number: ****-****-1890
+Swift Code / BIC: EVERUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

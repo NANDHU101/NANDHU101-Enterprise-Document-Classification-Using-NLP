@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-69151
+INVOICE DATE: November 17, 2024
+PAYMENT DUE DATE: January 01, 2025
+PURCHASE ORDER REFERENCE: PO-REF-5505
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 7233 Silicon Drive, Suite 147, London, UK EC1A 1BB
+Tax ID / EIN: 76-2610366
+Contact: billing@omnicorpinte.com | Tel: +1-319-555-3110
+
+BILLED TO / CUSTOMER:
+Nexus Enterprise Technologies
+Billing Address: 7088 Silicon Drive, Suite 118, Singapore, SG 018981
+Shipping Address: 790 Technology Parkway, Suite 156, Singapore, SG 018981
+Customer Account ID: CUST-78191
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 3 | Unit Price: $8,500.00 | Line Total: $25,500.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 9 | Unit Price: $6,800.00 | Line Total: $61,200.00
+  - Annual ERP Software Subscription & Support | Qty: 9 | Unit Price: $24,000.00 | Line Total: $216,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 7 | Unit Price: $1,250.00 | Line Total: $8,750.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 1 | Unit Price: $7,500.00 | Line Total: $7,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $318,950.00
+ESTIMATED TAX (8.25%): $26,313.38
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $345,263.38
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 524661188
+Account Number: ****-****-8023
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

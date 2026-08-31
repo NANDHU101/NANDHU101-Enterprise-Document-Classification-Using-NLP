@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-84233
+DATE OF ISSUE: February 21, 2024
+REQUIRED DELIVERY DATE: April 21, 2024
+REQUISITION ID: REQ-65515
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Horizon Health Systems
+Corporate Procurement Division
+Address: 4590 Innovation Boulevard, Suite 254, Boston, MA 02108
+Procurement Officer: Olivia Patel (olivia.patel@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Acrobyte Cloud Systems
+Commercial Sales & Fulfillment
+Address: 8434 Lexington Avenue, Suite 508, Sydney, NSW 2000
+Vendor Code: VEN-5126
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Horizon Health Systems Logistics Facility, 6376 Market Street, Suite 245, Sydney, NSW 2000
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 9 | Unit Rate: $1,800.00 | Extended: $16,200.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 5 | Unit Rate: $4,600.00 | Extended: $23,000.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 17 | Unit Rate: $8,500.00 | Extended: $144,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $183,700.00
+ESTIMATED TAX & SURCHARGES: $13,777.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $197,927.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-84233) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia Patel
+Electronic Signature Verification ID: 0XC3831F62
+Date Authorized: 2024-02-21

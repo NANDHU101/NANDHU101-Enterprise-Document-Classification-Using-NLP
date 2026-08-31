@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-97602
+INVOICE DATE: November 24, 2025
+PAYMENT DUE DATE: January 08, 2026
+PURCHASE ORDER REFERENCE: PO-REF-9518
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Acrobyte Cloud Systems
+Billing Address: 3996 Technology Parkway, Suite 430, Atlanta, GA 30303
+Tax ID / EIN: 11-9066089
+Contact: billing@acrobyteclou.com | Tel: +1-695-555-6634
+
+BILLED TO / CUSTOMER:
+Frontier Renewable Energies
+Billing Address: 3176 Lexington Avenue, Suite 691, Singapore, SG 018981
+Shipping Address: 6746 Innovation Boulevard, Suite 564, Seattle, WA 98101
+Customer Account ID: CUST-91436
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 3 | Unit Price: $11,200.00 | Line Total: $33,600.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 10 | Unit Price: $1,800.00 | Line Total: $18,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 1 | Unit Price: $6,800.00 | Line Total: $6,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $58,400.00
+ESTIMATED TAX (10.00%): $5,840.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $64,240.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 253496188
+Account Number: ****-****-1558
+Swift Code / BIC: ACROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

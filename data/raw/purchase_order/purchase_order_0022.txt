@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-15076
+DATE OF ISSUE: February 29, 2024
+REQUIRED DELIVERY DATE: March 14, 2024
+REQUISITION ID: REQ-81352
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Vanguard Software Solutions LLC
+Corporate Procurement Division
+Address: 315 Enterprise Way, Suite 844, San Francisco, CA 94105
+Procurement Officer: Dmitri Thornton (dmitri.thornton@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+OmniCorp International
+Commercial Sales & Fulfillment
+Address: 6100 Innovation Boulevard, Suite 251, San Francisco, CA 94105
+Vendor Code: VEN-1499
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Vanguard Software Solutions LLC Logistics Facility, 1872 Wall Street, Suite 162, London, UK EC1A 1BB
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 10 | Unit Rate: $4,600.00 | Extended: $46,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 4 | Unit Rate: $1,800.00 | Extended: $7,200.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $53,200.00
+ESTIMATED TAX & SURCHARGES: $3,990.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $57,640.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-15076) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri Thornton
+Electronic Signature Verification ID: 0X86A5025C
+Date Authorized: 2024-02-29

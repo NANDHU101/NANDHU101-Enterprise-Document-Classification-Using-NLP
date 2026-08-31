@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-22723
+INVOICE DATE: October 05, 2023
+PAYMENT DUE DATE: December 04, 2023
+PURCHASE ORDER REFERENCE: PO-REF-1645
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+BlueStone Capital Partners
+Billing Address: 3003 Technology Parkway, Suite 407, Miami, FL 33101
+Tax ID / EIN: 96-7603776
+Contact: billing@bluestonecap.com | Tel: +1-353-555-2818
+
+BILLED TO / CUSTOMER:
+Horizon Health Systems
+Billing Address: 3329 Lexington Avenue, Suite 399, Boston, MA 02108
+Shipping Address: 1461 Wall Street, Suite 606, Miami, FL 33101
+Customer Account ID: CUST-12091
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 8 | Unit Price: $1,800.00 | Line Total: $14,400.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 10 | Unit Price: $4,600.00 | Line Total: $46,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 10 | Unit Price: $3,200.00 | Line Total: $32,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 3 | Unit Price: $1,250.00 | Line Total: $3,750.00
+  - Data Warehouse ETL Migration Consulting | Qty: 8 | Unit Price: $11,200.00 | Line Total: $89,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $185,750.00
+ESTIMATED TAX (5.00%): $9,287.50
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $195,537.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 497250289
+Account Number: ****-****-2128
+Swift Code / BIC: BLUEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

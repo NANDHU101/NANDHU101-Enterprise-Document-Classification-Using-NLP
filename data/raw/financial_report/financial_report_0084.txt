@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Acrobyte Cloud Systems
+REPORTING PERIOD: Q1 Fiscal Year 2025 (Ended May 23, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2025, Acrobyte Cloud Systems demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $230.79M, reflecting a 14.4% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $230.79M
+Cost of Goods Sold (COGS) & Hosting:               ($116.90M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $113.89M  (Gross Margin: 49.3%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $27.60M
+  - Sales & Marketing (S&M):                        $21.47M
+  - General & Administrative (G&A):                 $12.27M
+Total Operating Expenses:                          ($61.34M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $52.55M  (EBITDA Margin: 22.8%)
+Provision for Corporate Income Taxes:              ($9.46M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $43.25M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.67
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $113.95M
+  - Accounts Receivable (Net of Allowances):        $99.71M
+  - Short-Term Liquid Marketable Securities:        $71.22M
+Total Current Assets:                               $284.88M
+Property, Plant & Equipment, Goodwill, IP:          $487.89M
+TOTAL CONSOLIDATED ASSETS:                          $772.77M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $100.96M
+  - Long-Term Senior Secured Debt Notes:            $136.24M
+TOTAL LIABILITIES:                                  $237.19M
+TOTAL SHAREHOLDERS' EQUITY:                         $535.58M
+TOTAL LIABILITIES AND EQUITY:                       $772.77M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $46.24M. Free Cash Flow (FCF) reached $34.16M after accounting for capital expenditures of $12.09M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Hannah Chen (hannah.chen@corporation.net)
+Date of Filing: 2025-05-23

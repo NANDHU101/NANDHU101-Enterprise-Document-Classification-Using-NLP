@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-77667
+INVOICE DATE: February 25, 2026
+PAYMENT DUE DATE: April 26, 2026
+PURCHASE ORDER REFERENCE: PO-REF-3361
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Paramount Financial Advisors
+Billing Address: 8616 Market Street, Suite 309, Seattle, WA 98101
+Tax ID / EIN: 23-8948078
+Contact: billing@paramountfin.com | Tel: +1-225-555-9287
+
+BILLED TO / CUSTOMER:
+Vanguard Software Solutions LLC
+Billing Address: 7371 Innovation Boulevard, Suite 224, New York, NY 10001
+Shipping Address: 5013 Innovation Boulevard, Suite 288, Denver, CO 80202
+Customer Account ID: CUST-40792
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 5 | Unit Price: $14,500.00 | Line Total: $72,500.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 5 | Unit Price: $18,500.00 | Line Total: $92,500.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 1 | Unit Price: $3,200.00 | Line Total: $3,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $168,200.00
+ESTIMATED TAX (10.00%): $16,820.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $185,170.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 264306208
+Account Number: ****-****-2983
+Swift Code / BIC: PARAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

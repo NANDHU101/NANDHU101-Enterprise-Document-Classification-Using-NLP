@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-97509
+DATE OF ISSUE: August 28, 2026
+REQUIRED DELIVERY DATE: October 27, 2026
+REQUISITION ID: REQ-15784
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Summit Biotech Labs
+Corporate Procurement Division
+Address: 1388 Wall Street, Suite 872, Toronto, ON M5H 2N2
+Procurement Officer: Mei Moretti (mei.moretti@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Evergreen Asset Management
+Commercial Sales & Fulfillment
+Address: 6941 Lexington Avenue, Suite 151, San Francisco, CA 94105
+Vendor Code: VEN-4547
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Summit Biotech Labs Logistics Facility, 9928 Technology Parkway, Suite 625, Denver, CO 80202
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 8 | Unit Rate: $24,000.00 | Extended: $192,000.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 15 | Unit Rate: $14,500.00 | Extended: $217,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $409,500.00
+ESTIMATED TAX & SURCHARGES: $30,712.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $440,462.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-97509) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mei Moretti
+Electronic Signature Verification ID: 0X96420701
+Date Authorized: 2026-08-28

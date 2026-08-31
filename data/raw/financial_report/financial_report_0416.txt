@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Atlas Manufacturing Co.
+REPORTING PERIOD: Q3 Fiscal Year 2022 (Ended April 08, 2024)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2022, Atlas Manufacturing Co. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $117.26M, reflecting a 15.0% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $117.26M
+Cost of Goods Sold (COGS) & Hosting:               ($54.08M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $63.18M  (Gross Margin: 53.9%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $14.51M
+  - Sales & Marketing (S&M):                        $11.28M
+  - General & Administrative (G&A):                 $6.45M
+Total Operating Expenses:                          ($32.24M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $30.94M  (EBITDA Margin: 26.4%)
+Provision for Corporate Income Taxes:              ($5.57M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $26.19M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.95
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $95.77M
+  - Accounts Receivable (Net of Allowances):        $83.80M
+  - Short-Term Liquid Marketable Securities:        $59.86M
+Total Current Assets:                               $239.44M
+Property, Plant & Equipment, Goodwill, IP:          $433.19M
+TOTAL CONSOLIDATED ASSETS:                          $672.63M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $76.35M
+  - Long-Term Senior Secured Debt Notes:            $113.77M
+TOTAL LIABILITIES:                                  $190.12M
+TOTAL SHAREHOLDERS' EQUITY:                         $482.50M
+TOTAL LIABILITIES AND EQUITY:                       $672.63M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $27.23M. Free Cash Flow (FCF) reached $20.11M after accounting for capital expenditures of $7.12M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Rachel O'Connor (rachel.o'connor@enterprise.com)
+Date of Filing: 2024-04-08

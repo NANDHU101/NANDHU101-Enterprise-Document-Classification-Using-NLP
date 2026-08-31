@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-33936
+INVOICE DATE: April 07, 2026
+PAYMENT DUE DATE: April 22, 2026
+PURCHASE ORDER REFERENCE: PO-REF-4478
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Synergy Global Trading Ltd.
+Billing Address: 1623 Lexington Avenue, Suite 375, Boston, MA 02108
+Tax ID / EIN: 16-3296660
+Contact: billing@synergygloba.com | Tel: +1-270-555-2545
+
+BILLED TO / CUSTOMER:
+Frontier Renewable Energies
+Billing Address: 9738 Market Street, Suite 588, San Francisco, CA 94105
+Shipping Address: 796 Innovation Boulevard, Suite 469, Toronto, ON M5H 2N2
+Customer Account ID: CUST-63213
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 9 | Unit Price: $1,250.00 | Line Total: $11,250.00
+  - Annual ERP Software Subscription & Support | Qty: 9 | Unit Price: $24,000.00 | Line Total: $216,000.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 2 | Unit Price: $18,500.00 | Line Total: $37,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $264,250.00
+ESTIMATED TAX (8.25%): $21,800.62
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $286,400.62
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 434891694
+Account Number: ****-****-7884
+Swift Code / BIC: SYNEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

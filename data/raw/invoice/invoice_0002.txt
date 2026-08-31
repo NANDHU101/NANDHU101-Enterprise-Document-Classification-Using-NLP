@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-55082
+INVOICE DATE: March 30, 2023
+PAYMENT DUE DATE: May 29, 2023
+PURCHASE ORDER REFERENCE: PO-REF-5333
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Evergreen Asset Management
+Billing Address: 1407 Silicon Drive, Suite 203, Seattle, WA 98101
+Tax ID / EIN: 58-5663623
+Contact: billing@evergreenass.com | Tel: +1-664-555-6977
+
+BILLED TO / CUSTOMER:
+BlueStone Capital Partners
+Billing Address: 2764 Wall Street, Suite 314, Boston, MA 02108
+Shipping Address: 4474 Lexington Avenue, Suite 799, Sydney, NSW 2000
+Customer Account ID: CUST-94939
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 9 | Unit Price: $1,800.00 | Line Total: $16,200.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 5 | Unit Price: $8,500.00 | Line Total: $42,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $58,700.00
+ESTIMATED TAX (8.25%): $4,842.75
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $63,692.75
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 930075810
+Account Number: ****-****-5741
+Swift Code / BIC: EVERUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

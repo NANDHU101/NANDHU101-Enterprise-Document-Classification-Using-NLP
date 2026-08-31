@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-33990
+DATE OF ISSUE: January 11, 2024
+REQUIRED DELIVERY DATE: March 11, 2024
+REQUISITION ID: REQ-75848
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+BlueStone Capital Partners
+Corporate Procurement Division
+Address: 5498 Lexington Avenue, Suite 147, Miami, FL 33101
+Procurement Officer: Dmitri Sinclair (dmitri.sinclair@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Crestline Retail Distribution
+Commercial Sales & Fulfillment
+Address: 6444 Innovation Boulevard, Suite 310, Toronto, ON M5H 2N2
+Vendor Code: VEN-7794
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: BlueStone Capital Partners Logistics Facility, 3448 Wall Street, Suite 273, Dallas, TX 75201
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 18 | Unit Rate: $7,500.00 | Extended: $135,000.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 16 | Unit Rate: $1,250.00 | Extended: $20,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $155,000.00
+ESTIMATED TAX & SURCHARGES: $11,625.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $167,425.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-33990) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri Sinclair
+Electronic Signature Verification ID: 0XC245AB9C
+Date Authorized: 2024-01-11

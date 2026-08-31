@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Nexus Enterprise Technologies
+REPORTING PERIOD: Q1 Fiscal Year 2023 (Ended May 21, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2023, Nexus Enterprise Technologies demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $137.50M, reflecting a 9.9% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $137.50M
+Cost of Goods Sold (COGS) & Hosting:               ($51.82M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $85.68M  (Gross Margin: 62.3%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $20.48M
+  - Sales & Marketing (S&M):                        $15.93M
+  - General & Administrative (G&A):                 $9.10M
+Total Operating Expenses:                          ($45.51M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $40.17M  (EBITDA Margin: 29.2%)
+Provision for Corporate Income Taxes:              ($7.23M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $30.60M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.18
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $78.42M
+  - Accounts Receivable (Net of Allowances):        $68.62M
+  - Short-Term Liquid Marketable Securities:        $49.01M
+Total Current Assets:                               $196.06M
+Property, Plant & Equipment, Goodwill, IP:          $359.25M
+TOTAL CONSOLIDATED ASSETS:                          $555.31M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $56.77M
+  - Long-Term Senior Secured Debt Notes:            $251.23M
+TOTAL LIABILITIES:                                  $308.00M
+TOTAL SHAREHOLDERS' EQUITY:                         $247.31M
+TOTAL LIABILITIES AND EQUITY:                       $555.31M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $35.35M. Free Cash Flow (FCF) reached $26.11M after accounting for capital expenditures of $9.24M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Dmitri Thornton (dmitri.thornton@corporation.net)
+Date of Filing: 2026-05-21

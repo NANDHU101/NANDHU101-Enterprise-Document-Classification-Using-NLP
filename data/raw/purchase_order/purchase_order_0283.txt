@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-63317
+DATE OF ISSUE: September 18, 2026
+REQUIRED DELIVERY DATE: October 02, 2026
+REQUISITION ID: REQ-92470
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Synergy Global Trading Ltd.
+Corporate Procurement Division
+Address: 7928 Lexington Avenue, Suite 309, Atlanta, GA 30303
+Procurement Officer: Mei Vance (mei.vance@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Paramount Financial Advisors
+Commercial Sales & Fulfillment
+Address: 5593 Technology Parkway, Suite 254, Austin, TX 78701
+Vendor Code: VEN-4250
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Synergy Global Trading Ltd. Logistics Facility, 8067 Market Street, Suite 464, Los Angeles, CA 90012
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 14 | Unit Rate: $14,500.00 | Extended: $203,000.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 17 | Unit Rate: $8,500.00 | Extended: $144,500.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 19 | Unit Rate: $18,500.00 | Extended: $351,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $699,000.00
+ESTIMATED TAX & SURCHARGES: $52,425.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $752,225.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-63317) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mei Vance
+Electronic Signature Verification ID: 0XA5F5442F
+Date Authorized: 2026-09-18

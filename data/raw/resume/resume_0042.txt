@@ -1,0 +1,43 @@
+CURRICULUM VITAE / RESUME
+================================================================================
+CARLOS STERLING
+Sydney, NSW | Phone: +1 (528) 845-1818 | Email: carlos.sterling@enterprise.com
+LinkedIn: linkedin.com/in/carlos-sterling-974 | GitHub: github.com/carlossterling | Portfolio: carlossterlingdev.io
+
+PROFESSIONAL SUMMARY:
+Results-driven Senior Machine Learning Engineer & NLP Specialist with over 8 years of experience architecting large-scale distributed systems, machine learning pipelines, and cloud-native infrastructure. Proven track record of optimizing system throughput, reducing latency, and delivering multi-million-dollar software initiatives.
+
+CORE TECHNICAL COMPETENCIES:
+* Languages & Frameworks: Git, React, Spark, System Design, Docker, GCP, FastAPI, Budget Allocation, KPI Tracking, Strategic Planning
+* Tools & Infrastructure: Docker, Kubernetes, Terraform, Helm, Prometheus, Grafana, PostgreSQL, Redis, Apache Kafka
+* Methodologies: Agile/Scrum, Test-Driven Development (TDD), CI/CD, MLOps, Zero-Trust Architecture
+
+PROFESSIONAL WORK EXPERIENCE:
+
+Acrobyte Cloud Systems — Sydney, NSW
+Position: Lead / Staff Senior Machine Learning Engineer (2021 – Present)
+- Architected enterprise-grade microservices handling 75M daily requests with 99.99% uptime.
+- Spearheaded the design and deployment of automated end-to-end NLP and data processing pipelines, reducing operational latency by 35%.
+- Mentored a cross-functional engineering team of 16 developers and championed best practices in code quality and automated testing.
+- Partnered with executive leadership to define technical roadmaps, quarterly OKRs, and system scalability goals.
+
+Apex Global Logistics Inc. — Remote / Hybrid
+Position: Senior Software / Data Engineer (2021 – 2021)
+- Built high-throughput ETL data streaming pipelines utilizing Apache Spark, Kafka, and Python to ingest 5TB+ daily telemetry.
+- Implemented automated monitoring, alerting, and automated rollback strategies using Prometheus and Kubernetes.
+- Improved database indexing and caching layers, cutting average API response times from 450ms to 65ms.
+
+Trident Maritime Logistics — Sydney, NSW
+Position: Software Engineer (2019 – 2021)
+- Developed customer-facing REST APIs and reactive web interfaces using modern frameworks.
+- Authored comprehensive unit and integration test suites, increasing code coverage from 62% to 94%.
+
+EDUCATION:
+- Bachelor of Business Administration (Finance & Operations) | National University of Singapore (Class of 2019)
+- Master of Science in Data Science and Advanced Analytics | Carnegie Mellon University (Class of 2016)
+
+CERTIFICATIONS & HONORS:
+- AWS Certified Solutions Architect – Professional (SAP-C02)
+- Certified Kubernetes Administrator (CKA) - Cloud Native Computing Foundation
+- First Place Winner: Enterprise Hackathon 2020
+- Published Co-author: "Scalable Text Classification for Enterprise Document Pipelines"

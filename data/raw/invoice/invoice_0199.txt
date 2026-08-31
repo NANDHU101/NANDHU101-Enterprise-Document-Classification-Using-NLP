@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-22934
+INVOICE DATE: October 29, 2025
+PAYMENT DUE DATE: December 28, 2025
+PURCHASE ORDER REFERENCE: PO-REF-4506
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Acrobyte Cloud Systems
+Billing Address: 2125 Innovation Boulevard, Suite 632, San Francisco, CA 94105
+Tax ID / EIN: 27-9318412
+Contact: billing@acrobyteclou.com | Tel: +1-980-555-6918
+
+BILLED TO / CUSTOMER:
+Horizon Health Systems
+Billing Address: 4823 Enterprise Way, Suite 141, London, UK EC1A 1BB
+Shipping Address: 1447 Wall Street, Suite 218, Denver, CO 80202
+Customer Account ID: CUST-60434
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 2 | Unit Price: $6,800.00 | Line Total: $13,600.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 3 | Unit Price: $7,500.00 | Line Total: $22,500.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 6 | Unit Price: $3,200.00 | Line Total: $19,200.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 7 | Unit Price: $4,600.00 | Line Total: $32,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $87,500.00
+ESTIMATED TAX (10.00%): $8,750.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $96,400.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 917557160
+Account Number: ****-****-6149
+Swift Code / BIC: ACROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

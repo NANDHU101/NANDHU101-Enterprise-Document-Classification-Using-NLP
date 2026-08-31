@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-68455
+INVOICE DATE: July 26, 2026
+PAYMENT DUE DATE: August 25, 2026
+PURCHASE ORDER REFERENCE: PO-REF-2374
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 108 Market Street, Suite 593, Sydney, NSW 2000
+Tax ID / EIN: 44-5209218
+Contact: billing@omnicorpinte.com | Tel: +1-896-555-7228
+
+BILLED TO / CUSTOMER:
+Synergy Global Trading Ltd.
+Billing Address: 5857 Silicon Drive, Suite 317, Dallas, TX 75201
+Shipping Address: 9687 Silicon Drive, Suite 388, Los Angeles, CA 90012
+Customer Account ID: CUST-15961
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 4 | Unit Price: $11,200.00 | Line Total: $44,800.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 9 | Unit Price: $9,500.00 | Line Total: $85,500.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 7 | Unit Price: $3,200.00 | Line Total: $22,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $152,700.00
+ESTIMATED TAX (10.00%): $15,270.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $167,970.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 801216599
+Account Number: ****-****-3742
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

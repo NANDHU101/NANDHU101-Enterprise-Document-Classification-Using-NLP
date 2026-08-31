@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-26049
+DATE OF ISSUE: September 16, 2023
+REQUIRED DELIVERY DATE: October 16, 2023
+REQUISITION ID: REQ-28696
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 4076 Innovation Boulevard, Suite 302, Atlanta, GA 30303
+Procurement Officer: Liam Kovacs (liam.kovacs@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Summit Biotech Labs
+Commercial Sales & Fulfillment
+Address: 1332 Innovation Boulevard, Suite 416, Denver, CO 80202
+Vendor Code: VEN-7089
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 4652 Technology Parkway, Suite 115, San Francisco, CA 94105
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 14 | Unit Rate: $4,600.00 | Extended: $64,400.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 12 | Unit Rate: $11,200.00 | Extended: $134,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $198,800.00
+ESTIMATED TAX & SURCHARGES: $14,910.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $214,510.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-26049) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Liam Kovacs
+Electronic Signature Verification ID: 0X724949A0
+Date Authorized: 2023-09-16

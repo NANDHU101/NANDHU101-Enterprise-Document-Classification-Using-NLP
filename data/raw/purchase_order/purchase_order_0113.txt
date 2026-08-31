@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-88654
+DATE OF ISSUE: May 10, 2023
+REQUIRED DELIVERY DATE: July 09, 2023
+REQUISITION ID: REQ-19838
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Frontier Renewable Energies
+Corporate Procurement Division
+Address: 2187 Innovation Boulevard, Suite 555, Miami, FL 33101
+Procurement Officer: Olivia Sterling (olivia.sterling@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Horizon Health Systems
+Commercial Sales & Fulfillment
+Address: 6813 Market Street, Suite 615, Denver, CO 80202
+Vendor Code: VEN-2813
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Frontier Renewable Energies Logistics Facility, 5872 Enterprise Way, Suite 693, Atlanta, GA 30303
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 13 | Unit Rate: $4,600.00 | Extended: $59,800.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 20 | Unit Rate: $1,800.00 | Extended: $36,000.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 7 | Unit Rate: $8,500.00 | Extended: $59,500.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 2 | Unit Rate: $1,250.00 | Extended: $2,500.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 19 | Unit Rate: $18,500.00 | Extended: $351,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $509,300.00
+ESTIMATED TAX & SURCHARGES: $38,197.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $548,297.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-88654) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia Sterling
+Electronic Signature Verification ID: 0XEA6D33DA
+Date Authorized: 2023-05-10

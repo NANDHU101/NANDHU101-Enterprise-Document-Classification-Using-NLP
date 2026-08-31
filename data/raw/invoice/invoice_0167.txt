@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-45527
+INVOICE DATE: December 13, 2026
+PAYMENT DUE DATE: January 27, 2027
+PURCHASE ORDER REFERENCE: PO-REF-3319
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Frontier Renewable Energies
+Billing Address: 1835 Innovation Boulevard, Suite 188, New York, NY 10001
+Tax ID / EIN: 64-7575272
+Contact: billing@frontierrene.com | Tel: +1-383-555-8304
+
+BILLED TO / CUSTOMER:
+Crestline Retail Distribution
+Billing Address: 5926 Wall Street, Suite 302, Boston, MA 02108
+Shipping Address: 8840 Market Street, Suite 873, Sydney, NSW 2000
+Customer Account ID: CUST-71039
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 10 | Unit Price: $3,200.00 | Line Total: $32,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 6 | Unit Price: $8,500.00 | Line Total: $51,000.00
+  - Annual ERP Software Subscription & Support | Qty: 9 | Unit Price: $24,000.00 | Line Total: $216,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $299,000.00
+ESTIMATED TAX (10.00%): $29,900.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $328,900.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 825308245
+Account Number: ****-****-1826
+Swift Code / BIC: FRONUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

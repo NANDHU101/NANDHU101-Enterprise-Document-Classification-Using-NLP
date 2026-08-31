@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-74648
+DATE OF ISSUE: March 11, 2024
+REQUIRED DELIVERY DATE: May 10, 2024
+REQUISITION ID: REQ-50332
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Frontier Renewable Energies
+Corporate Procurement Division
+Address: 5523 Silicon Drive, Suite 171, San Francisco, CA 94105
+Procurement Officer: Olivia O'Connor (olivia.o'connor@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Apex Global Logistics Inc.
+Commercial Sales & Fulfillment
+Address: 349 Lexington Avenue, Suite 132, Toronto, ON M5H 2N2
+Vendor Code: VEN-1652
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Frontier Renewable Energies Logistics Facility, 7010 Silicon Drive, Suite 147, Dallas, TX 75201
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 7 | Unit Rate: $3,200.00 | Extended: $22,400.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 20 | Unit Rate: $24,000.00 | Extended: $480,000.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 3 | Unit Rate: $8,500.00 | Extended: $25,500.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 7 | Unit Rate: $4,600.00 | Extended: $32,200.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 20 | Unit Rate: $18,500.00 | Extended: $370,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $930,100.00
+ESTIMATED TAX & SURCHARGES: $69,757.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $1,000,657.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-74648) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia O'Connor
+Electronic Signature Verification ID: 0X6B2DEC8C
+Date Authorized: 2024-03-11

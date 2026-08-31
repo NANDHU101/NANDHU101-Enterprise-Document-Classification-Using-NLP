@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-39288
+DATE OF ISSUE: March 21, 2023
+REQUIRED DELIVERY DATE: April 11, 2023
+REQUISITION ID: REQ-57259
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Vanguard Software Solutions LLC
+Corporate Procurement Division
+Address: 9095 Wall Street, Suite 886, Dallas, TX 75201
+Procurement Officer: Elena Al-Mansoor (elena.al-mansoor@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+BlueStone Capital Partners
+Commercial Sales & Fulfillment
+Address: 5225 Wall Street, Suite 516, Denver, CO 80202
+Vendor Code: VEN-8080
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Vanguard Software Solutions LLC Logistics Facility, 3989 Lexington Avenue, Suite 412, Toronto, ON M5H 2N2
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 19 | Unit Rate: $4,600.00 | Extended: $87,400.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 4 | Unit Rate: $6,800.00 | Extended: $27,200.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $114,600.00
+ESTIMATED TAX & SURCHARGES: $8,595.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $123,995.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-39288) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Elena Al-Mansoor
+Electronic Signature Verification ID: 0X63565937
+Date Authorized: 2023-03-21

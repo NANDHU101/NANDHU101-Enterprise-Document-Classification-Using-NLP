@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-59927
+DATE OF ISSUE: December 12, 2024
+REQUIRED DELIVERY DATE: February 10, 2025
+REQUISITION ID: REQ-35366
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Paramount Financial Advisors
+Corporate Procurement Division
+Address: 9209 Innovation Boulevard, Suite 386, New York, NY 10001
+Procurement Officer: Mei Nakamura (mei.nakamura@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Summit Biotech Labs
+Commercial Sales & Fulfillment
+Address: 7996 Silicon Drive, Suite 383, Miami, FL 33101
+Vendor Code: VEN-8327
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Paramount Financial Advisors Logistics Facility, 1404 Silicon Drive, Suite 730, Miami, FL 33101
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 15 | Unit Rate: $1,800.00 | Extended: $27,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 6 | Unit Rate: $18,500.00 | Extended: $111,000.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 6 | Unit Rate: $1,250.00 | Extended: $7,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $145,500.00
+ESTIMATED TAX & SURCHARGES: $10,912.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $157,212.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-59927) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mei Nakamura
+Electronic Signature Verification ID: 0X13F2D047
+Date Authorized: 2024-12-12

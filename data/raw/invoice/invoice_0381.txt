@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-69151
+INVOICE DATE: August 25, 2026
+PAYMENT DUE DATE: October 09, 2026
+PURCHASE ORDER REFERENCE: PO-REF-3493
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Atlas Manufacturing Co.
+Billing Address: 409 Market Street, Suite 430, Seattle, WA 98101
+Tax ID / EIN: 64-3524885
+Contact: billing@atlasmanufac.com | Tel: +1-465-555-4651
+
+BILLED TO / CUSTOMER:
+Quantum Dynamics Corp.
+Billing Address: 9674 Lexington Avenue, Suite 434, Toronto, ON M5H 2N2
+Shipping Address: 8822 Innovation Boulevard, Suite 781, Dallas, TX 75201
+Customer Account ID: CUST-36257
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 10 | Unit Price: $3,200.00 | Line Total: $32,000.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 6 | Unit Price: $18,500.00 | Line Total: $111,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $143,000.00
+ESTIMATED TAX (10.00%): $14,300.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $157,800.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 106822504
+Account Number: ****-****-7388
+Swift Code / BIC: ATLAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

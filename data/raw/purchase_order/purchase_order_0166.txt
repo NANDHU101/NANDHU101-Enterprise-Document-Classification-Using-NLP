@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-18474
+DATE OF ISSUE: June 23, 2025
+REQUIRED DELIVERY DATE: July 07, 2025
+REQUISITION ID: REQ-73065
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+OmniCorp International
+Corporate Procurement Division
+Address: 1102 Technology Parkway, Suite 598, San Francisco, CA 94105
+Procurement Officer: Alexander Moretti (alexander.moretti@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Vanguard Software Solutions LLC
+Commercial Sales & Fulfillment
+Address: 5310 Wall Street, Suite 642, Seattle, WA 98101
+Vendor Code: VEN-1261
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: OmniCorp International Logistics Facility, 3142 Innovation Boulevard, Suite 174, Chicago, IL 60601
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 5 | Unit Rate: $9,500.00 | Extended: $47,500.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 13 | Unit Rate: $4,600.00 | Extended: $59,800.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $107,300.00
+ESTIMATED TAX & SURCHARGES: $8,047.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $115,797.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-18474) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Alexander Moretti
+Electronic Signature Verification ID: 0XE72D6882
+Date Authorized: 2025-06-23

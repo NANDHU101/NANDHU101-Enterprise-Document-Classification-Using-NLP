@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-99120
+DATE OF ISSUE: January 20, 2025
+REQUIRED DELIVERY DATE: February 03, 2025
+REQUISITION ID: REQ-79493
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Trident Maritime Logistics
+Corporate Procurement Division
+Address: 5346 Wall Street, Suite 885, Denver, CO 80202
+Procurement Officer: Carlos Nakamura (carlos.nakamura@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Acrobyte Cloud Systems
+Commercial Sales & Fulfillment
+Address: 1548 Silicon Drive, Suite 568, Toronto, ON M5H 2N2
+Vendor Code: VEN-5934
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Trident Maritime Logistics Logistics Facility, 9909 Lexington Avenue, Suite 471, New York, NY 10001
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 20 | Unit Rate: $4,600.00 | Extended: $92,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 16 | Unit Rate: $1,800.00 | Extended: $28,800.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 14 | Unit Rate: $18,500.00 | Extended: $259,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $379,800.00
+ESTIMATED TAX & SURCHARGES: $28,485.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $409,085.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-99120) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Carlos Nakamura
+Electronic Signature Verification ID: 0X955DF63B
+Date Authorized: 2025-01-20

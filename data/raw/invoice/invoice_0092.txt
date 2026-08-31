@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-37215
+INVOICE DATE: September 23, 2024
+PAYMENT DUE DATE: November 22, 2024
+PURCHASE ORDER REFERENCE: PO-REF-8404
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+BlueStone Capital Partners
+Billing Address: 4996 Wall Street, Suite 278, Singapore, SG 018981
+Tax ID / EIN: 13-7784575
+Contact: billing@bluestonecap.com | Tel: +1-663-555-5093
+
+BILLED TO / CUSTOMER:
+Crestline Retail Distribution
+Billing Address: 1651 Innovation Boulevard, Suite 243, San Francisco, CA 94105
+Shipping Address: 2089 Market Street, Suite 899, New York, NY 10001
+Customer Account ID: CUST-39135
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 10 | Unit Price: $8,500.00 | Line Total: $85,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 1 | Unit Price: $6,800.00 | Line Total: $6,800.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 4 | Unit Price: $3,200.00 | Line Total: $12,800.00
+  - Annual ERP Software Subscription & Support | Qty: 6 | Unit Price: $24,000.00 | Line Total: $144,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $248,600.00
+ESTIMATED TAX (8.00%): $19,888.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $268,488.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 651323128
+Account Number: ****-****-1802
+Swift Code / BIC: BLUEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

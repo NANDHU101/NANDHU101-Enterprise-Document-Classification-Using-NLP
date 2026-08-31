@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-41460
+INVOICE DATE: May 21, 2026
+PAYMENT DUE DATE: July 20, 2026
+PURCHASE ORDER REFERENCE: PO-REF-9401
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 3404 Technology Parkway, Suite 440, Austin, TX 78701
+Tax ID / EIN: 97-9472177
+Contact: billing@omnicorpinte.com | Tel: +1-480-555-9697
+
+BILLED TO / CUSTOMER:
+Vanguard Software Solutions LLC
+Billing Address: 6501 Enterprise Way, Suite 727, Miami, FL 33101
+Shipping Address: 3322 Innovation Boulevard, Suite 848, Toronto, ON M5H 2N2
+Customer Account ID: CUST-15167
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 1 | Unit Price: $14,500.00 | Line Total: $14,500.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 6 | Unit Price: $3,200.00 | Line Total: $19,200.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 6 | Unit Price: $1,800.00 | Line Total: $10,800.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 10 | Unit Price: $1,250.00 | Line Total: $12,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $57,000.00
+ESTIMATED TAX (8.25%): $4,702.50
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $62,052.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 928464858
+Account Number: ****-****-9209
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

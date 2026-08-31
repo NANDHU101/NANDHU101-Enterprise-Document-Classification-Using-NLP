@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-67579
+DATE OF ISSUE: August 27, 2025
+REQUIRED DELIVERY DATE: September 17, 2025
+REQUISITION ID: REQ-65480
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Horizon Health Systems
+Corporate Procurement Division
+Address: 3194 Technology Parkway, Suite 279, Toronto, ON M5H 2N2
+Procurement Officer: Mei Chen (mei.chen@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Acrobyte Cloud Systems
+Commercial Sales & Fulfillment
+Address: 8558 Wall Street, Suite 241, Chicago, IL 60601
+Vendor Code: VEN-4480
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Horizon Health Systems Logistics Facility, 4964 Innovation Boulevard, Suite 172, Dallas, TX 75201
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 9 | Unit Rate: $18,500.00 | Extended: $166,500.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 7 | Unit Rate: $3,200.00 | Extended: $22,400.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 2 | Unit Rate: $1,250.00 | Extended: $2,500.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 20 | Unit Rate: $6,800.00 | Extended: $136,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $327,400.00
+ESTIMATED TAX & SURCHARGES: $24,555.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $352,205.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-67579) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mei Chen
+Electronic Signature Verification ID: 0XAACA56FC
+Date Authorized: 2025-08-27

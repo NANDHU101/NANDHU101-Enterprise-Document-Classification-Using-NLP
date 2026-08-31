@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: OmniCorp International
+REPORTING PERIOD: Q4 Fiscal Year 2024 (Ended February 07, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2024, OmniCorp International demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $137.34M, reflecting a 22.3% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $137.34M
+Cost of Goods Sold (COGS) & Hosting:               ($50.00M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $87.34M  (Gross Margin: 63.6%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $16.02M
+  - Sales & Marketing (S&M):                        $12.46M
+  - General & Administrative (G&A):                 $7.12M
+Total Operating Expenses:                          ($35.61M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $51.73M  (EBITDA Margin: 37.7%)
+Provision for Corporate Income Taxes:              ($9.31M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $38.20M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.70
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $69.38M
+  - Accounts Receivable (Net of Allowances):        $60.70M
+  - Short-Term Liquid Marketable Securities:        $43.36M
+Total Current Assets:                               $173.44M
+Property, Plant & Equipment, Goodwill, IP:          $259.32M
+TOTAL CONSOLIDATED ASSETS:                          $432.76M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $90.34M
+  - Long-Term Senior Secured Debt Notes:            $178.96M
+TOTAL LIABILITIES:                                  $269.30M
+TOTAL SHAREHOLDERS' EQUITY:                         $163.46M
+TOTAL LIABILITIES AND EQUITY:                       $432.76M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $45.52M. Free Cash Flow (FCF) reached $33.63M after accounting for capital expenditures of $11.90M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Chen Moretti (chen.moretti@solutions.io)
+Date of Filing: 2025-02-07

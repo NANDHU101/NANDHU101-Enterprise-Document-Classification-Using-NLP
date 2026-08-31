@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-16827
+INVOICE DATE: August 20, 2023
+PAYMENT DUE DATE: September 19, 2023
+PURCHASE ORDER REFERENCE: PO-REF-4568
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Acrobyte Cloud Systems
+Billing Address: 1597 Lexington Avenue, Suite 446, Miami, FL 33101
+Tax ID / EIN: 90-2007511
+Contact: billing@acrobyteclou.com | Tel: +1-261-555-6824
+
+BILLED TO / CUSTOMER:
+Starlight Media Group
+Billing Address: 2621 Lexington Avenue, Suite 209, Los Angeles, CA 90012
+Shipping Address: 2161 Innovation Boulevard, Suite 424, Seattle, WA 98101
+Customer Account ID: CUST-83184
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 7 | Unit Price: $11,200.00 | Line Total: $78,400.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 4 | Unit Price: $1,250.00 | Line Total: $5,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 1 | Unit Price: $3,200.00 | Line Total: $3,200.00
+  - Annual ERP Software Subscription & Support | Qty: 1 | Unit Price: $24,000.00 | Line Total: $24,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 10 | Unit Price: $8,500.00 | Line Total: $85,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $195,600.00
+ESTIMATED TAX (10.00%): $19,560.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $215,310.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 269327426
+Account Number: ****-****-9190
+Swift Code / BIC: ACROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

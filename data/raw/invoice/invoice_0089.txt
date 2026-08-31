@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-16026
+INVOICE DATE: January 15, 2025
+PAYMENT DUE DATE: March 16, 2025
+PURCHASE ORDER REFERENCE: PO-REF-8729
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Vanguard Software Solutions LLC
+Billing Address: 2056 Enterprise Way, Suite 153, Dallas, TX 75201
+Tax ID / EIN: 32-4744423
+Contact: billing@vanguardsoft.com | Tel: +1-728-555-1752
+
+BILLED TO / CUSTOMER:
+Apex Global Logistics Inc.
+Billing Address: 6668 Market Street, Suite 576, Sydney, NSW 2000
+Shipping Address: 4725 Silicon Drive, Suite 418, Singapore, SG 018981
+Customer Account ID: CUST-52899
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 7 | Unit Price: $3,200.00 | Line Total: $22,400.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 4 | Unit Price: $1,250.00 | Line Total: $5,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 6 | Unit Price: $9,500.00 | Line Total: $57,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $84,400.00
+ESTIMATED TAX (8.00%): $6,752.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $91,652.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 713682070
+Account Number: ****-****-7108
+Swift Code / BIC: VANGUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-42052
+DATE OF ISSUE: November 27, 2026
+REQUIRED DELIVERY DATE: December 18, 2026
+REQUISITION ID: REQ-63030
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Synergy Global Trading Ltd.
+Corporate Procurement Division
+Address: 2956 Wall Street, Suite 792, London, UK EC1A 1BB
+Procurement Officer: David Thornton (david.thornton@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Evergreen Asset Management
+Commercial Sales & Fulfillment
+Address: 3351 Enterprise Way, Suite 147, Boston, MA 02108
+Vendor Code: VEN-2745
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Synergy Global Trading Ltd. Logistics Facility, 1524 Market Street, Suite 437, Sydney, NSW 2000
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 16 | Unit Rate: $9,500.00 | Extended: $152,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 11 | Unit Rate: $6,800.00 | Extended: $74,800.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 9 | Unit Rate: $14,500.00 | Extended: $130,500.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 13 | Unit Rate: $4,600.00 | Extended: $59,800.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $417,100.00
+ESTIMATED TAX & SURCHARGES: $31,282.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $448,832.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-42052) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: David Thornton
+Electronic Signature Verification ID: 0XD6BB2BBC
+Date Authorized: 2026-11-27

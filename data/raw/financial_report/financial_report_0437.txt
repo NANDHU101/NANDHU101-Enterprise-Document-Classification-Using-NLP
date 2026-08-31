@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Quantum Dynamics Corp.
+REPORTING PERIOD: Q4 Fiscal Year 2023 (Ended February 05, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2023, Quantum Dynamics Corp. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $157.99M, reflecting a 21.7% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $157.99M
+Cost of Goods Sold (COGS) & Hosting:               ($64.19M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $93.79M  (Gross Margin: 59.4%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $17.29M
+  - Sales & Marketing (S&M):                        $13.45M
+  - General & Administrative (G&A):                 $7.68M
+Total Operating Expenses:                          ($38.42M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $55.37M  (EBITDA Margin: 35.0%)
+Provision for Corporate Income Taxes:              ($9.97M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $41.70M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.47
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $53.28M
+  - Accounts Receivable (Net of Allowances):        $46.62M
+  - Short-Term Liquid Marketable Securities:        $33.30M
+Total Current Assets:                               $133.19M
+Property, Plant & Equipment, Goodwill, IP:          $468.62M
+TOTAL CONSOLIDATED ASSETS:                          $601.81M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $86.69M
+  - Long-Term Senior Secured Debt Notes:            $222.36M
+TOTAL LIABILITIES:                                  $309.04M
+TOTAL SHAREHOLDERS' EQUITY:                         $292.77M
+TOTAL LIABILITIES AND EQUITY:                       $601.81M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $48.72M. Free Cash Flow (FCF) reached $35.99M after accounting for capital expenditures of $12.73M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Carlos Al-Mansoor (carlos.al-mansoor@corporation.net)
+Date of Filing: 2023-02-05

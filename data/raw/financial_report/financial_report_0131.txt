@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Acrobyte Cloud Systems
+REPORTING PERIOD: Q3 Fiscal Year 2025 (Ended October 18, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2025, Acrobyte Cloud Systems demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $349.69M, reflecting a 21.9% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $349.69M
+Cost of Goods Sold (COGS) & Hosting:               ($154.54M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $195.15M  (Gross Margin: 55.8%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $50.72M
+  - Sales & Marketing (S&M):                        $39.45M
+  - General & Administrative (G&A):                 $22.54M
+Total Operating Expenses:                          ($112.72M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $82.43M  (EBITDA Margin: 23.6%)
+Provision for Corporate Income Taxes:              ($14.84M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $63.33M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.65
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $49.71M
+  - Accounts Receivable (Net of Allowances):        $43.49M
+  - Short-Term Liquid Marketable Securities:        $31.07M
+Total Current Assets:                               $124.27M
+Property, Plant & Equipment, Goodwill, IP:          $573.89M
+TOTAL CONSOLIDATED ASSETS:                          $698.16M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $79.06M
+  - Long-Term Senior Secured Debt Notes:            $180.88M
+TOTAL LIABILITIES:                                  $259.95M
+TOTAL SHAREHOLDERS' EQUITY:                         $438.22M
+TOTAL LIABILITIES AND EQUITY:                       $698.16M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $72.54M. Free Cash Flow (FCF) reached $53.58M after accounting for capital expenditures of $18.96M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Lucas O'Connor (lucas.o'connor@corporation.net)
+Date of Filing: 2026-10-18

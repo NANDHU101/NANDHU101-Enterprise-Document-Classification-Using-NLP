@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-31417
+INVOICE DATE: February 16, 2025
+PAYMENT DUE DATE: April 02, 2025
+PURCHASE ORDER REFERENCE: PO-REF-8573
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Nexus Enterprise Technologies
+Billing Address: 6582 Lexington Avenue, Suite 246, Denver, CO 80202
+Tax ID / EIN: 43-3342608
+Contact: billing@nexusenterpr.com | Tel: +1-452-555-9830
+
+BILLED TO / CUSTOMER:
+Starlight Media Group
+Billing Address: 4404 Lexington Avenue, Suite 538, Miami, FL 33101
+Shipping Address: 9660 Innovation Boulevard, Suite 324, Boston, MA 02108
+Customer Account ID: CUST-28131
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - AI Model Fine-tuning & Production Deployment | Qty: 4 | Unit Price: $18,500.00 | Line Total: $74,000.00
+  - Data Warehouse ETL Migration Consulting | Qty: 1 | Unit Price: $11,200.00 | Line Total: $11,200.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 6 | Unit Price: $1,250.00 | Line Total: $7,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $92,700.00
+ESTIMATED TAX (10.00%): $9,270.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $102,320.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 328306011
+Account Number: ****-****-9179
+Swift Code / BIC: NEXUUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

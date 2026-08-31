@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-18161
+INVOICE DATE: May 10, 2025
+PAYMENT DUE DATE: July 09, 2025
+PURCHASE ORDER REFERENCE: PO-REF-4388
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Summit Biotech Labs
+Billing Address: 4571 Innovation Boulevard, Suite 129, Denver, CO 80202
+Tax ID / EIN: 59-6639317
+Contact: billing@summitbiotec.com | Tel: +1-884-555-7624
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 2804 Silicon Drive, Suite 230, Denver, CO 80202
+Shipping Address: 8851 Market Street, Suite 503, Sydney, NSW 2000
+Customer Account ID: CUST-87580
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 8 | Unit Price: $7,500.00 | Line Total: $60,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 1 | Unit Price: $1,800.00 | Line Total: $1,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $61,800.00
+ESTIMATED TAX (8.25%): $5,098.50
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $67,248.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 624232414
+Account Number: ****-****-4595
+Swift Code / BIC: SUMMUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

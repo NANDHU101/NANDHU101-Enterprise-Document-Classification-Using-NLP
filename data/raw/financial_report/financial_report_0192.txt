@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Synergy Global Trading Ltd.
+REPORTING PERIOD: Q4 Fiscal Year 2025 (Ended November 17, 2024)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2025, Synergy Global Trading Ltd. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $131.94M, reflecting a 11.8% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $131.94M
+Cost of Goods Sold (COGS) & Hosting:               ($50.99M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $80.95M  (Gross Margin: 61.4%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $12.61M
+  - Sales & Marketing (S&M):                        $9.81M
+  - General & Administrative (G&A):                 $5.60M
+Total Operating Expenses:                          ($28.02M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $52.93M  (EBITDA Margin: 40.1%)
+Provision for Corporate Income Taxes:              ($9.53M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $42.47M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.69
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $93.12M
+  - Accounts Receivable (Net of Allowances):        $81.48M
+  - Short-Term Liquid Marketable Securities:        $58.20M
+Total Current Assets:                               $232.79M
+Property, Plant & Equipment, Goodwill, IP:          $306.05M
+TOTAL CONSOLIDATED ASSETS:                          $538.84M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $90.65M
+  - Long-Term Senior Secured Debt Notes:            $108.12M
+TOTAL LIABILITIES:                                  $198.78M
+TOTAL SHAREHOLDERS' EQUITY:                         $340.06M
+TOTAL LIABILITIES AND EQUITY:                       $538.84M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $46.58M. Free Cash Flow (FCF) reached $34.40M after accounting for capital expenditures of $12.17M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Chen Sterling (chen.sterling@corporation.net)
+Date of Filing: 2024-11-17

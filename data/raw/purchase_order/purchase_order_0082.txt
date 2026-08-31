@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-88765
+DATE OF ISSUE: August 13, 2026
+REQUIRED DELIVERY DATE: September 03, 2026
+REQUISITION ID: REQ-78447
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Evergreen Asset Management
+Corporate Procurement Division
+Address: 9985 Enterprise Way, Suite 101, Austin, TX 78701
+Procurement Officer: Lucas Sinclair (lucas.sinclair@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Horizon Health Systems
+Commercial Sales & Fulfillment
+Address: 4807 Wall Street, Suite 585, Singapore, SG 018981
+Vendor Code: VEN-4638
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Evergreen Asset Management Logistics Facility, 5900 Technology Parkway, Suite 332, Austin, TX 78701
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 8 | Unit Rate: $3,200.00 | Extended: $25,600.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 9 | Unit Rate: $11,200.00 | Extended: $100,800.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 6 | Unit Rate: $7,500.00 | Extended: $45,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 7 | Unit Rate: $18,500.00 | Extended: $129,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $300,900.00
+ESTIMATED TAX & SURCHARGES: $22,567.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $323,717.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-88765) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Lucas Sinclair
+Electronic Signature Verification ID: 0X7C589836
+Date Authorized: 2026-08-13

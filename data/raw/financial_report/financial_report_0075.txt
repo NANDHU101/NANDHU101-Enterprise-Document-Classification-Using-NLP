@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Acrobyte Cloud Systems
+REPORTING PERIOD: Q3 Fiscal Year 2024 (Ended September 23, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2024, Acrobyte Cloud Systems demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $226.18M, reflecting a 18.1% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $226.18M
+Cost of Goods Sold (COGS) & Hosting:               ($107.18M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $119.00M  (Gross Margin: 52.6%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $33.67M
+  - Sales & Marketing (S&M):                        $26.19M
+  - General & Administrative (G&A):                 $14.96M
+Total Operating Expenses:                          ($74.82M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $44.18M  (EBITDA Margin: 19.5%)
+Provision for Corporate Income Taxes:              ($7.95M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $32.98M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.31
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $117.89M
+  - Accounts Receivable (Net of Allowances):        $103.15M
+  - Short-Term Liquid Marketable Securities:        $73.68M
+Total Current Assets:                               $294.72M
+Property, Plant & Equipment, Goodwill, IP:          $278.13M
+TOTAL CONSOLIDATED ASSETS:                          $572.85M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $58.37M
+  - Long-Term Senior Secured Debt Notes:            $121.25M
+TOTAL LIABILITIES:                                  $179.62M
+TOTAL SHAREHOLDERS' EQUITY:                         $393.22M
+TOTAL LIABILITIES AND EQUITY:                       $572.85M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $38.88M. Free Cash Flow (FCF) reached $28.72M after accounting for capital expenditures of $10.16M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: James Moretti (james.moretti@corporation.net)
+Date of Filing: 2026-09-23

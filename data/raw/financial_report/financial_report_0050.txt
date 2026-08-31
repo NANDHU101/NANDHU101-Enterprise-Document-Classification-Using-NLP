@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Evergreen Asset Management
+REPORTING PERIOD: Q4 Fiscal Year 2022 (Ended April 28, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2022, Evergreen Asset Management demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $292.83M, reflecting a 13.6% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $292.83M
+Cost of Goods Sold (COGS) & Hosting:               ($128.36M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $164.48M  (Gross Margin: 56.2%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $33.78M
+  - Sales & Marketing (S&M):                        $26.28M
+  - General & Administrative (G&A):                 $15.02M
+Total Operating Expenses:                          ($75.08M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $89.40M  (EBITDA Margin: 30.5%)
+Provision for Corporate Income Taxes:              ($16.09M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $63.89M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.81
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $105.92M
+  - Accounts Receivable (Net of Allowances):        $92.68M
+  - Short-Term Liquid Marketable Securities:        $66.20M
+Total Current Assets:                               $264.81M
+Property, Plant & Equipment, Goodwill, IP:          $597.48M
+TOTAL CONSOLIDATED ASSETS:                          $862.29M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $82.37M
+  - Long-Term Senior Secured Debt Notes:            $249.34M
+TOTAL LIABILITIES:                                  $331.71M
+TOTAL SHAREHOLDERS' EQUITY:                         $530.58M
+TOTAL LIABILITIES AND EQUITY:                       $862.29M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $78.67M. Free Cash Flow (FCF) reached $58.11M after accounting for capital expenditures of $20.56M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Alexander Thornton (alexander.thornton@solutions.io)
+Date of Filing: 2023-04-28

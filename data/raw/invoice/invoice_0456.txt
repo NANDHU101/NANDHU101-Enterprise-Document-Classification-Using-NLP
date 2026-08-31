@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-95654
+INVOICE DATE: May 06, 2025
+PAYMENT DUE DATE: June 05, 2025
+PURCHASE ORDER REFERENCE: PO-REF-7571
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Paramount Financial Advisors
+Billing Address: 2546 Lexington Avenue, Suite 389, San Francisco, CA 94105
+Tax ID / EIN: 52-6367876
+Contact: billing@paramountfin.com | Tel: +1-793-555-4919
+
+BILLED TO / CUSTOMER:
+Acrobyte Cloud Systems
+Billing Address: 7990 Innovation Boulevard, Suite 225, Atlanta, GA 30303
+Shipping Address: 9145 Lexington Avenue, Suite 409, Miami, FL 33101
+Customer Account ID: CUST-37495
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - AI Model Fine-tuning & Production Deployment | Qty: 8 | Unit Price: $18,500.00 | Line Total: $148,000.00
+  - Data Warehouse ETL Migration Consulting | Qty: 3 | Unit Price: $11,200.00 | Line Total: $33,600.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 3 | Unit Price: $14,500.00 | Line Total: $43,500.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 1 | Unit Price: $7,500.00 | Line Total: $7,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $232,600.00
+ESTIMATED TAX (5.00%): $11,630.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $244,230.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 582024385
+Account Number: ****-****-3066
+Swift Code / BIC: PARAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

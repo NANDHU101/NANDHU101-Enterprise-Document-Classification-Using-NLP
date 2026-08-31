@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: OmniCorp International
+REPORTING PERIOD: Q2 Fiscal Year 2025 (Ended September 18, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q2 FY2025, OmniCorp International demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $197.60M, reflecting a 23.7% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $197.60M
+Cost of Goods Sold (COGS) & Hosting:               ($108.55M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $89.05M  (Gross Margin: 45.1%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $19.57M
+  - Sales & Marketing (S&M):                        $15.22M
+  - General & Administrative (G&A):                 $8.70M
+Total Operating Expenses:                          ($43.49M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $45.55M  (EBITDA Margin: 23.1%)
+Provision for Corporate Income Taxes:              ($8.20M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $35.66M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.88
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $74.01M
+  - Accounts Receivable (Net of Allowances):        $64.76M
+  - Short-Term Liquid Marketable Securities:        $46.26M
+Total Current Assets:                               $185.04M
+Property, Plant & Equipment, Goodwill, IP:          $511.38M
+TOTAL CONSOLIDATED ASSETS:                          $696.41M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $48.38M
+  - Long-Term Senior Secured Debt Notes:            $276.82M
+TOTAL LIABILITIES:                                  $325.20M
+TOTAL SHAREHOLDERS' EQUITY:                         $371.21M
+TOTAL LIABILITIES AND EQUITY:                       $696.41M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $40.09M. Free Cash Flow (FCF) reached $29.61M after accounting for capital expenditures of $10.48M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Mei Chen (mei.chen@globaltech.org)
+Date of Filing: 2023-09-18

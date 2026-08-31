@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-86143
+DATE OF ISSUE: October 27, 2024
+REQUIRED DELIVERY DATE: December 26, 2024
+REQUISITION ID: REQ-19126
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Summit Biotech Labs
+Corporate Procurement Division
+Address: 3196 Innovation Boulevard, Suite 809, Toronto, ON M5H 2N2
+Procurement Officer: Alexander Dubois (alexander.dubois@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Frontier Renewable Energies
+Commercial Sales & Fulfillment
+Address: 4353 Silicon Drive, Suite 871, Sydney, NSW 2000
+Vendor Code: VEN-1315
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Summit Biotech Labs Logistics Facility, 4041 Wall Street, Suite 640, Singapore, SG 018981
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 20 | Unit Rate: $6,800.00 | Extended: $136,000.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 4 | Unit Rate: $7,500.00 | Extended: $30,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $166,000.00
+ESTIMATED TAX & SURCHARGES: $12,450.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $178,900.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-86143) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Alexander Dubois
+Electronic Signature Verification ID: 0XB0DC819E
+Date Authorized: 2024-10-27

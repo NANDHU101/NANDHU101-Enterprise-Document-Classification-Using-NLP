@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-54914
+INVOICE DATE: March 12, 2026
+PAYMENT DUE DATE: May 11, 2026
+PURCHASE ORDER REFERENCE: PO-REF-7704
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 9541 Silicon Drive, Suite 601, Austin, TX 78701
+Tax ID / EIN: 21-3171071
+Contact: billing@omnicorpinte.com | Tel: +1-829-555-8105
+
+BILLED TO / CUSTOMER:
+Horizon Health Systems
+Billing Address: 7135 Innovation Boulevard, Suite 588, Atlanta, GA 30303
+Shipping Address: 6380 Market Street, Suite 646, New York, NY 10001
+Customer Account ID: CUST-36137
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 8 | Unit Price: $11,200.00 | Line Total: $89,600.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 6 | Unit Price: $3,200.00 | Line Total: $19,200.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 3 | Unit Price: $8,500.00 | Line Total: $25,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $134,300.00
+ESTIMATED TAX (8.25%): $11,079.75
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $145,379.75
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 324822604
+Account Number: ****-****-3762
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

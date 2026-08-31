@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: BlueStone Capital Partners
+REPORTING PERIOD: Q1 Fiscal Year 2022 (Ended May 24, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2022, BlueStone Capital Partners demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $135.93M, reflecting a 17.2% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $135.93M
+Cost of Goods Sold (COGS) & Hosting:               ($74.07M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $61.86M  (Gross Margin: 45.5%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $17.01M
+  - Sales & Marketing (S&M):                        $13.23M
+  - General & Administrative (G&A):                 $7.56M
+Total Operating Expenses:                          ($37.79M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $24.07M  (EBITDA Margin: 17.7%)
+Provision for Corporate Income Taxes:              ($4.33M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $19.99M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.52
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $82.58M
+  - Accounts Receivable (Net of Allowances):        $72.26M
+  - Short-Term Liquid Marketable Securities:        $51.62M
+Total Current Assets:                               $206.46M
+Property, Plant & Equipment, Goodwill, IP:          $523.32M
+TOTAL CONSOLIDATED ASSETS:                          $729.78M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $59.95M
+  - Long-Term Senior Secured Debt Notes:            $204.52M
+TOTAL LIABILITIES:                                  $264.46M
+TOTAL SHAREHOLDERS' EQUITY:                         $465.32M
+TOTAL LIABILITIES AND EQUITY:                       $729.78M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $21.18M. Free Cash Flow (FCF) reached $15.64M after accounting for capital expenditures of $5.54M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Carlos Kovacs (carlos.kovacs@solutions.io)
+Date of Filing: 2025-05-24

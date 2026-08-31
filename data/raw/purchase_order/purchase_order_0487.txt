@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-81678
+DATE OF ISSUE: May 01, 2025
+REQUIRED DELIVERY DATE: May 15, 2025
+REQUISITION ID: REQ-22093
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Horizon Health Systems
+Corporate Procurement Division
+Address: 4851 Enterprise Way, Suite 412, Singapore, SG 018981
+Procurement Officer: Priya Sinclair (priya.sinclair@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+AeroTech Aerospace Industries
+Commercial Sales & Fulfillment
+Address: 9282 Market Street, Suite 732, Austin, TX 78701
+Vendor Code: VEN-9612
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Horizon Health Systems Logistics Facility, 9968 Market Street, Suite 658, Los Angeles, CA 90012
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 2 | Unit Rate: $3,200.00 | Extended: $6,400.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 7 | Unit Rate: $8,500.00 | Extended: $59,500.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 4 | Unit Rate: $18,500.00 | Extended: $74,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 8 | Unit Rate: $6,800.00 | Extended: $54,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $194,300.00
+ESTIMATED TAX & SURCHARGES: $14,572.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $209,672.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-81678) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Priya Sinclair
+Electronic Signature Verification ID: 0XB50CB05B
+Date Authorized: 2025-05-01

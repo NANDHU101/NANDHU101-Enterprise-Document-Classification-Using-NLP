@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-89842
+DATE OF ISSUE: March 26, 2024
+REQUIRED DELIVERY DATE: April 25, 2024
+REQUISITION ID: REQ-24021
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Acrobyte Cloud Systems
+Corporate Procurement Division
+Address: 3186 Silicon Drive, Suite 706, Denver, CO 80202
+Procurement Officer: Olivia Al-Mansoor (olivia.al-mansoor@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+OmniCorp International
+Commercial Sales & Fulfillment
+Address: 9082 Technology Parkway, Suite 825, New York, NY 10001
+Vendor Code: VEN-6004
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Acrobyte Cloud Systems Logistics Facility, 5528 Innovation Boulevard, Suite 246, Atlanta, GA 30303
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 20 | Unit Rate: $1,250.00 | Extended: $25,000.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 15 | Unit Rate: $11,200.00 | Extended: $168,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 16 | Unit Rate: $18,500.00 | Extended: $296,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $489,000.00
+ESTIMATED TAX & SURCHARGES: $36,675.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $526,125.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-89842) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia Al-Mansoor
+Electronic Signature Verification ID: 0X8130DE2D
+Date Authorized: 2024-03-26

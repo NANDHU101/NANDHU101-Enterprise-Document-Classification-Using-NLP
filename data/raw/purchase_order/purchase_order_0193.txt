@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-62403
+DATE OF ISSUE: February 19, 2023
+REQUIRED DELIVERY DATE: March 21, 2023
+REQUISITION ID: REQ-13898
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Paramount Financial Advisors
+Corporate Procurement Division
+Address: 6770 Innovation Boulevard, Suite 291, Seattle, WA 98101
+Procurement Officer: Olivia Sterling (olivia.sterling@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Summit Biotech Labs
+Commercial Sales & Fulfillment
+Address: 1102 Silicon Drive, Suite 511, San Francisco, CA 94105
+Vendor Code: VEN-3668
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Paramount Financial Advisors Logistics Facility, 9567 Lexington Avenue, Suite 115, Sydney, NSW 2000
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 3 | Unit Rate: $3,200.00 | Extended: $9,600.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 10 | Unit Rate: $8,500.00 | Extended: $85,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 19 | Unit Rate: $4,600.00 | Extended: $87,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $182,000.00
+ESTIMATED TAX & SURCHARGES: $13,650.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $196,100.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-62403) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia Sterling
+Electronic Signature Verification ID: 0X897D31C4
+Date Authorized: 2023-02-19

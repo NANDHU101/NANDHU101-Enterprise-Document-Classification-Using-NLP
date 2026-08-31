@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: AeroTech Aerospace Industries
+REPORTING PERIOD: Q1 Fiscal Year 2023 (Ended September 08, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2023, AeroTech Aerospace Industries demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $218.71M, reflecting a 9.9% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $218.71M
+Cost of Goods Sold (COGS) & Hosting:               ($100.39M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $118.32M  (Gross Margin: 54.1%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $30.96M
+  - Sales & Marketing (S&M):                        $24.08M
+  - General & Administrative (G&A):                 $13.76M
+Total Operating Expenses:                          ($68.81M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $49.51M  (EBITDA Margin: 22.6%)
+Provision for Corporate Income Taxes:              ($8.91M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $36.57M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.59
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $50.99M
+  - Accounts Receivable (Net of Allowances):        $44.62M
+  - Short-Term Liquid Marketable Securities:        $31.87M
+Total Current Assets:                               $127.48M
+Property, Plant & Equipment, Goodwill, IP:          $321.44M
+TOTAL CONSOLIDATED ASSETS:                          $448.92M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $62.80M
+  - Long-Term Senior Secured Debt Notes:            $205.13M
+TOTAL LIABILITIES:                                  $267.93M
+TOTAL SHAREHOLDERS' EQUITY:                         $180.99M
+TOTAL LIABILITIES AND EQUITY:                       $448.92M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $43.57M. Free Cash Flow (FCF) reached $32.18M after accounting for capital expenditures of $11.39M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Fatima Moretti (fatima.moretti@corporation.net)
+Date of Filing: 2023-09-08

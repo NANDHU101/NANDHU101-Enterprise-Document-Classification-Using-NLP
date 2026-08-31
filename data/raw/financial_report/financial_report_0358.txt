@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Starlight Media Group
+REPORTING PERIOD: Q3 Fiscal Year 2024 (Ended March 26, 2023)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2024, Starlight Media Group demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $144.83M, reflecting a 10.0% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $144.83M
+Cost of Goods Sold (COGS) & Hosting:               ($71.48M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $73.35M  (Gross Margin: 50.6%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $19.41M
+  - Sales & Marketing (S&M):                        $15.10M
+  - General & Administrative (G&A):                 $8.63M
+Total Operating Expenses:                          ($43.14M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $30.21M  (EBITDA Margin: 20.9%)
+Provision for Corporate Income Taxes:              ($5.44M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $25.47M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.21
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $105.09M
+  - Accounts Receivable (Net of Allowances):        $91.95M
+  - Short-Term Liquid Marketable Securities:        $65.68M
+Total Current Assets:                               $262.72M
+Property, Plant & Equipment, Goodwill, IP:          $570.03M
+TOTAL CONSOLIDATED ASSETS:                          $832.75M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $40.65M
+  - Long-Term Senior Secured Debt Notes:            $194.50M
+TOTAL LIABILITIES:                                  $235.15M
+TOTAL SHAREHOLDERS' EQUITY:                         $597.60M
+TOTAL LIABILITIES AND EQUITY:                       $832.75M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $26.58M. Free Cash Flow (FCF) reached $19.63M after accounting for capital expenditures of $6.95M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: David Patel (david.patel@solutions.io)
+Date of Filing: 2023-03-26

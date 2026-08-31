@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-95818
+DATE OF ISSUE: March 23, 2025
+REQUIRED DELIVERY DATE: April 13, 2025
+REQUISITION ID: REQ-94355
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Frontier Renewable Energies
+Corporate Procurement Division
+Address: 6605 Market Street, Suite 432, Atlanta, GA 30303
+Procurement Officer: Rachel Johansson (rachel.johansson@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Apex Global Logistics Inc.
+Commercial Sales & Fulfillment
+Address: 2869 Technology Parkway, Suite 756, Los Angeles, CA 90012
+Vendor Code: VEN-9810
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Frontier Renewable Energies Logistics Facility, 111 Innovation Boulevard, Suite 694, Chicago, IL 60601
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 15 | Unit Rate: $3,200.00 | Extended: $48,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 16 | Unit Rate: $1,800.00 | Extended: $28,800.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 18 | Unit Rate: $18,500.00 | Extended: $333,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $409,800.00
+ESTIMATED TAX & SURCHARGES: $30,735.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $441,335.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-95818) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Rachel Johansson
+Electronic Signature Verification ID: 0XA56F769B
+Date Authorized: 2025-03-23

@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-96331
+DATE OF ISSUE: April 18, 2023
+REQUIRED DELIVERY DATE: May 18, 2023
+REQUISITION ID: REQ-99641
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Synergy Global Trading Ltd.
+Corporate Procurement Division
+Address: 9513 Innovation Boulevard, Suite 119, Miami, FL 33101
+Procurement Officer: Priya Nakamura (priya.nakamura@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Frontier Renewable Energies
+Commercial Sales & Fulfillment
+Address: 4641 Wall Street, Suite 317, Singapore, SG 018981
+Vendor Code: VEN-4001
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Synergy Global Trading Ltd. Logistics Facility, 5781 Technology Parkway, Suite 580, Los Angeles, CA 90012
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 15 | Unit Rate: $7,500.00 | Extended: $112,500.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 16 | Unit Rate: $4,600.00 | Extended: $73,600.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 13 | Unit Rate: $6,800.00 | Extended: $88,400.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 10 | Unit Rate: $3,200.00 | Extended: $32,000.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 20 | Unit Rate: $1,250.00 | Extended: $25,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $331,500.00
+ESTIMATED TAX & SURCHARGES: $24,862.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $356,612.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-96331) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Priya Nakamura
+Electronic Signature Verification ID: 0X9ED4E35B
+Date Authorized: 2023-04-18

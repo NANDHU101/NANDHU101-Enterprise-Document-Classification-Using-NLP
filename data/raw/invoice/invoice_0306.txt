@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-77024
+INVOICE DATE: April 16, 2026
+PAYMENT DUE DATE: June 15, 2026
+PURCHASE ORDER REFERENCE: PO-REF-5146
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Trident Maritime Logistics
+Billing Address: 6189 Wall Street, Suite 898, Austin, TX 78701
+Tax ID / EIN: 50-3051914
+Contact: billing@tridentmarit.com | Tel: +1-209-555-6219
+
+BILLED TO / CUSTOMER:
+Horizon Health Systems
+Billing Address: 278 Lexington Avenue, Suite 318, Boston, MA 02108
+Shipping Address: 7724 Enterprise Way, Suite 429, Toronto, ON M5H 2N2
+Customer Account ID: CUST-40493
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 7 | Unit Price: $7,500.00 | Line Total: $52,500.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 1 | Unit Price: $18,500.00 | Line Total: $18,500.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 2 | Unit Price: $9,500.00 | Line Total: $19,000.00
+  - Data Warehouse ETL Migration Consulting | Qty: 3 | Unit Price: $11,200.00 | Line Total: $33,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $123,600.00
+ESTIMATED TAX (8.25%): $10,197.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $134,297.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 177996967
+Account Number: ****-****-4525
+Swift Code / BIC: TRIDUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

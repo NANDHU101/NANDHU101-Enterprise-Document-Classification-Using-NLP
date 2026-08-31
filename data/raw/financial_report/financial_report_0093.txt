@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Frontier Renewable Energies
+REPORTING PERIOD: Q1 Fiscal Year 2024 (Ended May 08, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2024, Frontier Renewable Energies demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $89.15M, reflecting a 16.2% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $89.15M
+Cost of Goods Sold (COGS) & Hosting:               ($37.60M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $51.55M  (Gross Margin: 57.8%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $9.62M
+  - Sales & Marketing (S&M):                        $7.48M
+  - General & Administrative (G&A):                 $4.28M
+Total Operating Expenses:                          ($21.38M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $30.17M  (EBITDA Margin: 33.8%)
+Provision for Corporate Income Taxes:              ($5.43M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $25.11M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.58
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $69.31M
+  - Accounts Receivable (Net of Allowances):        $60.64M
+  - Short-Term Liquid Marketable Securities:        $43.32M
+Total Current Assets:                               $173.26M
+Property, Plant & Equipment, Goodwill, IP:          $514.99M
+TOTAL CONSOLIDATED ASSETS:                          $688.26M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $76.59M
+  - Long-Term Senior Secured Debt Notes:            $213.94M
+TOTAL LIABILITIES:                                  $290.53M
+TOTAL SHAREHOLDERS' EQUITY:                         $397.73M
+TOTAL LIABILITIES AND EQUITY:                       $688.26M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $26.55M. Free Cash Flow (FCF) reached $19.61M after accounting for capital expenditures of $6.94M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Chen Patel (chen.patel@globaltech.org)
+Date of Filing: 2026-05-08

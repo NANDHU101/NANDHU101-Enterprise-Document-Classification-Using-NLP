@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-55268
+INVOICE DATE: September 25, 2023
+PAYMENT DUE DATE: November 09, 2023
+PURCHASE ORDER REFERENCE: PO-REF-7532
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 6393 Silicon Drive, Suite 528, Miami, FL 33101
+Tax ID / EIN: 41-3679315
+Contact: billing@omnicorpinte.com | Tel: +1-535-555-6123
+
+BILLED TO / CUSTOMER:
+Frontier Renewable Energies
+Billing Address: 3210 Silicon Drive, Suite 610, Austin, TX 78701
+Shipping Address: 8533 Innovation Boulevard, Suite 415, Denver, CO 80202
+Customer Account ID: CUST-75191
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 8 | Unit Price: $11,200.00 | Line Total: $89,600.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 2 | Unit Price: $14,500.00 | Line Total: $29,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $118,600.00
+ESTIMATED TAX (8.25%): $9,784.50
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $128,884.50
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 154337019
+Account Number: ****-****-5754
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

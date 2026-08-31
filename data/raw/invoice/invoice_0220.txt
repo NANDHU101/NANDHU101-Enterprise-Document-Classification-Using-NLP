@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-80041
+INVOICE DATE: January 12, 2023
+PAYMENT DUE DATE: March 13, 2023
+PURCHASE ORDER REFERENCE: PO-REF-1293
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Quantum Dynamics Corp.
+Billing Address: 1535 Technology Parkway, Suite 114, Austin, TX 78701
+Tax ID / EIN: 34-2877580
+Contact: billing@quantumdynam.com | Tel: +1-216-555-4083
+
+BILLED TO / CUSTOMER:
+BlueStone Capital Partners
+Billing Address: 539 Technology Parkway, Suite 764, Denver, CO 80202
+Shipping Address: 2478 Lexington Avenue, Suite 546, Seattle, WA 98101
+Customer Account ID: CUST-92058
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 8 | Unit Price: $1,250.00 | Line Total: $10,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 8 | Unit Price: $3,200.00 | Line Total: $25,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $35,600.00
+ESTIMATED TAX (10.00%): $3,560.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $39,660.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 963976413
+Account Number: ****-****-5958
+Swift Code / BIC: QUANUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

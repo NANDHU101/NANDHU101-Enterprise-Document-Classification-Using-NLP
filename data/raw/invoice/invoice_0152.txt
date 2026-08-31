@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-68407
+INVOICE DATE: July 04, 2023
+PAYMENT DUE DATE: August 03, 2023
+PURCHASE ORDER REFERENCE: PO-REF-9269
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 2309 Innovation Boulevard, Suite 302, Los Angeles, CA 90012
+Tax ID / EIN: 72-7632348
+Contact: billing@omnicorpinte.com | Tel: +1-867-555-4212
+
+BILLED TO / CUSTOMER:
+Vanguard Software Solutions LLC
+Billing Address: 9294 Enterprise Way, Suite 636, London, UK EC1A 1BB
+Shipping Address: 4134 Technology Parkway, Suite 372, San Francisco, CA 94105
+Customer Account ID: CUST-66369
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 2 | Unit Price: $24,000.00 | Line Total: $48,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 8 | Unit Price: $1,800.00 | Line Total: $14,400.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 10 | Unit Price: $3,200.00 | Line Total: $32,000.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 1 | Unit Price: $7,500.00 | Line Total: $7,500.00
+  - Data Warehouse ETL Migration Consulting | Qty: 9 | Unit Price: $11,200.00 | Line Total: $100,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $202,700.00
+ESTIMATED TAX (10.00%): $20,270.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $223,320.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 930888412
+Account Number: ****-****-3136
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-78114
+INVOICE DATE: May 30, 2023
+PAYMENT DUE DATE: July 29, 2023
+PURCHASE ORDER REFERENCE: PO-REF-4878
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Synergy Global Trading Ltd.
+Billing Address: 2189 Market Street, Suite 552, Sydney, NSW 2000
+Tax ID / EIN: 17-6057845
+Contact: billing@synergygloba.com | Tel: +1-825-555-8075
+
+BILLED TO / CUSTOMER:
+Vanguard Software Solutions LLC
+Billing Address: 1177 Market Street, Suite 157, Dallas, TX 75201
+Shipping Address: 9262 Market Street, Suite 490, Chicago, IL 60601
+Customer Account ID: CUST-62649
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - AI Model Fine-tuning & Production Deployment | Qty: 10 | Unit Price: $18,500.00 | Line Total: $185,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 2 | Unit Price: $4,600.00 | Line Total: $9,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $194,200.00
+ESTIMATED TAX (5.00%): $9,710.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $203,910.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 844493568
+Account Number: ****-****-2065
+Swift Code / BIC: SYNEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

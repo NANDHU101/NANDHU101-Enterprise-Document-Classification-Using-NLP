@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-76249
+INVOICE DATE: May 08, 2024
+PAYMENT DUE DATE: June 07, 2024
+PURCHASE ORDER REFERENCE: PO-REF-8491
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Apex Global Logistics Inc.
+Billing Address: 6706 Wall Street, Suite 510, New York, NY 10001
+Tax ID / EIN: 16-4265774
+Contact: billing@apexgloballo.com | Tel: +1-571-555-5728
+
+BILLED TO / CUSTOMER:
+BlueStone Capital Partners
+Billing Address: 1304 Innovation Boulevard, Suite 561, Los Angeles, CA 90012
+Shipping Address: 9108 Wall Street, Suite 738, Singapore, SG 018981
+Customer Account ID: CUST-99181
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 10 | Unit Price: $1,250.00 | Line Total: $12,500.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 8 | Unit Price: $6,800.00 | Line Total: $54,400.00
+  - Annual ERP Software Subscription & Support | Qty: 5 | Unit Price: $24,000.00 | Line Total: $120,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 9 | Unit Price: $4,600.00 | Line Total: $41,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $228,300.00
+ESTIMATED TAX (5.00%): $11,415.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $239,715.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 881155839
+Account Number: ****-****-6992
+Swift Code / BIC: APEXUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

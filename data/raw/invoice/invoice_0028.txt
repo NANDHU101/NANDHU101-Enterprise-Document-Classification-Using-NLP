@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-19807
+INVOICE DATE: June 26, 2024
+PAYMENT DUE DATE: August 10, 2024
+PURCHASE ORDER REFERENCE: PO-REF-8692
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 1746 Innovation Boulevard, Suite 810, Austin, TX 78701
+Tax ID / EIN: 48-1485654
+Contact: billing@omnicorpinte.com | Tel: +1-247-555-6314
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 1019 Wall Street, Suite 483, Boston, MA 02108
+Shipping Address: 7156 Technology Parkway, Suite 643, Seattle, WA 98101
+Customer Account ID: CUST-64008
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - AI Model Fine-tuning & Production Deployment | Qty: 6 | Unit Price: $18,500.00 | Line Total: $111,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 8 | Unit Price: $8,500.00 | Line Total: $68,000.00
+  - Data Warehouse ETL Migration Consulting | Qty: 9 | Unit Price: $11,200.00 | Line Total: $100,800.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 1 | Unit Price: $9,500.00 | Line Total: $9,500.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 10 | Unit Price: $1,800.00 | Line Total: $18,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $307,300.00
+ESTIMATED TAX (5.00%): $15,365.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $322,815.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 565973314
+Account Number: ****-****-2612
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-49477
+DATE OF ISSUE: September 21, 2023
+REQUIRED DELIVERY DATE: October 21, 2023
+REQUISITION ID: REQ-33488
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Paramount Financial Advisors
+Corporate Procurement Division
+Address: 3314 Market Street, Suite 134, Atlanta, GA 30303
+Procurement Officer: Rachel Vance (rachel.vance@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Synergy Global Trading Ltd.
+Commercial Sales & Fulfillment
+Address: 964 Technology Parkway, Suite 155, Seattle, WA 98101
+Vendor Code: VEN-4031
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Paramount Financial Advisors Logistics Facility, 8328 Innovation Boulevard, Suite 443, Singapore, SG 018981
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 20 | Unit Rate: $3,200.00 | Extended: $64,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 8 | Unit Rate: $1,800.00 | Extended: $14,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $78,400.00
+ESTIMATED TAX & SURCHARGES: $5,880.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $84,530.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-49477) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Rachel Vance
+Electronic Signature Verification ID: 0XB5A3E252
+Date Authorized: 2023-09-21

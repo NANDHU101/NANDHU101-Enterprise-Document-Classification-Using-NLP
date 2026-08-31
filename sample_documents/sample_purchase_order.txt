@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-31014
+DATE OF ISSUE: July 06, 2026
+REQUIRED DELIVERY DATE: September 04, 2026
+REQUISITION ID: REQ-96103
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Quantum Dynamics Corp.
+Corporate Procurement Division
+Address: 4812 Enterprise Way, Suite 149, Atlanta, GA 30303
+Procurement Officer: Hannah Kovacs (hannah.kovacs@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Acrobyte Cloud Systems
+Commercial Sales & Fulfillment
+Address: 6414 Innovation Boulevard, Suite 558, New York, NY 10001
+Vendor Code: VEN-8120
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Quantum Dynamics Corp. Logistics Facility, 6818 Wall Street, Suite 192, Denver, CO 80202
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 12 | Unit Rate: $7,500.00 | Extended: $90,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 17 | Unit Rate: $1,800.00 | Extended: $30,600.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $120,600.00
+ESTIMATED TAX & SURCHARGES: $9,045.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $129,895.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-31014) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Hannah Kovacs
+Electronic Signature Verification ID: 0X35A345D9
+Date Authorized: 2026-07-06

@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Apex Global Logistics Inc.
+REPORTING PERIOD: Q4 Fiscal Year 2023 (Ended June 08, 2024)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2023, Apex Global Logistics Inc. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $384.54M, reflecting a 10.2% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $384.54M
+Cost of Goods Sold (COGS) & Hosting:               ($152.74M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $231.80M  (Gross Margin: 60.3%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $51.51M
+  - Sales & Marketing (S&M):                        $40.07M
+  - General & Administrative (G&A):                 $22.90M
+Total Operating Expenses:                          ($114.48M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $117.33M  (EBITDA Margin: 30.5%)
+Provision for Corporate Income Taxes:              ($21.12M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $96.23M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.20
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $115.13M
+  - Accounts Receivable (Net of Allowances):        $100.74M
+  - Short-Term Liquid Marketable Securities:        $71.96M
+Total Current Assets:                               $287.83M
+Property, Plant & Equipment, Goodwill, IP:          $347.40M
+TOTAL CONSOLIDATED ASSETS:                          $635.24M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $40.44M
+  - Long-Term Senior Secured Debt Notes:            $261.71M
+TOTAL LIABILITIES:                                  $302.16M
+TOTAL SHAREHOLDERS' EQUITY:                         $333.08M
+TOTAL LIABILITIES AND EQUITY:                       $635.24M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $103.25M. Free Cash Flow (FCF) reached $76.26M after accounting for capital expenditures of $26.99M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Dmitri O'Connor (dmitri.o'connor@solutions.io)
+Date of Filing: 2024-06-08

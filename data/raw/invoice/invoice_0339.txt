@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-39312
+INVOICE DATE: August 13, 2024
+PAYMENT DUE DATE: September 27, 2024
+PURCHASE ORDER REFERENCE: PO-REF-3774
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Quantum Dynamics Corp.
+Billing Address: 3297 Market Street, Suite 126, Denver, CO 80202
+Tax ID / EIN: 57-4408139
+Contact: billing@quantumdynam.com | Tel: +1-488-555-7987
+
+BILLED TO / CUSTOMER:
+Paramount Financial Advisors
+Billing Address: 7388 Enterprise Way, Suite 564, Austin, TX 78701
+Shipping Address: 4932 Market Street, Suite 823, London, UK EC1A 1BB
+Customer Account ID: CUST-25720
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 5 | Unit Price: $14,500.00 | Line Total: $72,500.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 3 | Unit Price: $18,500.00 | Line Total: $55,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $128,000.00
+ESTIMATED TAX (5.00%): $6,400.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $134,550.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 679637778
+Account Number: ****-****-9813
+Swift Code / BIC: QUANUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

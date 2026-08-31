@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: BlueStone Capital Partners
+REPORTING PERIOD: Q4 Fiscal Year 2024 (Ended December 31, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2024, BlueStone Capital Partners demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $422.70M, reflecting a 16.5% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $422.70M
+Cost of Goods Sold (COGS) & Hosting:               ($151.25M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $271.45M  (Gross Margin: 64.2%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $65.88M
+  - Sales & Marketing (S&M):                        $51.24M
+  - General & Administrative (G&A):                 $29.28M
+Total Operating Expenses:                          ($146.39M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $125.06M  (EBITDA Margin: 29.6%)
+Provision for Corporate Income Taxes:              ($22.51M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $95.08M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.93
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $70.25M
+  - Accounts Receivable (Net of Allowances):        $61.47M
+  - Short-Term Liquid Marketable Securities:        $43.91M
+Total Current Assets:                               $175.63M
+Property, Plant & Equipment, Goodwill, IP:          $522.67M
+TOTAL CONSOLIDATED ASSETS:                          $698.30M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $100.35M
+  - Long-Term Senior Secured Debt Notes:            $142.98M
+TOTAL LIABILITIES:                                  $243.32M
+TOTAL SHAREHOLDERS' EQUITY:                         $454.98M
+TOTAL LIABILITIES AND EQUITY:                       $698.30M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $110.06M. Free Cash Flow (FCF) reached $81.29M after accounting for capital expenditures of $28.76M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Olivia Novak (olivia.novak@corporation.net)
+Date of Filing: 2026-12-31

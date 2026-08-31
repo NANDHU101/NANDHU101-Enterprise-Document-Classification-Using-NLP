@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-64109
+INVOICE DATE: June 12, 2024
+PAYMENT DUE DATE: August 11, 2024
+PURCHASE ORDER REFERENCE: PO-REF-6311
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+BlueStone Capital Partners
+Billing Address: 7715 Enterprise Way, Suite 167, Atlanta, GA 30303
+Tax ID / EIN: 71-1484969
+Contact: billing@bluestonecap.com | Tel: +1-617-555-4829
+
+BILLED TO / CUSTOMER:
+Frontier Renewable Energies
+Billing Address: 405 Wall Street, Suite 700, Los Angeles, CA 90012
+Shipping Address: 1763 Technology Parkway, Suite 668, Toronto, ON M5H 2N2
+Customer Account ID: CUST-95400
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 4 | Unit Price: $1,250.00 | Line Total: $5,000.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 10 | Unit Price: $14,500.00 | Line Total: $145,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $150,000.00
+ESTIMATED TAX (8.00%): $12,000.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $162,500.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 165103088
+Account Number: ****-****-6215
+Swift Code / BIC: BLUEUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

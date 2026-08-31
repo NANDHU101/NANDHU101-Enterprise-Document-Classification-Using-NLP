@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-21609
+INVOICE DATE: May 09, 2024
+PAYMENT DUE DATE: July 08, 2024
+PURCHASE ORDER REFERENCE: PO-REF-6940
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Acrobyte Cloud Systems
+Billing Address: 3727 Enterprise Way, Suite 781, Atlanta, GA 30303
+Tax ID / EIN: 44-2744250
+Contact: billing@acrobyteclou.com | Tel: +1-999-555-8993
+
+BILLED TO / CUSTOMER:
+Pinnacle Industrial Supplies
+Billing Address: 9286 Enterprise Way, Suite 679, Singapore, SG 018981
+Shipping Address: 6257 Enterprise Way, Suite 783, Los Angeles, CA 90012
+Customer Account ID: CUST-60146
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 5 | Unit Price: $1,800.00 | Line Total: $9,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 9 | Unit Price: $1,250.00 | Line Total: $11,250.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 6 | Unit Price: $8,500.00 | Line Total: $51,000.00
+  - Annual ERP Software Subscription & Support | Qty: 7 | Unit Price: $24,000.00 | Line Total: $168,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 5 | Unit Price: $9,500.00 | Line Total: $47,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $286,750.00
+ESTIMATED TAX (8.25%): $23,656.88
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $310,406.88
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 360644618
+Account Number: ****-****-9109
+Swift Code / BIC: ACROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

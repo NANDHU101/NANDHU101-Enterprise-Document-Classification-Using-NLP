@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-36448
+DATE OF ISSUE: March 16, 2026
+REQUIRED DELIVERY DATE: April 06, 2026
+REQUISITION ID: REQ-27282
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+OmniCorp International
+Corporate Procurement Division
+Address: 7273 Lexington Avenue, Suite 791, Atlanta, GA 30303
+Procurement Officer: Dmitri Johansson (dmitri.johansson@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Synergy Global Trading Ltd.
+Commercial Sales & Fulfillment
+Address: 563 Innovation Boulevard, Suite 812, Boston, MA 02108
+Vendor Code: VEN-9690
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: OmniCorp International Logistics Facility, 8861 Enterprise Way, Suite 764, Denver, CO 80202
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 8 | Unit Rate: $1,800.00 | Extended: $14,400.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 4 | Unit Rate: $1,250.00 | Extended: $5,000.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 7 | Unit Rate: $7,500.00 | Extended: $52,500.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 15 | Unit Rate: $9,500.00 | Extended: $142,500.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 17 | Unit Rate: $4,600.00 | Extended: $78,200.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $292,600.00
+ESTIMATED TAX & SURCHARGES: $21,945.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $314,995.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-36448) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri Johansson
+Electronic Signature Verification ID: 0X9B713CE4
+Date Authorized: 2026-03-16

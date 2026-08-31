@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-24314
+DATE OF ISSUE: September 07, 2026
+REQUIRED DELIVERY DATE: September 21, 2026
+REQUISITION ID: REQ-15747
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Optima Communications Inc.
+Corporate Procurement Division
+Address: 637 Innovation Boulevard, Suite 540, San Francisco, CA 94105
+Procurement Officer: Olivia Chen (olivia.chen@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Horizon Health Systems
+Commercial Sales & Fulfillment
+Address: 9826 Wall Street, Suite 115, Dallas, TX 75201
+Vendor Code: VEN-1075
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Optima Communications Inc. Logistics Facility, 8027 Wall Street, Suite 817, Sydney, NSW 2000
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 13 | Unit Rate: $6,800.00 | Extended: $88,400.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 9 | Unit Rate: $1,250.00 | Extended: $11,250.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $99,650.00
+ESTIMATED TAX & SURCHARGES: $7,473.75
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $107,573.75
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-24314) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia Chen
+Electronic Signature Verification ID: 0XE4796110
+Date Authorized: 2026-09-07

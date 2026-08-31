@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-21819
+DATE OF ISSUE: February 21, 2024
+REQUIRED DELIVERY DATE: March 22, 2024
+REQUISITION ID: REQ-80059
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Acrobyte Cloud Systems
+Corporate Procurement Division
+Address: 1386 Wall Street, Suite 736, Seattle, WA 98101
+Procurement Officer: Marcus Kim (marcus.kim@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+BlueStone Capital Partners
+Commercial Sales & Fulfillment
+Address: 8738 Silicon Drive, Suite 473, Los Angeles, CA 90012
+Vendor Code: VEN-3749
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Acrobyte Cloud Systems Logistics Facility, 2048 Innovation Boulevard, Suite 716, Los Angeles, CA 90012
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 18 | Unit Rate: $3,200.00 | Extended: $57,600.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 13 | Unit Rate: $11,200.00 | Extended: $145,600.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $203,200.00
+ESTIMATED TAX & SURCHARGES: $15,240.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $218,690.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-21819) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Marcus Kim
+Electronic Signature Verification ID: 0X63EF2E33
+Date Authorized: 2024-02-21

@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-38358
+DATE OF ISSUE: April 16, 2026
+REQUIRED DELIVERY DATE: April 30, 2026
+REQUISITION ID: REQ-54429
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Crestline Retail Distribution
+Corporate Procurement Division
+Address: 2689 Lexington Avenue, Suite 885, Seattle, WA 98101
+Procurement Officer: Lucas Patel (lucas.patel@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+BlueStone Capital Partners
+Commercial Sales & Fulfillment
+Address: 7637 Silicon Drive, Suite 682, Boston, MA 02108
+Vendor Code: VEN-8659
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Crestline Retail Distribution Logistics Facility, 9888 Wall Street, Suite 214, Seattle, WA 98101
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 2 | Unit Rate: $6,800.00 | Extended: $13,600.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 6 | Unit Rate: $14,500.00 | Extended: $87,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $100,600.00
+ESTIMATED TAX & SURCHARGES: $7,545.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $108,595.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-38358) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Lucas Patel
+Electronic Signature Verification ID: 0XA310FF3B
+Date Authorized: 2026-04-16

@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-53007
+INVOICE DATE: January 16, 2023
+PAYMENT DUE DATE: March 17, 2023
+PURCHASE ORDER REFERENCE: PO-REF-2965
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+OmniCorp International
+Billing Address: 9494 Innovation Boulevard, Suite 755, London, UK EC1A 1BB
+Tax ID / EIN: 63-5857259
+Contact: billing@omnicorpinte.com | Tel: +1-317-555-7636
+
+BILLED TO / CUSTOMER:
+Acrobyte Cloud Systems
+Billing Address: 441 Wall Street, Suite 732, Austin, TX 78701
+Shipping Address: 7638 Silicon Drive, Suite 470, London, UK EC1A 1BB
+Customer Account ID: CUST-21551
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 9 | Unit Price: $3,200.00 | Line Total: $28,800.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 9 | Unit Price: $6,800.00 | Line Total: $61,200.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 6 | Unit Price: $1,800.00 | Line Total: $10,800.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 2 | Unit Price: $9,500.00 | Line Total: $19,000.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 7 | Unit Price: $14,500.00 | Line Total: $101,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $221,300.00
+ESTIMATED TAX (5.00%): $11,065.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $232,865.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 436146289
+Account Number: ****-****-8033
+Swift Code / BIC: OMNIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

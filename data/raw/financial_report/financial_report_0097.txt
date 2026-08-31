@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Synergy Global Trading Ltd.
+REPORTING PERIOD: Q4 Fiscal Year 2023 (Ended November 01, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2023, Synergy Global Trading Ltd. demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $244.01M, reflecting a 13.3% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $244.01M
+Cost of Goods Sold (COGS) & Hosting:               ($103.85M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $140.17M  (Gross Margin: 57.4%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $25.86M
+  - Sales & Marketing (S&M):                        $20.11M
+  - General & Administrative (G&A):                 $11.49M
+Total Operating Expenses:                          ($57.46M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $82.70M  (EBITDA Margin: 33.9%)
+Provision for Corporate Income Taxes:              ($14.89M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $58.74M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.46
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $118.80M
+  - Accounts Receivable (Net of Allowances):        $103.95M
+  - Short-Term Liquid Marketable Securities:        $74.25M
+Total Current Assets:                               $296.99M
+Property, Plant & Equipment, Goodwill, IP:          $289.74M
+TOTAL CONSOLIDATED ASSETS:                          $586.73M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $107.02M
+  - Long-Term Senior Secured Debt Notes:            $244.92M
+TOTAL LIABILITIES:                                  $351.94M
+TOTAL SHAREHOLDERS' EQUITY:                         $234.79M
+TOTAL LIABILITIES AND EQUITY:                       $586.73M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $72.78M. Free Cash Flow (FCF) reached $53.76M after accounting for capital expenditures of $19.02M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: James Gupta (james.gupta@corporation.net)
+Date of Filing: 2026-11-01

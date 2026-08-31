@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-14129
+DATE OF ISSUE: October 16, 2024
+REQUIRED DELIVERY DATE: November 06, 2024
+REQUISITION ID: REQ-37228
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+OmniCorp International
+Corporate Procurement Division
+Address: 4294 Enterprise Way, Suite 314, Chicago, IL 60601
+Procurement Officer: Lucas Rodriguez (lucas.rodriguez@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Acrobyte Cloud Systems
+Commercial Sales & Fulfillment
+Address: 3763 Enterprise Way, Suite 297, San Francisco, CA 94105
+Vendor Code: VEN-4732
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: OmniCorp International Logistics Facility, 2955 Wall Street, Suite 629, Austin, TX 78701
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 6 | Unit Rate: $1,250.00 | Extended: $7,500.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 2 | Unit Rate: $11,200.00 | Extended: $22,400.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 5 | Unit Rate: $1,800.00 | Extended: $9,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $38,900.00
+ESTIMATED TAX & SURCHARGES: $2,917.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $42,617.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-14129) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Lucas Rodriguez
+Electronic Signature Verification ID: 0X70FB298E
+Date Authorized: 2024-10-16

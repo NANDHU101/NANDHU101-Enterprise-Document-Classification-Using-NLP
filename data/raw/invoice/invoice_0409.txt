@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-70369
+INVOICE DATE: June 28, 2025
+PAYMENT DUE DATE: August 27, 2025
+PURCHASE ORDER REFERENCE: PO-REF-8410
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Evergreen Asset Management
+Billing Address: 3598 Innovation Boulevard, Suite 581, Austin, TX 78701
+Tax ID / EIN: 23-8588667
+Contact: billing@evergreenass.com | Tel: +1-507-555-7752
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 933 Technology Parkway, Suite 445, Seattle, WA 98101
+Shipping Address: 9138 Technology Parkway, Suite 493, Dallas, TX 75201
+Customer Account ID: CUST-77829
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 9 | Unit Price: $11,200.00 | Line Total: $100,800.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 4 | Unit Price: $6,800.00 | Line Total: $27,200.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 4 | Unit Price: $18,500.00 | Line Total: $74,000.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 4 | Unit Price: $1,800.00 | Line Total: $7,200.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 4 | Unit Price: $3,200.00 | Line Total: $12,800.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $222,000.00
+ESTIMATED TAX (8.00%): $17,760.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $240,110.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 791489784
+Account Number: ****-****-6028
+Swift Code / BIC: EVERUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

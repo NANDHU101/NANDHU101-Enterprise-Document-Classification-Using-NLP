@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Acrobyte Cloud Systems
+REPORTING PERIOD: Q4 Fiscal Year 2022 (Ended July 22, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2022, Acrobyte Cloud Systems demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $113.26M, reflecting a 13.6% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $113.26M
+Cost of Goods Sold (COGS) & Hosting:               ($45.03M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $68.23M  (Gross Margin: 60.2%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $10.88M
+  - Sales & Marketing (S&M):                        $8.46M
+  - General & Administrative (G&A):                 $4.84M
+Total Operating Expenses:                          ($24.18M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $44.05M  (EBITDA Margin: 38.9%)
+Provision for Corporate Income Taxes:              ($7.93M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $37.29M
+DILUTED EARNINGS PER SHARE (EPS):                  $4.10
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $112.74M
+  - Accounts Receivable (Net of Allowances):        $98.65M
+  - Short-Term Liquid Marketable Securities:        $70.46M
+Total Current Assets:                               $281.84M
+Property, Plant & Equipment, Goodwill, IP:          $339.87M
+TOTAL CONSOLIDATED ASSETS:                          $621.71M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $46.16M
+  - Long-Term Senior Secured Debt Notes:            $173.39M
+TOTAL LIABILITIES:                                  $219.55M
+TOTAL SHAREHOLDERS' EQUITY:                         $402.16M
+TOTAL LIABILITIES AND EQUITY:                       $621.71M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $38.76M. Free Cash Flow (FCF) reached $28.63M after accounting for capital expenditures of $10.13M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: James Gupta (james.gupta@globaltech.org)
+Date of Filing: 2026-07-22

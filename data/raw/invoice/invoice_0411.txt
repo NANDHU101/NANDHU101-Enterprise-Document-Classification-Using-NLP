@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-36608
+INVOICE DATE: March 12, 2024
+PAYMENT DUE DATE: April 26, 2024
+PURCHASE ORDER REFERENCE: PO-REF-3467
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Nexus Enterprise Technologies
+Billing Address: 9305 Technology Parkway, Suite 255, Sydney, NSW 2000
+Tax ID / EIN: 30-7965663
+Contact: billing@nexusenterpr.com | Tel: +1-321-555-9721
+
+BILLED TO / CUSTOMER:
+Frontier Renewable Energies
+Billing Address: 6812 Technology Parkway, Suite 665, Los Angeles, CA 90012
+Shipping Address: 7793 Lexington Avenue, Suite 806, Chicago, IL 60601
+Customer Account ID: CUST-42688
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 6 | Unit Price: $11,200.00 | Line Total: $67,200.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 10 | Unit Price: $7,500.00 | Line Total: $75,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $142,200.00
+ESTIMATED TAX (10.00%): $14,220.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $156,920.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 425601984
+Account Number: ****-****-2662
+Swift Code / BIC: NEXUUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

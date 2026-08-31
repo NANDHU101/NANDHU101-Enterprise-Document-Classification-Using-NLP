@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-76993
+INVOICE DATE: February 12, 2024
+PAYMENT DUE DATE: March 28, 2024
+PURCHASE ORDER REFERENCE: PO-REF-7889
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+AeroTech Aerospace Industries
+Billing Address: 3067 Market Street, Suite 878, Boston, MA 02108
+Tax ID / EIN: 16-1688446
+Contact: billing@aerotechaero.com | Tel: +1-271-555-5544
+
+BILLED TO / CUSTOMER:
+Trident Maritime Logistics
+Billing Address: 1860 Enterprise Way, Suite 374, Los Angeles, CA 90012
+Shipping Address: 2187 Silicon Drive, Suite 860, San Francisco, CA 94105
+Customer Account ID: CUST-65478
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 8 | Unit Price: $1,800.00 | Line Total: $14,400.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 10 | Unit Price: $18,500.00 | Line Total: $185,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $199,400.00
+ESTIMATED TAX (5.00%): $9,970.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $209,870.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 228252853
+Account Number: ****-****-3289
+Swift Code / BIC: AEROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

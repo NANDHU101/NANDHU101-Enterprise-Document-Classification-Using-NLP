@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Nexus Enterprise Technologies
+REPORTING PERIOD: Q4 Fiscal Year 2024 (Ended February 24, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q4 FY2024, Nexus Enterprise Technologies demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $240.17M, reflecting a 20.2% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $240.17M
+Cost of Goods Sold (COGS) & Hosting:               ($103.72M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $136.45M  (Gross Margin: 56.8%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $24.58M
+  - Sales & Marketing (S&M):                        $19.12M
+  - General & Administrative (G&A):                 $10.93M
+Total Operating Expenses:                          ($54.63M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $81.82M  (EBITDA Margin: 34.1%)
+Provision for Corporate Income Taxes:              ($14.73M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $62.23M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.83
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $118.09M
+  - Accounts Receivable (Net of Allowances):        $103.33M
+  - Short-Term Liquid Marketable Securities:        $73.81M
+Total Current Assets:                               $295.23M
+Property, Plant & Equipment, Goodwill, IP:          $535.03M
+TOTAL CONSOLIDATED ASSETS:                          $830.26M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $60.91M
+  - Long-Term Senior Secured Debt Notes:            $139.31M
+TOTAL LIABILITIES:                                  $200.22M
+TOTAL SHAREHOLDERS' EQUITY:                         $630.04M
+TOTAL LIABILITIES AND EQUITY:                       $830.26M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $72.00M. Free Cash Flow (FCF) reached $53.18M after accounting for capital expenditures of $18.82M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Mateo Dubois (mateo.dubois@corporation.net)
+Date of Filing: 2026-02-24

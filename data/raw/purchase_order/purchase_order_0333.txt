@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-75482
+DATE OF ISSUE: June 07, 2023
+REQUIRED DELIVERY DATE: August 06, 2023
+REQUISITION ID: REQ-45095
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+BlueStone Capital Partners
+Corporate Procurement Division
+Address: 9576 Market Street, Suite 146, Toronto, ON M5H 2N2
+Procurement Officer: Kavita Gupta (kavita.gupta@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Pinnacle Industrial Supplies
+Commercial Sales & Fulfillment
+Address: 5186 Lexington Avenue, Suite 157, Miami, FL 33101
+Vendor Code: VEN-4975
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: BlueStone Capital Partners Logistics Facility, 7902 Lexington Avenue, Suite 715, Austin, TX 78701
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 8 | Unit Rate: $8,500.00 | Extended: $68,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 15 | Unit Rate: $1,800.00 | Extended: $27,000.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 5 | Unit Rate: $14,500.00 | Extended: $72,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $167,500.00
+ESTIMATED TAX & SURCHARGES: $12,562.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $180,312.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-75482) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Kavita Gupta
+Electronic Signature Verification ID: 0X6B753440
+Date Authorized: 2023-06-07

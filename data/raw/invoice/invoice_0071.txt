@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-93459
+INVOICE DATE: December 10, 2026
+PAYMENT DUE DATE: January 09, 2027
+PURCHASE ORDER REFERENCE: PO-REF-1154
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Summit Biotech Labs
+Billing Address: 1318 Lexington Avenue, Suite 387, Sydney, NSW 2000
+Tax ID / EIN: 79-1552000
+Contact: billing@summitbiotec.com | Tel: +1-383-555-6152
+
+BILLED TO / CUSTOMER:
+AeroTech Aerospace Industries
+Billing Address: 356 Technology Parkway, Suite 247, Miami, FL 33101
+Shipping Address: 6625 Market Street, Suite 266, Chicago, IL 60601
+Customer Account ID: CUST-83919
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 6 | Unit Price: $4,600.00 | Line Total: $27,600.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 10 | Unit Price: $1,800.00 | Line Total: $18,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $45,600.00
+ESTIMATED TAX (5.00%): $2,280.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $47,880.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 391086098
+Account Number: ****-****-1762
+Swift Code / BIC: SUMMUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

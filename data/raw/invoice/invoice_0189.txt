@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-34687
+INVOICE DATE: June 28, 2023
+PAYMENT DUE DATE: July 13, 2023
+PURCHASE ORDER REFERENCE: PO-REF-8501
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Trident Maritime Logistics
+Billing Address: 6983 Innovation Boulevard, Suite 760, London, UK EC1A 1BB
+Tax ID / EIN: 12-5890840
+Contact: billing@tridentmarit.com | Tel: +1-393-555-2031
+
+BILLED TO / CUSTOMER:
+Frontier Renewable Energies
+Billing Address: 461 Silicon Drive, Suite 337, Toronto, ON M5H 2N2
+Shipping Address: 8613 Lexington Avenue, Suite 521, Boston, MA 02108
+Customer Account ID: CUST-85851
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 5 | Unit Price: $3,200.00 | Line Total: $16,000.00
+  - Annual ERP Software Subscription & Support | Qty: 2 | Unit Price: $24,000.00 | Line Total: $48,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 3 | Unit Price: $8,500.00 | Line Total: $25,500.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 8 | Unit Price: $7,500.00 | Line Total: $60,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 3 | Unit Price: $6,800.00 | Line Total: $20,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $169,900.00
+ESTIMATED TAX (8.00%): $13,592.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $183,492.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 608851530
+Account Number: ****-****-6680
+Swift Code / BIC: TRIDUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

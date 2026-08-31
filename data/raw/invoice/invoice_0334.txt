@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-95456
+INVOICE DATE: August 21, 2025
+PAYMENT DUE DATE: October 05, 2025
+PURCHASE ORDER REFERENCE: PO-REF-7139
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Frontier Renewable Energies
+Billing Address: 9627 Lexington Avenue, Suite 320, Boston, MA 02108
+Tax ID / EIN: 58-1546929
+Contact: billing@frontierrene.com | Tel: +1-872-555-3458
+
+BILLED TO / CUSTOMER:
+Synergy Global Trading Ltd.
+Billing Address: 6343 Silicon Drive, Suite 180, Dallas, TX 75201
+Shipping Address: 1366 Technology Parkway, Suite 615, Miami, FL 33101
+Customer Account ID: CUST-85292
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 1 | Unit Price: $3,200.00 | Line Total: $3,200.00
+  - Data Warehouse ETL Migration Consulting | Qty: 5 | Unit Price: $11,200.00 | Line Total: $56,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $59,200.00
+ESTIMATED TAX (8.00%): $4,736.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $63,936.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 648463178
+Account Number: ****-****-9326
+Swift Code / BIC: FRONUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-20735
+DATE OF ISSUE: January 25, 2023
+REQUIRED DELIVERY DATE: February 15, 2023
+REQUISITION ID: REQ-96914
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Optima Communications Inc.
+Corporate Procurement Division
+Address: 4325 Lexington Avenue, Suite 269, Dallas, TX 75201
+Procurement Officer: Mei Sinclair (mei.sinclair@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Horizon Health Systems
+Commercial Sales & Fulfillment
+Address: 1020 Wall Street, Suite 514, San Francisco, CA 94105
+Vendor Code: VEN-5656
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Optima Communications Inc. Logistics Facility, 1951 Wall Street, Suite 836, Toronto, ON M5H 2N2
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 15 | Unit Rate: $24,000.00 | Extended: $360,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 12 | Unit Rate: $18,500.00 | Extended: $222,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 16 | Unit Rate: $4,600.00 | Extended: $73,600.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 11 | Unit Rate: $11,200.00 | Extended: $123,200.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 10 | Unit Rate: $14,500.00 | Extended: $145,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $923,800.00
+ESTIMATED TAX & SURCHARGES: $69,285.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $993,335.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-20735) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mei Sinclair
+Electronic Signature Verification ID: 0X46107E5B
+Date Authorized: 2023-01-25

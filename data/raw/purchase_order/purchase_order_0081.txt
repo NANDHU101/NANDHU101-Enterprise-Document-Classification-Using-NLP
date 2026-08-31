@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-13318
+DATE OF ISSUE: November 08, 2023
+REQUIRED DELIVERY DATE: January 07, 2024
+REQUISITION ID: REQ-79348
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Paramount Financial Advisors
+Corporate Procurement Division
+Address: 1522 Innovation Boulevard, Suite 135, Austin, TX 78701
+Procurement Officer: Priya Rodriguez (priya.rodriguez@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Vanguard Software Solutions LLC
+Commercial Sales & Fulfillment
+Address: 3351 Market Street, Suite 487, Seattle, WA 98101
+Vendor Code: VEN-6666
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Paramount Financial Advisors Logistics Facility, 5851 Lexington Avenue, Suite 630, Austin, TX 78701
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 5 | Unit Rate: $3,200.00 | Extended: $16,000.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 15 | Unit Rate: $11,200.00 | Extended: $168,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 2 | Unit Rate: $4,600.00 | Extended: $9,200.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 11 | Unit Rate: $14,500.00 | Extended: $159,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $352,700.00
+ESTIMATED TAX & SURCHARGES: $26,452.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $379,402.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-13318) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Priya Rodriguez
+Electronic Signature Verification ID: 0XD68B751F
+Date Authorized: 2023-11-08

@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-80157
+INVOICE DATE: May 03, 2025
+PAYMENT DUE DATE: May 18, 2025
+PURCHASE ORDER REFERENCE: PO-REF-9954
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Vanguard Software Solutions LLC
+Billing Address: 3381 Market Street, Suite 539, Dallas, TX 75201
+Tax ID / EIN: 20-6515926
+Contact: billing@vanguardsoft.com | Tel: +1-862-555-5023
+
+BILLED TO / CUSTOMER:
+BlueStone Capital Partners
+Billing Address: 7962 Market Street, Suite 232, San Francisco, CA 94105
+Shipping Address: 4330 Technology Parkway, Suite 399, Dallas, TX 75201
+Customer Account ID: CUST-98055
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 10 | Unit Price: $7,500.00 | Line Total: $75,000.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 4 | Unit Price: $18,500.00 | Line Total: $74,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 9 | Unit Price: $1,250.00 | Line Total: $11,250.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 9 | Unit Price: $4,600.00 | Line Total: $41,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $201,650.00
+ESTIMATED TAX (8.25%): $16,636.12
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $218,286.12
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Direct Bank Deposit.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 290306476
+Account Number: ****-****-9930
+Swift Code / BIC: VANGUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

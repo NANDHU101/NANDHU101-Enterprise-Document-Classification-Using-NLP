@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-94196
+DATE OF ISSUE: June 21, 2023
+REQUIRED DELIVERY DATE: July 12, 2023
+REQUISITION ID: REQ-81229
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Pinnacle Industrial Supplies
+Corporate Procurement Division
+Address: 6934 Enterprise Way, Suite 511, Denver, CO 80202
+Procurement Officer: David Patel (david.patel@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Horizon Health Systems
+Commercial Sales & Fulfillment
+Address: 4981 Market Street, Suite 881, San Francisco, CA 94105
+Vendor Code: VEN-2797
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Pinnacle Industrial Supplies Logistics Facility, 8797 Wall Street, Suite 669, Chicago, IL 60601
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 18 | Unit Rate: $11,200.00 | Extended: $201,600.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 5 | Unit Rate: $24,000.00 | Extended: $120,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $321,600.00
+ESTIMATED TAX & SURCHARGES: $24,120.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $346,520.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-94196) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: David Patel
+Electronic Signature Verification ID: 0X9988266F
+Date Authorized: 2023-06-21

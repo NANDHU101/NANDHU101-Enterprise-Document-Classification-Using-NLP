@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-41230
+DATE OF ISSUE: March 09, 2026
+REQUIRED DELIVERY DATE: March 23, 2026
+REQUISITION ID: REQ-29097
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Horizon Health Systems
+Corporate Procurement Division
+Address: 2084 Market Street, Suite 219, Singapore, SG 018981
+Procurement Officer: David Patel (david.patel@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Summit Biotech Labs
+Commercial Sales & Fulfillment
+Address: 344 Technology Parkway, Suite 279, Seattle, WA 98101
+Vendor Code: VEN-1034
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Horizon Health Systems Logistics Facility, 366 Market Street, Suite 634, London, UK EC1A 1BB
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 20 | Unit Rate: $1,800.00 | Extended: $36,000.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 8 | Unit Rate: $3,200.00 | Extended: $25,600.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $61,600.00
+ESTIMATED TAX & SURCHARGES: $4,620.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $66,470.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-41230) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: David Patel
+Electronic Signature Verification ID: 0X72CCF3B9
+Date Authorized: 2026-03-09

@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-44674
+INVOICE DATE: September 30, 2025
+PAYMENT DUE DATE: November 14, 2025
+PURCHASE ORDER REFERENCE: PO-REF-2514
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Acrobyte Cloud Systems
+Billing Address: 8353 Enterprise Way, Suite 860, Singapore, SG 018981
+Tax ID / EIN: 44-2522658
+Contact: billing@acrobyteclou.com | Tel: +1-725-555-4452
+
+BILLED TO / CUSTOMER:
+Quantum Dynamics Corp.
+Billing Address: 4330 Technology Parkway, Suite 367, Denver, CO 80202
+Shipping Address: 615 Market Street, Suite 774, Los Angeles, CA 90012
+Customer Account ID: CUST-92721
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Data Warehouse ETL Migration Consulting | Qty: 3 | Unit Price: $11,200.00 | Line Total: $33,600.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 1 | Unit Price: $18,500.00 | Line Total: $18,500.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 10 | Unit Price: $9,500.00 | Line Total: $95,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 7 | Unit Price: $4,600.00 | Line Total: $32,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $179,300.00
+ESTIMATED TAX (8.00%): $14,344.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $193,794.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 322744472
+Account Number: ****-****-6606
+Swift Code / BIC: ACROUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

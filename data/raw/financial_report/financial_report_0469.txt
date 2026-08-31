@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Pinnacle Industrial Supplies
+REPORTING PERIOD: Q3 Fiscal Year 2022 (Ended May 07, 2024)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2022, Pinnacle Industrial Supplies demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $440.13M, reflecting a 14.3% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $440.13M
+Cost of Goods Sold (COGS) & Hosting:               ($235.67M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $204.46M  (Gross Margin: 46.5%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $58.32M
+  - Sales & Marketing (S&M):                        $45.36M
+  - General & Administrative (G&A):                 $25.92M
+Total Operating Expenses:                          ($129.59M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $74.87M  (EBITDA Margin: 17.0%)
+Provision for Corporate Income Taxes:              ($13.48M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $57.40M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.15
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $119.01M
+  - Accounts Receivable (Net of Allowances):        $104.14M
+  - Short-Term Liquid Marketable Securities:        $74.38M
+Total Current Assets:                               $297.53M
+Property, Plant & Equipment, Goodwill, IP:          $481.24M
+TOTAL CONSOLIDATED ASSETS:                          $778.77M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $45.81M
+  - Long-Term Senior Secured Debt Notes:            $242.85M
+TOTAL LIABILITIES:                                  $288.65M
+TOTAL SHAREHOLDERS' EQUITY:                         $490.12M
+TOTAL LIABILITIES AND EQUITY:                       $778.77M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $65.89M. Free Cash Flow (FCF) reached $48.67M after accounting for capital expenditures of $17.22M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Dmitri Chen (dmitri.chen@globaltech.org)
+Date of Filing: 2024-05-07

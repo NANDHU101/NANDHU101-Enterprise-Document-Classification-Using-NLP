@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-62820
+DATE OF ISSUE: April 05, 2026
+REQUIRED DELIVERY DATE: April 26, 2026
+REQUISITION ID: REQ-42700
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+BlueStone Capital Partners
+Corporate Procurement Division
+Address: 5685 Enterprise Way, Suite 627, Dallas, TX 75201
+Procurement Officer: Dmitri Rodriguez (dmitri.rodriguez@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Vanguard Software Solutions LLC
+Commercial Sales & Fulfillment
+Address: 3529 Enterprise Way, Suite 437, Los Angeles, CA 90012
+Vendor Code: VEN-1887
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: BlueStone Capital Partners Logistics Facility, 7670 Silicon Drive, Suite 820, Miami, FL 33101
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 16 | Unit Rate: $24,000.00 | Extended: $384,000.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 13 | Unit Rate: $18,500.00 | Extended: $240,500.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 20 | Unit Rate: $14,500.00 | Extended: $290,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 5 | Unit Rate: $6,800.00 | Extended: $34,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $948,500.00
+ESTIMATED TAX & SURCHARGES: $71,137.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $1,020,437.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-62820) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Dmitri Rodriguez
+Electronic Signature Verification ID: 0XD866A193
+Date Authorized: 2026-04-05

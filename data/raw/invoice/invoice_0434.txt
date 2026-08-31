@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-88790
+INVOICE DATE: May 23, 2025
+PAYMENT DUE DATE: June 07, 2025
+PURCHASE ORDER REFERENCE: PO-REF-6429
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Horizon Health Systems
+Billing Address: 5671 Silicon Drive, Suite 697, Dallas, TX 75201
+Tax ID / EIN: 73-4837494
+Contact: billing@horizonhealt.com | Tel: +1-930-555-8285
+
+BILLED TO / CUSTOMER:
+Vanguard Software Solutions LLC
+Billing Address: 2002 Market Street, Suite 242, Austin, TX 78701
+Shipping Address: 2262 Lexington Avenue, Suite 676, Miami, FL 33101
+Customer Account ID: CUST-13103
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 8 | Unit Price: $8,500.00 | Line Total: $68,000.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 4 | Unit Price: $14,500.00 | Line Total: $58,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 1 | Unit Price: $4,600.00 | Line Total: $4,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $130,600.00
+ESTIMATED TAX (10.00%): $13,060.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $143,810.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 296148792
+Account Number: ****-****-4660
+Swift Code / BIC: HORIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

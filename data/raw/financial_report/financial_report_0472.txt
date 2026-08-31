@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Trident Maritime Logistics
+REPORTING PERIOD: Q2 Fiscal Year 2022 (Ended January 16, 2024)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q2 FY2022, Trident Maritime Logistics demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $302.15M, reflecting a 21.6% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $302.15M
+Cost of Goods Sold (COGS) & Hosting:               ($145.45M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $156.70M  (Gross Margin: 51.9%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $45.15M
+  - Sales & Marketing (S&M):                        $35.12M
+  - General & Administrative (G&A):                 $20.07M
+Total Operating Expenses:                          ($100.33M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $56.37M  (EBITDA Margin: 18.7%)
+Provision for Corporate Income Taxes:              ($10.15M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $44.22M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.74
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $80.25M
+  - Accounts Receivable (Net of Allowances):        $70.22M
+  - Short-Term Liquid Marketable Securities:        $50.16M
+Total Current Assets:                               $200.63M
+Property, Plant & Equipment, Goodwill, IP:          $336.96M
+TOTAL CONSOLIDATED ASSETS:                          $537.59M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $65.62M
+  - Long-Term Senior Secured Debt Notes:            $255.73M
+TOTAL LIABILITIES:                                  $321.36M
+TOTAL SHAREHOLDERS' EQUITY:                         $216.23M
+TOTAL LIABILITIES AND EQUITY:                       $537.59M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $49.61M. Free Cash Flow (FCF) reached $36.64M after accounting for capital expenditures of $12.97M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Amina Moretti (amina.moretti@enterprise.com)
+Date of Filing: 2024-01-16

@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-34752
+INVOICE DATE: February 27, 2024
+PAYMENT DUE DATE: April 12, 2024
+PURCHASE ORDER REFERENCE: PO-REF-3429
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Crestline Retail Distribution
+Billing Address: 3404 Wall Street, Suite 534, Austin, TX 78701
+Tax ID / EIN: 44-4908736
+Contact: billing@crestlineret.com | Tel: +1-422-555-6821
+
+BILLED TO / CUSTOMER:
+Frontier Renewable Energies
+Billing Address: 547 Technology Parkway, Suite 550, Sydney, NSW 2000
+Shipping Address: 2117 Silicon Drive, Suite 126, Atlanta, GA 30303
+Customer Account ID: CUST-68189
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 10 | Unit Price: $8,500.00 | Line Total: $85,000.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 1 | Unit Price: $1,250.00 | Line Total: $1,250.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 3 | Unit Price: $9,500.00 | Line Total: $28,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $114,750.00
+ESTIMATED TAX (8.25%): $9,466.88
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $124,216.88
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 806701483
+Account Number: ****-****-4421
+Swift Code / BIC: CRESUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

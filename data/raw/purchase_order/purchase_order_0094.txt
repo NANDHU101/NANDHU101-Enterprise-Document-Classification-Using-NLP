@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2025-77970
+DATE OF ISSUE: December 13, 2024
+REQUIRED DELIVERY DATE: January 03, 2025
+REQUISITION ID: REQ-60004
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+AeroTech Aerospace Industries
+Corporate Procurement Division
+Address: 1150 Technology Parkway, Suite 725, London, UK EC1A 1BB
+Procurement Officer: Chen Washington (chen.washington@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Synergy Global Trading Ltd.
+Commercial Sales & Fulfillment
+Address: 3760 Enterprise Way, Suite 128, New York, NY 10001
+Vendor Code: VEN-3317
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: AeroTech Aerospace Industries Logistics Facility, 5928 Market Street, Suite 897, Austin, TX 78701
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 3 | Unit Rate: $4,600.00 | Extended: $13,800.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 9 | Unit Rate: $7,500.00 | Extended: $67,500.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 2 | Unit Rate: $3,200.00 | Extended: $6,400.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 3 | Unit Rate: $18,500.00 | Extended: $55,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $143,200.00
+ESTIMATED TAX & SURCHARGES: $10,740.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $154,390.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2025-77970) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Chen Washington
+Electronic Signature Verification ID: 0X2D63734C
+Date Authorized: 2024-12-13

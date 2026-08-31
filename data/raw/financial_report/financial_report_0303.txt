@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Horizon Health Systems
+REPORTING PERIOD: Q1 Fiscal Year 2025 (Ended February 12, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q1 FY2025, Horizon Health Systems demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $206.70M, reflecting a 14.2% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $206.70M
+Cost of Goods Sold (COGS) & Hosting:               ($89.90M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $116.80M  (Gross Margin: 56.5%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $28.48M
+  - Sales & Marketing (S&M):                        $22.15M
+  - General & Administrative (G&A):                 $12.66M
+Total Operating Expenses:                          ($63.28M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $53.51M  (EBITDA Margin: 25.9%)
+Provision for Corporate Income Taxes:              ($9.63M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $42.60M
+DILUTED EARNINGS PER SHARE (EPS):                  $1.32
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $110.81M
+  - Accounts Receivable (Net of Allowances):        $96.96M
+  - Short-Term Liquid Marketable Securities:        $69.26M
+Total Current Assets:                               $277.03M
+Property, Plant & Equipment, Goodwill, IP:          $565.01M
+TOTAL CONSOLIDATED ASSETS:                          $842.03M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $92.95M
+  - Long-Term Senior Secured Debt Notes:            $136.00M
+TOTAL LIABILITIES:                                  $228.95M
+TOTAL SHAREHOLDERS' EQUITY:                         $613.09M
+TOTAL LIABILITIES AND EQUITY:                       $842.03M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $47.09M. Free Cash Flow (FCF) reached $34.78M after accounting for capital expenditures of $12.31M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Marcus O'Connor (marcus.o'connor@globaltech.org)
+Date of Filing: 2026-02-12

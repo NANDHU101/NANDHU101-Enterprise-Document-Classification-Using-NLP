@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-13124
+INVOICE DATE: March 01, 2025
+PAYMENT DUE DATE: March 31, 2025
+PURCHASE ORDER REFERENCE: PO-REF-4382
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Atlas Manufacturing Co.
+Billing Address: 5280 Enterprise Way, Suite 881, Sydney, NSW 2000
+Tax ID / EIN: 88-9901791
+Contact: billing@atlasmanufac.com | Tel: +1-952-555-1578
+
+BILLED TO / CUSTOMER:
+Horizon Health Systems
+Billing Address: 1690 Silicon Drive, Suite 187, San Francisco, CA 94105
+Shipping Address: 451 Market Street, Suite 154, Sydney, NSW 2000
+Customer Account ID: CUST-53451
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 7 | Unit Price: $6,800.00 | Line Total: $47,600.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 10 | Unit Price: $18,500.00 | Line Total: $185,000.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 4 | Unit Price: $7,500.00 | Line Total: $30,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 3 | Unit Price: $3,200.00 | Line Total: $9,600.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $272,200.00
+ESTIMATED TAX (10.00%): $27,220.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $299,770.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 918857275
+Account Number: ****-****-8973
+Swift Code / BIC: ATLAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

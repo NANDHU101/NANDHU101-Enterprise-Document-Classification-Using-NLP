@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-66357
+INVOICE DATE: December 21, 2026
+PAYMENT DUE DATE: February 04, 2027
+PURCHASE ORDER REFERENCE: PO-REF-1336
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Trident Maritime Logistics
+Billing Address: 7876 Innovation Boulevard, Suite 349, Los Angeles, CA 90012
+Tax ID / EIN: 27-3030225
+Contact: billing@tridentmarit.com | Tel: +1-224-555-3654
+
+BILLED TO / CUSTOMER:
+Paramount Financial Advisors
+Billing Address: 1515 Enterprise Way, Suite 780, Austin, TX 78701
+Shipping Address: 3319 Innovation Boulevard, Suite 659, Dallas, TX 75201
+Customer Account ID: CUST-58931
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 1 | Unit Price: $1,800.00 | Line Total: $1,800.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 5 | Unit Price: $4,600.00 | Line Total: $23,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $24,800.00
+ESTIMATED TAX (10.00%): $2,480.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $27,780.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 382153127
+Account Number: ****-****-6859
+Swift Code / BIC: TRIDUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

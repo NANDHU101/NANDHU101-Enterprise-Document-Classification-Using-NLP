@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-11526
+INVOICE DATE: November 01, 2025
+PAYMENT DUE DATE: December 31, 2025
+PURCHASE ORDER REFERENCE: PO-REF-3571
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Evergreen Asset Management
+Billing Address: 1542 Silicon Drive, Suite 557, Denver, CO 80202
+Tax ID / EIN: 50-2991570
+Contact: billing@evergreenass.com | Tel: +1-709-555-1291
+
+BILLED TO / CUSTOMER:
+OmniCorp International
+Billing Address: 1781 Innovation Boulevard, Suite 136, Atlanta, GA 30303
+Shipping Address: 9228 Enterprise Way, Suite 193, New York, NY 10001
+Customer Account ID: CUST-89194
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 6 | Unit Price: $3,200.00 | Line Total: $19,200.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 5 | Unit Price: $8,500.00 | Line Total: $42,500.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 1 | Unit Price: $4,600.00 | Line Total: $4,600.00
+  - Data Warehouse ETL Migration Consulting | Qty: 9 | Unit Price: $11,200.00 | Line Total: $100,800.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 4 | Unit Price: $14,500.00 | Line Total: $58,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $225,100.00
+ESTIMATED TAX (10.00%): $22,510.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $248,110.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via ACH Wire Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 576944168
+Account Number: ****-****-8341
+Swift Code / BIC: EVERUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

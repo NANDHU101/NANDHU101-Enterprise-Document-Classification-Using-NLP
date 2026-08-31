@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-98079
+INVOICE DATE: December 23, 2026
+PAYMENT DUE DATE: January 22, 2027
+PURCHASE ORDER REFERENCE: PO-REF-6185
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Starlight Media Group
+Billing Address: 3355 Lexington Avenue, Suite 519, Los Angeles, CA 90012
+Tax ID / EIN: 32-1054096
+Contact: billing@starlightmed.com | Tel: +1-518-555-5485
+
+BILLED TO / CUSTOMER:
+Apex Global Logistics Inc.
+Billing Address: 9284 Wall Street, Suite 449, San Francisco, CA 94105
+Shipping Address: 7739 Enterprise Way, Suite 813, Singapore, SG 018981
+Customer Account ID: CUST-21284
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 1 | Unit Price: $9,500.00 | Line Total: $9,500.00
+  - Enterprise Cloud Storage License (Tier 3) | Qty: 2 | Unit Price: $1,250.00 | Line Total: $2,500.00
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 4 | Unit Price: $1,800.00 | Line Total: $7,200.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 9 | Unit Price: $7,500.00 | Line Total: $67,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $86,700.00
+ESTIMATED TAX (8.00%): $6,936.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $93,986.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 147790560
+Account Number: ****-****-5514
+Swift Code / BIC: STARUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

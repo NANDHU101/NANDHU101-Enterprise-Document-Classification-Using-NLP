@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2026-64446
+INVOICE DATE: August 04, 2024
+PAYMENT DUE DATE: October 03, 2024
+PURCHASE ORDER REFERENCE: PO-REF-1383
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Horizon Health Systems
+Billing Address: 3026 Silicon Drive, Suite 885, Austin, TX 78701
+Tax ID / EIN: 61-7853764
+Contact: billing@horizonhealt.com | Tel: +1-560-555-4567
+
+BILLED TO / CUSTOMER:
+Evergreen Asset Management
+Billing Address: 6951 Enterprise Way, Suite 427, Chicago, IL 60601
+Shipping Address: 6050 Lexington Avenue, Suite 780, San Francisco, CA 94105
+Customer Account ID: CUST-92984
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Qty: 7 | Unit Price: $1,800.00 | Line Total: $12,600.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 10 | Unit Price: $9,500.00 | Line Total: $95,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 2 | Unit Price: $3,200.00 | Line Total: $6,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $114,000.00
+ESTIMATED TAX (5.00%): $5,700.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $120,200.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: JPMorgan Chase Bank
+ABA / Routing Transit Number: 712832797
+Account Number: ****-****-5740
+Swift Code / BIC: HORIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

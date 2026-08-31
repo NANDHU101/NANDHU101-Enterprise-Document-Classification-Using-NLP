@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-32377
+DATE OF ISSUE: May 30, 2025
+REQUIRED DELIVERY DATE: July 29, 2025
+REQUISITION ID: REQ-50889
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+BlueStone Capital Partners
+Corporate Procurement Division
+Address: 7574 Wall Street, Suite 623, New York, NY 10001
+Procurement Officer: Chen Thornton (chen.thornton@solutions.io)
+
+VENDOR / SUPPLIER DETAILS:
+Frontier Renewable Energies
+Commercial Sales & Fulfillment
+Address: 3880 Innovation Boulevard, Suite 773, Singapore, SG 018981
+Vendor Code: VEN-2451
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: BlueStone Capital Partners Logistics Facility, 9349 Market Street, Suite 133, Miami, FL 33101
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 15 | Unit Rate: $4,600.00 | Extended: $69,000.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 6 | Unit Rate: $9,500.00 | Extended: $57,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 8 | Unit Rate: $1,800.00 | Extended: $14,400.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 16 | Unit Rate: $18,500.00 | Extended: $296,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $436,400.00
+ESTIMATED TAX & SURCHARGES: $32,730.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $469,580.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-32377) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Chen Thornton
+Electronic Signature Verification ID: 0X8D9E3BB2
+Date Authorized: 2025-05-30

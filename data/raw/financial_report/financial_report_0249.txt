@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: AeroTech Aerospace Industries
+REPORTING PERIOD: Q3 Fiscal Year 2024 (Ended March 15, 2026)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2024, AeroTech Aerospace Industries demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $253.23M, reflecting a 13.7% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $253.23M
+Cost of Goods Sold (COGS) & Hosting:               ($128.78M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $124.46M  (Gross Margin: 49.1%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $25.67M
+  - Sales & Marketing (S&M):                        $19.96M
+  - General & Administrative (G&A):                 $11.41M
+Total Operating Expenses:                          ($57.04M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $67.42M  (EBITDA Margin: 26.6%)
+Provision for Corporate Income Taxes:              ($12.14M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $55.81M
+DILUTED EARNINGS PER SHARE (EPS):                  $2.28
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $113.25M
+  - Accounts Receivable (Net of Allowances):        $99.10M
+  - Short-Term Liquid Marketable Securities:        $70.78M
+Total Current Assets:                               $283.13M
+Property, Plant & Equipment, Goodwill, IP:          $338.32M
+TOTAL CONSOLIDATED ASSETS:                          $621.45M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $61.40M
+  - Long-Term Senior Secured Debt Notes:            $232.52M
+TOTAL LIABILITIES:                                  $293.92M
+TOTAL SHAREHOLDERS' EQUITY:                         $327.54M
+TOTAL LIABILITIES AND EQUITY:                       $621.45M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $59.33M. Free Cash Flow (FCF) reached $43.82M after accounting for capital expenditures of $15.51M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Chen Nakamura (chen.nakamura@enterprise.com)
+Date of Filing: 2026-03-15

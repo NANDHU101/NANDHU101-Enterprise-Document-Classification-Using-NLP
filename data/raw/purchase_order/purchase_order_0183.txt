@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-45851
+DATE OF ISSUE: June 28, 2023
+REQUIRED DELIVERY DATE: July 28, 2023
+REQUISITION ID: REQ-63727
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Horizon Health Systems
+Corporate Procurement Division
+Address: 6629 Market Street, Suite 450, Chicago, IL 60601
+Procurement Officer: Lucas Chen (lucas.chen@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Starlight Media Group
+Commercial Sales & Fulfillment
+Address: 962 Enterprise Way, Suite 540, Boston, MA 02108
+Vendor Code: VEN-4181
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Horizon Health Systems Logistics Facility, 3132 Market Street, Suite 391, Denver, CO 80202
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 15 | Unit Rate: $7,500.00 | Extended: $112,500.00
+  * Item: AI Model Fine-tuning & Production Deployment | Type: Service | Order Qty: 14 | Unit Rate: $18,500.00 | Extended: $259,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $371,500.00
+ESTIMATED TAX & SURCHARGES: $27,862.50
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $399,612.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-45851) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Lucas Chen
+Electronic Signature Verification ID: 0XB5A2D5AC
+Date Authorized: 2023-06-28

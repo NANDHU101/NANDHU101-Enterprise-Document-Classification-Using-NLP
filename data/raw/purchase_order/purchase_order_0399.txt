@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2023-74107
+DATE OF ISSUE: January 09, 2025
+REQUIRED DELIVERY DATE: February 08, 2025
+REQUISITION ID: REQ-56597
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Horizon Health Systems
+Corporate Procurement Division
+Address: 2903 Innovation Boulevard, Suite 796, Dallas, TX 75201
+Procurement Officer: James O'Connor (james.o'connor@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Apex Global Logistics Inc.
+Commercial Sales & Fulfillment
+Address: 9457 Innovation Boulevard, Suite 382, Chicago, IL 60601
+Vendor Code: VEN-3798
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Horizon Health Systems Logistics Facility, 932 Technology Parkway, Suite 838, Singapore, SG 018981
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 3 | Unit Rate: $24,000.00 | Extended: $72,000.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 10 | Unit Rate: $9,500.00 | Extended: $95,000.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 14 | Unit Rate: $4,600.00 | Extended: $64,400.00
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 15 | Unit Rate: $3,200.00 | Extended: $48,000.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 6 | Unit Rate: $8,500.00 | Extended: $51,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $330,400.00
+ESTIMATED TAX & SURCHARGES: $24,780.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $355,630.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2023-74107) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: James O'Connor
+Electronic Signature Verification ID: 0X75F340F1
+Date Authorized: 2025-01-09

@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-71581
+INVOICE DATE: September 22, 2024
+PAYMENT DUE DATE: November 21, 2024
+PURCHASE ORDER REFERENCE: PO-REF-7181
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Starlight Media Group
+Billing Address: 7729 Enterprise Way, Suite 813, Singapore, SG 018981
+Tax ID / EIN: 17-6703062
+Contact: billing@starlightmed.com | Tel: +1-238-555-5746
+
+BILLED TO / CUSTOMER:
+Apex Global Logistics Inc.
+Billing Address: 1042 Silicon Drive, Suite 344, Chicago, IL 60601
+Shipping Address: 3452 Technology Parkway, Suite 883, Seattle, WA 98101
+Customer Account ID: CUST-56538
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 9 | Unit Price: $24,000.00 | Line Total: $216,000.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 1 | Unit Price: $9,500.00 | Line Total: $9,500.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 4 | Unit Price: $7,500.00 | Line Total: $30,000.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 2 | Unit Price: $18,500.00 | Line Total: $37,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $292,500.00
+ESTIMATED TAX (8.25%): $24,131.25
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $316,781.25
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 878993962
+Account Number: ****-****-3199
+Swift Code / BIC: STARUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

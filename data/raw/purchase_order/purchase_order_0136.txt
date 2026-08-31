@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-82456
+DATE OF ISSUE: February 20, 2026
+REQUIRED DELIVERY DATE: March 06, 2026
+REQUISITION ID: REQ-81876
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Starlight Media Group
+Corporate Procurement Division
+Address: 7798 Innovation Boulevard, Suite 865, Dallas, TX 75201
+Procurement Officer: Sophia Johansson (sophia.johansson@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+Apex Global Logistics Inc.
+Commercial Sales & Fulfillment
+Address: 5984 Enterprise Way, Suite 849, Seattle, WA 98101
+Vendor Code: VEN-4834
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Starlight Media Group Logistics Facility, 3613 Innovation Boulevard, Suite 879, Chicago, IL 60601
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 8 | Unit Rate: $14,500.00 | Extended: $116,000.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 20 | Unit Rate: $24,000.00 | Extended: $480,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $596,000.00
+ESTIMATED TAX & SURCHARGES: $44,700.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $641,500.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-82456) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Sophia Johansson
+Electronic Signature Verification ID: 0X8992CE54
+Date Authorized: 2026-02-20

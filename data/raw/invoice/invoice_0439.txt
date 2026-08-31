@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2024-71515
+INVOICE DATE: July 06, 2023
+PAYMENT DUE DATE: September 04, 2023
+PURCHASE ORDER REFERENCE: PO-REF-6522
+PAYMENT TERMS: Due on Receipt
+
+VENDOR / BILLER:
+Optima Communications Inc.
+Billing Address: 3243 Silicon Drive, Suite 630, Boston, MA 02108
+Tax ID / EIN: 96-7904482
+Contact: billing@optimacommun.com | Tel: +1-485-555-5323
+
+BILLED TO / CUSTOMER:
+Crestline Retail Distribution
+Billing Address: 9893 Innovation Boulevard, Suite 774, Dallas, TX 75201
+Shipping Address: 3185 Silicon Drive, Suite 242, Miami, FL 33101
+Customer Account ID: CUST-48668
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 5 | Unit Price: $9,500.00 | Line Total: $47,500.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 5 | Unit Price: $6,800.00 | Line Total: $34,000.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 5 | Unit Price: $7,500.00 | Line Total: $37,500.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 5 | Unit Price: $8,500.00 | Line Total: $42,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $161,500.00
+ESTIMATED TAX (8.00%): $12,920.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $174,770.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 474213212
+Account Number: ****-****-6019
+Swift Code / BIC: OPTIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

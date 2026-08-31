@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-31370
+DATE OF ISSUE: December 01, 2023
+REQUIRED DELIVERY DATE: December 22, 2023
+REQUISITION ID: REQ-52089
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Apex Global Logistics Inc.
+Corporate Procurement Division
+Address: 4367 Innovation Boulevard, Suite 737, San Francisco, CA 94105
+Procurement Officer: Chen Vance (chen.vance@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+BlueStone Capital Partners
+Commercial Sales & Fulfillment
+Address: 9942 Silicon Drive, Suite 370, Austin, TX 78701
+Vendor Code: VEN-1819
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Apex Global Logistics Inc. Logistics Facility, 6429 Wall Street, Suite 654, Dallas, TX 75201
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 10 | Unit Rate: $4,600.00 | Extended: $46,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 19 | Unit Rate: $1,800.00 | Extended: $34,200.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $80,200.00
+ESTIMATED TAX & SURCHARGES: $6,015.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $86,665.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-31370) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Chen Vance
+Electronic Signature Verification ID: 0X4A363B3A
+Date Authorized: 2023-12-01

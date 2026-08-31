@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-25075
+INVOICE DATE: December 06, 2026
+PAYMENT DUE DATE: January 05, 2027
+PURCHASE ORDER REFERENCE: PO-REF-5317
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Horizon Health Systems
+Billing Address: 389 Enterprise Way, Suite 193, Seattle, WA 98101
+Tax ID / EIN: 16-7381258
+Contact: billing@horizonhealt.com | Tel: +1-617-555-9601
+
+BILLED TO / CUSTOMER:
+Quantum Dynamics Corp.
+Billing Address: 5120 Lexington Avenue, Suite 336, Dallas, TX 75201
+Shipping Address: 3733 Wall Street, Suite 590, Atlanta, GA 30303
+Customer Account ID: CUST-18041
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - High-Performance GPU Compute Instance Cluster | Qty: 4 | Unit Price: $14,500.00 | Line Total: $58,000.00
+  - Network Core Switch 48-Port PoE+ Layer 3 | Qty: 10 | Unit Price: $4,600.00 | Line Total: $46,000.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 3 | Unit Price: $8,500.00 | Line Total: $25,500.00
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 4 | Unit Price: $9,500.00 | Line Total: $38,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 2 | Unit Price: $3,200.00 | Line Total: $6,400.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $173,900.00
+ESTIMATED TAX (8.00%): $13,912.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $188,312.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 256990862
+Account Number: ****-****-7984
+Swift Code / BIC: HORIUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

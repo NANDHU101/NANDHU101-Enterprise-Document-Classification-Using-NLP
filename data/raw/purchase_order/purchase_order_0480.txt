@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-40519
+DATE OF ISSUE: December 16, 2025
+REQUIRED DELIVERY DATE: February 14, 2026
+REQUISITION ID: REQ-47148
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Acrobyte Cloud Systems
+Corporate Procurement Division
+Address: 9018 Enterprise Way, Suite 460, Boston, MA 02108
+Procurement Officer: Olivia Johansson (olivia.johansson@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Atlas Manufacturing Co.
+Commercial Sales & Fulfillment
+Address: 8859 Innovation Boulevard, Suite 806, Sydney, NSW 2000
+Vendor Code: VEN-8171
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Acrobyte Cloud Systems Logistics Facility, 575 Market Street, Suite 533, Dallas, TX 75201
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 17 | Unit Rate: $24,000.00 | Extended: $408,000.00
+  * Item: DevOps CI/CD Automation Pipeline Architecture | Type: Consulting | Order Qty: 9 | Unit Rate: $9,500.00 | Extended: $85,500.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 8 | Unit Rate: $6,800.00 | Extended: $54,400.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 7 | Unit Rate: $1,800.00 | Extended: $12,600.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $560,500.00
+ESTIMATED TAX & SURCHARGES: $42,037.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $603,337.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-40519) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Olivia Johansson
+Electronic Signature Verification ID: 0XF4239023
+Date Authorized: 2025-12-16

@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-73812
+DATE OF ISSUE: January 29, 2023
+REQUIRED DELIVERY DATE: February 12, 2023
+REQUISITION ID: REQ-49740
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Starlight Media Group
+Corporate Procurement Division
+Address: 9622 Wall Street, Suite 881, Toronto, ON M5H 2N2
+Procurement Officer: James Johansson (james.johansson@globaltech.org)
+
+VENDOR / SUPPLIER DETAILS:
+BlueStone Capital Partners
+Commercial Sales & Fulfillment
+Address: 4273 Wall Street, Suite 137, Dallas, TX 75201
+Vendor Code: VEN-8224
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Starlight Media Group Logistics Facility, 7169 Innovation Boulevard, Suite 801, Seattle, WA 98101
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 14 | Unit Rate: $1,800.00 | Extended: $25,200.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 6 | Unit Rate: $4,600.00 | Extended: $27,600.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 4 | Unit Rate: $1,250.00 | Extended: $5,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 20 | Unit Rate: $6,800.00 | Extended: $136,000.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 18 | Unit Rate: $14,500.00 | Extended: $261,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $454,800.00
+ESTIMATED TAX & SURCHARGES: $34,110.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $489,360.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-73812) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: James Johansson
+Electronic Signature Verification ID: 0X5E6120F3
+Date Authorized: 2023-01-29

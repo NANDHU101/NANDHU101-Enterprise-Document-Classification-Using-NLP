@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-40339
+INVOICE DATE: April 25, 2025
+PAYMENT DUE DATE: June 09, 2025
+PURCHASE ORDER REFERENCE: PO-REF-9515
+PAYMENT TERMS: Net 45 Days
+
+VENDOR / BILLER:
+Quantum Dynamics Corp.
+Billing Address: 5445 Wall Street, Suite 378, Denver, CO 80202
+Tax ID / EIN: 39-2253047
+Contact: billing@quantumdynam.com | Tel: +1-407-555-3230
+
+BILLED TO / CUSTOMER:
+Nexus Enterprise Technologies
+Billing Address: 9679 Market Street, Suite 208, Austin, TX 78701
+Shipping Address: 2793 Innovation Boulevard, Suite 421, Denver, CO 80202
+Customer Account ID: CUST-63282
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 7 | Unit Price: $6,800.00 | Line Total: $47,600.00
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 2 | Unit Price: $8,500.00 | Line Total: $17,000.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 10 | Unit Price: $7,500.00 | Line Total: $75,000.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 10 | Unit Price: $18,500.00 | Line Total: $185,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 1 | Unit Price: $3,200.00 | Line Total: $3,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $327,800.00
+ESTIMATED TAX (10.00%): $32,780.00
+SHIPPING & HANDLING: $150.00
+TOTAL AMOUNT DUE: $360,730.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Citibank N.A.
+ABA / Routing Transit Number: 438238241
+Account Number: ****-****-7438
+Swift Code / BIC: QUANUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-74819
+DATE OF ISSUE: February 18, 2026
+REQUIRED DELIVERY DATE: March 11, 2026
+REQUISITION ID: REQ-24536
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Paramount Financial Advisors
+Corporate Procurement Division
+Address: 2797 Market Street, Suite 641, Seattle, WA 98101
+Procurement Officer: Carlos Kovacs (carlos.kovacs@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Evergreen Asset Management
+Commercial Sales & Fulfillment
+Address: 4216 Technology Parkway, Suite 877, London, UK EC1A 1BB
+Vendor Code: VEN-8843
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Paramount Financial Advisors Logistics Facility, 5705 Technology Parkway, Suite 454, Atlanta, GA 30303
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 6 | Unit Rate: $4,600.00 | Extended: $27,600.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 15 | Unit Rate: $1,250.00 | Extended: $18,750.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 10 | Unit Rate: $24,000.00 | Extended: $240,000.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 7 | Unit Rate: $6,800.00 | Extended: $47,600.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $333,950.00
+ESTIMATED TAX & SURCHARGES: $25,046.25
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $359,796.25
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-74819) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Carlos Kovacs
+Electronic Signature Verification ID: 0XC249848C
+Date Authorized: 2026-02-18

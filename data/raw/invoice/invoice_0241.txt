@@ -1,0 +1,43 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-50788
+INVOICE DATE: October 26, 2023
+PAYMENT DUE DATE: November 25, 2023
+PURCHASE ORDER REFERENCE: PO-REF-9866
+PAYMENT TERMS: 2/10 Net 30
+
+VENDOR / BILLER:
+Atlas Manufacturing Co.
+Billing Address: 1220 Wall Street, Suite 783, Seattle, WA 98101
+Tax ID / EIN: 70-8841710
+Contact: billing@atlasmanufac.com | Tel: +1-814-555-6425
+
+BILLED TO / CUSTOMER:
+Summit Biotech Labs
+Billing Address: 9576 Enterprise Way, Suite 730, Boston, MA 02108
+Shipping Address: 5009 Innovation Boulevard, Suite 266, Boston, MA 02108
+Customer Account ID: CUST-23742
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Annual ERP Software Subscription & Support | Qty: 1 | Unit Price: $24,000.00 | Line Total: $24,000.00
+  - Workstation Desktops i9 64GB RAM (Lot of 5) | Qty: 9 | Unit Price: $7,500.00 | Line Total: $67,500.00
+  - Data Warehouse ETL Migration Consulting | Qty: 10 | Unit Price: $11,200.00 | Line Total: $112,000.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 3 | Unit Price: $6,800.00 | Line Total: $20,400.00
+  - AI Model Fine-tuning & Production Deployment | Qty: 1 | Unit Price: $18,500.00 | Line Total: $18,500.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $242,400.00
+ESTIMATED TAX (8.00%): $19,392.00
+SHIPPING & HANDLING: $0.00
+TOTAL AMOUNT DUE: $261,792.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via Corporate Credit Card.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 315147688
+Account Number: ****-****-4297
+Swift Code / BIC: ATLAUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

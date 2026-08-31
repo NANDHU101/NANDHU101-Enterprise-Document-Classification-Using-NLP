@@ -1,0 +1,40 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2023-66626
+INVOICE DATE: May 21, 2026
+PAYMENT DUE DATE: July 05, 2026
+PURCHASE ORDER REFERENCE: PO-REF-6280
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Trident Maritime Logistics
+Billing Address: 4657 Technology Parkway, Suite 546, Miami, FL 33101
+Tax ID / EIN: 91-9249789
+Contact: billing@tridentmarit.com | Tel: +1-293-555-8700
+
+BILLED TO / CUSTOMER:
+Nexus Enterprise Technologies
+Billing Address: 5800 Innovation Boulevard, Suite 428, Boston, MA 02108
+Shipping Address: 1813 Silicon Drive, Suite 437, Austin, TX 78701
+Customer Account ID: CUST-63955
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - Managed Cyber Security Audit & Penetration Testing | Qty: 10 | Unit Price: $8,500.00 | Line Total: $85,000.00
+  - High-Performance GPU Compute Instance Cluster | Qty: 10 | Unit Price: $14,500.00 | Line Total: $145,000.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $230,000.00
+ESTIMATED TAX (5.00%): $11,500.00
+SHIPPING & HANDLING: $350.00
+TOTAL AMOUNT DUE: $241,850.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Barclays Corporate Bank
+ABA / Routing Transit Number: 657233178
+Account Number: ****-****-8245
+Swift Code / BIC: TRIDUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,49 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-93545
+DATE OF ISSUE: March 01, 2024
+REQUIRED DELIVERY DATE: March 31, 2024
+REQUISITION ID: REQ-13082
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Atlas Manufacturing Co.
+Corporate Procurement Division
+Address: 5819 Innovation Boulevard, Suite 487, Toronto, ON M5H 2N2
+Procurement Officer: Carlos Patel (carlos.patel@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Frontier Renewable Energies
+Commercial Sales & Fulfillment
+Address: 4561 Wall Street, Suite 755, Miami, FL 33101
+Vendor Code: VEN-8472
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Atlas Manufacturing Co. Logistics Facility, 4754 Innovation Boulevard, Suite 828, New York, NY 10001
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 7 | Unit Rate: $11,200.00 | Extended: $78,400.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 9 | Unit Rate: $24,000.00 | Extended: $216,000.00
+  * Item: High-Performance GPU Compute Instance Cluster | Type: Hardware | Order Qty: 5 | Unit Rate: $14,500.00 | Extended: $72,500.00
+  * Item: Enterprise Cloud Storage License (Tier 3) | Type: License | Order Qty: 6 | Unit Rate: $1,250.00 | Extended: $7,500.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 3 | Unit Rate: $6,800.00 | Extended: $20,400.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $394,800.00
+ESTIMATED TAX & SURCHARGES: $29,610.00
+ESTIMATED FREIGHT & HANDLING: $250.00
+TOTAL CONTRACTED VALUE: $424,660.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-93545) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Milestone Based Payment.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Carlos Patel
+Electronic Signature Verification ID: 0X1CC8FA21
+Date Authorized: 2024-03-01

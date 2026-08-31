@@ -1,0 +1,51 @@
+QUARTERLY FINANCIAL PERFORMANCE REPORT & BALANCE SHEET
+================================================================================
+COMPANY: Trident Maritime Logistics
+REPORTING PERIOD: Q3 Fiscal Year 2025 (Ended October 01, 2025)
+AUDIT STATUS: Fully Audited Condensed Financial Statements
+CURRENCY: USD in Millions ($M)
+
+1. EXECUTIVE FINANCIAL SUMMARY & HIGHLIGHTS
+During Q3 FY2025, Trident Maritime Logistics demonstrated robust fiscal discipline and top-line expansion. Total consolidated revenue reached $240.46M, reflecting a 11.5% year-over-year growth compared to the corresponding period. Operating leverage improved as recurring software revenue expanded across core market segments.
+
+2. CONSOLIDATED STATEMENT OF OPERATIONS (INCOME STATEMENT)
+--------------------------------------------------------------------------------
+Revenue (Gross Sales & Recurring Subscriptions):    $240.46M
+Cost of Goods Sold (COGS) & Hosting:               ($94.45M)
+--------------------------------------------------------------------------------
+GROSS PROFIT:                                      $146.01M  (Gross Margin: 60.7%)
+
+OPERATING EXPENSES (OPEX):
+  - Research & Product Development (R&D):           $32.44M
+  - Sales & Marketing (S&M):                        $25.23M
+  - General & Administrative (G&A):                 $14.42M
+Total Operating Expenses:                          ($72.09M)
+--------------------------------------------------------------------------------
+OPERATING INCOME / EBITDA:                         $73.92M  (EBITDA Margin: 30.7%)
+Provision for Corporate Income Taxes:              ($13.31M)
+--------------------------------------------------------------------------------
+NET PROFIT / NET INCOME:                           $60.68M
+DILUTED EARNINGS PER SHARE (EPS):                  $3.83
+
+3. CONSOLIDATED BALANCE SHEET SUMMARY
+ASSETS:
+  - Cash and Cash Equivalents:                      $84.50M
+  - Accounts Receivable (Net of Allowances):        $73.94M
+  - Short-Term Liquid Marketable Securities:        $52.81M
+Total Current Assets:                               $211.25M
+Property, Plant & Equipment, Goodwill, IP:          $263.73M
+TOTAL CONSOLIDATED ASSETS:                          $474.99M
+
+LIABILITIES & SHAREHOLDERS' EQUITY:
+  - Accounts Payable & Accrued Liabilities:         $72.37M
+  - Long-Term Senior Secured Debt Notes:            $106.12M
+TOTAL LIABILITIES:                                  $178.48M
+TOTAL SHAREHOLDERS' EQUITY:                         $296.50M
+TOTAL LIABILITIES AND EQUITY:                       $474.99M
+
+4. CASH FLOW & CAPITAL EXPENDITURE
+Operating Cash Flow for the period stood at $65.05M. Free Cash Flow (FCF) reached $48.05M after accounting for capital expenditures of $17.00M. The liquidity posture remains highly resilient with zero covenant breaches.
+
+MANAGEMENT DISCUSSION & SIGN-OFF:
+Chief Financial Officer: Dmitri Kim (dmitri.kim@corporation.net)
+Date of Filing: 2025-10-01

@@ -1,0 +1,48 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-73410
+DATE OF ISSUE: August 31, 2025
+REQUIRED DELIVERY DATE: October 30, 2025
+REQUISITION ID: REQ-20871
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Trident Maritime Logistics
+Corporate Procurement Division
+Address: 2499 Market Street, Suite 244, New York, NY 10001
+Procurement Officer: Rachel Patel (rachel.patel@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Pinnacle Industrial Supplies
+Commercial Sales & Fulfillment
+Address: 4665 Technology Parkway, Suite 402, Seattle, WA 98101
+Vendor Code: VEN-5755
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Trident Maritime Logistics Logistics Facility, 8109 Technology Parkway, Suite 794, Sydney, NSW 2000
+Shipping Carrier: FedEx Freight Priority
+Incoterms / Shipping Terms: FOB Destination
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 18 | Unit Rate: $3,200.00 | Extended: $57,600.00
+  * Item: Data Warehouse ETL Migration Consulting | Type: Service | Order Qty: 14 | Unit Rate: $11,200.00 | Extended: $156,800.00
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 8 | Unit Rate: $6,800.00 | Extended: $54,400.00
+  * Item: Network Core Switch 48-Port PoE+ Layer 3 | Type: Hardware | Order Qty: 2 | Unit Rate: $4,600.00 | Extended: $9,200.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $278,000.00
+ESTIMATED TAX & SURCHARGES: $20,850.00
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $299,650.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-73410) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Letter of Credit.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Rachel Patel
+Electronic Signature Verification ID: 0X1D44AB64
+Date Authorized: 2025-08-31

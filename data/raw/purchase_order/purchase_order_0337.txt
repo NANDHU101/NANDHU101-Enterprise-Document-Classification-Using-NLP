@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-48500
+DATE OF ISSUE: January 23, 2023
+REQUIRED DELIVERY DATE: February 13, 2023
+REQUISITION ID: REQ-66869
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+BlueStone Capital Partners
+Corporate Procurement Division
+Address: 5222 Wall Street, Suite 114, Sydney, NSW 2000
+Procurement Officer: Chen Rodriguez (chen.rodriguez@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Paramount Financial Advisors
+Commercial Sales & Fulfillment
+Address: 1642 Enterprise Way, Suite 764, San Francisco, CA 94105
+Vendor Code: VEN-6079
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: BlueStone Capital Partners Logistics Facility, 4854 Wall Street, Suite 403, Austin, TX 78701
+Shipping Carrier: UPS Worldwide Expedited
+Incoterms / Shipping Terms: FOB Origin / Freight Prepaid
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Enterprise Identity & Access Management (IAM) Suite | Type: Software | Order Qty: 18 | Unit Rate: $6,800.00 | Extended: $122,400.00
+  * Item: Annual ERP Software Subscription & Support | Type: Subscription | Order Qty: 9 | Unit Rate: $24,000.00 | Extended: $216,000.00
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 3 | Unit Rate: $8,500.00 | Extended: $25,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $363,900.00
+ESTIMATED TAX & SURCHARGES: $27,292.50
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $391,642.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-48500) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Chen Rodriguez
+Electronic Signature Verification ID: 0XD2C26D9F
+Date Authorized: 2023-01-23

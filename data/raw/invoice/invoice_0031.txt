@@ -1,0 +1,42 @@
+COMMERCIAL INVOICE
+================================================================================
+INVOICE NUMBER: INV-2025-64460
+INVOICE DATE: February 16, 2024
+PAYMENT DUE DATE: March 17, 2024
+PURCHASE ORDER REFERENCE: PO-REF-3877
+PAYMENT TERMS: Net 30 Days
+
+VENDOR / BILLER:
+Nexus Enterprise Technologies
+Billing Address: 9231 Wall Street, Suite 504, San Francisco, CA 94105
+Tax ID / EIN: 11-5436878
+Contact: billing@nexusenterpr.com | Tel: +1-749-555-3024
+
+BILLED TO / CUSTOMER:
+Synergy Global Trading Ltd.
+Billing Address: 7551 Wall Street, Suite 866, Dallas, TX 75201
+Shipping Address: 4395 Enterprise Way, Suite 753, Atlanta, GA 30303
+Customer Account ID: CUST-58689
+
+LINE ITEM BREAKDOWN:
+--------------------------------------------------------------------------------
+  - DevOps CI/CD Automation Pipeline Architecture | Qty: 5 | Unit Price: $9,500.00 | Line Total: $47,500.00
+  - Enterprise Identity & Access Management (IAM) Suite | Qty: 8 | Unit Price: $6,800.00 | Line Total: $54,400.00
+  - Annual ERP Software Subscription & Support | Qty: 5 | Unit Price: $24,000.00 | Line Total: $120,000.00
+  - Dedicated Server Rack Hosting 42U - Monthly | Qty: 6 | Unit Price: $3,200.00 | Line Total: $19,200.00
+--------------------------------------------------------------------------------
+SUBTOTAL: $241,100.00
+ESTIMATED TAX (5.00%): $12,055.00
+SHIPPING & HANDLING: $500.00
+TOTAL AMOUNT DUE: $253,655.00
+CURRENCY: USD ($)
+
+REMITTANCE & PAYMENT INSTRUCTIONS:
+Please remit payment in full via SWIFT Electronic Transfer.
+Financial Institution: Bank of America Merrill Lynch
+ABA / Routing Transit Number: 826197069
+Account Number: ****-****-7511
+Swift Code / BIC: NEXUUS33XXX
+
+TERMS & CONDITIONS:
+Interest of 1.5% per month will be assessed on past-due balances. For inquiries or discrepancies, contact our Accounts Receivable department within 10 business days of invoice receipt. Thank you for your business.

@@ -1,0 +1,46 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2024-29104
+DATE OF ISSUE: January 25, 2024
+REQUIRED DELIVERY DATE: February 24, 2024
+REQUISITION ID: REQ-69686
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Evergreen Asset Management
+Corporate Procurement Division
+Address: 9459 Technology Parkway, Suite 467, Miami, FL 33101
+Procurement Officer: Mateo Al-Mansoor (mateo.al-mansoor@enterprise.com)
+
+VENDOR / SUPPLIER DETAILS:
+Apex Global Logistics Inc.
+Commercial Sales & Fulfillment
+Address: 8109 Silicon Drive, Suite 423, Miami, FL 33101
+Vendor Code: VEN-6673
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Evergreen Asset Management Logistics Facility, 1205 Enterprise Way, Suite 249, Dallas, TX 75201
+Shipping Carrier: Standard Ground Freight
+Incoterms / Shipping Terms: DDP Client Warehouse
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Dedicated Server Rack Hosting 42U - Monthly | Type: Service | Order Qty: 12 | Unit Rate: $3,200.00 | Extended: $38,400.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 13 | Unit Rate: $7,500.00 | Extended: $97,500.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $135,900.00
+ESTIMATED TAX & SURCHARGES: $10,192.50
+ESTIMATED FREIGHT & HANDLING: $800.00
+TOTAL CONTRACTED VALUE: $146,892.50
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2024-29104) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 30 Days EOM.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Mateo Al-Mansoor
+Electronic Signature Verification ID: 0X513E3C2C
+Date Authorized: 2024-01-25

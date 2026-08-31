@@ -1,0 +1,47 @@
+OFFICIAL PURCHASE ORDER
+================================================================================
+PURCHASE ORDER NO: PO-2026-28159
+DATE OF ISSUE: November 29, 2024
+REQUIRED DELIVERY DATE: December 20, 2024
+REQUISITION ID: REQ-28555
+STATUS: APPROVED & COMMITTED
+
+ISSUING BUYER / CLIENT:
+Optima Communications Inc.
+Corporate Procurement Division
+Address: 9987 Technology Parkway, Suite 891, Seattle, WA 98101
+Procurement Officer: Fatima Sterling (fatima.sterling@corporation.net)
+
+VENDOR / SUPPLIER DETAILS:
+Pinnacle Industrial Supplies
+Commercial Sales & Fulfillment
+Address: 6130 Enterprise Way, Suite 874, Seattle, WA 98101
+Vendor Code: VEN-9249
+
+SHIPPING & DELIVERY INSTRUCTIONS:
+Ship To Destination: Optima Communications Inc. Logistics Facility, 4983 Technology Parkway, Suite 736, Dallas, TX 75201
+Shipping Carrier: DHL Global Forwarding
+Incoterms / Shipping Terms: CIF Destination Port
+Packaging: Palletized & Weatherproof Shrink-Wrapped
+
+ORDERED ITEMS & SPECIFICATIONS:
+--------------------------------------------------------------------------------
+  * Item: Managed Cyber Security Audit & Penetration Testing | Type: Service | Order Qty: 2 | Unit Rate: $8,500.00 | Extended: $17,000.00
+  * Item: Optical Fiber Transceivers 100Gbps QSFP28 (Pack of 10) | Type: Hardware | Order Qty: 19 | Unit Rate: $1,800.00 | Extended: $34,200.00
+  * Item: Workstation Desktops i9 64GB RAM (Lot of 5) | Type: Hardware | Order Qty: 18 | Unit Rate: $7,500.00 | Extended: $135,000.00
+--------------------------------------------------------------------------------
+MERCHANDISE TOTAL: $186,200.00
+ESTIMATED TAX & SURCHARGES: $13,965.00
+ESTIMATED FREIGHT & HANDLING: $450.00
+TOTAL CONTRACTED VALUE: $200,615.00
+
+PROCUREMENT TERMS AND AUTHORIZATION:
+1. Vendor agrees to supply goods/services strictly according to the stated specifications and delivery schedule.
+2. Invoices referencing this Purchase Order Number (PO-2026-28159) must be submitted immediately upon shipment.
+3. Defective, non-conforming, or late deliveries are subject to return at supplier expense and potential liquidated damages.
+4. Payment Terms: Net 45 Days from Acceptance.
+
+AUTHORIZED SIGNATURE:
+Procurement Director: Fatima Sterling
+Electronic Signature Verification ID: 0XB386FA52
+Date Authorized: 2024-11-29
