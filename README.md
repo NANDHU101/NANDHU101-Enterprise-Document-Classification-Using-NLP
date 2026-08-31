@@ -1,157 +1,227 @@
 # Enterprise Document Classification Using NLP
 
+<p align="center">
+
+**EnterpriseDoc AI — Intelligent Enterprise Document Classification using Machine Learning & NLP**
+
+</p>
+
+<p align="center">
+
 [![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.30+-red.svg)](https://streamlit.io/)
-[![Scikit-Learn](https://img.shields.io/badge/scikit--learn-1.3+-orange.svg)](https://scikit-learn.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-1.30%2B-red.svg)](https://streamlit.io/)
+[![Scikit-Learn](https://img.shields.io/badge/scikit--learn-1.3%2B-orange.svg)](https://scikit-learn.org/)
+
+</p>
 
 ---
 
 ## 📌 Abstract
-In modern data-driven enterprises, organizations process thousands of heterogeneous documents daily, ranging from invoices, contracts, and purchase orders to financial disclosures and company policies. Manual sorting and categorization is labor-intensive, error-prone, and introduces significant operational bottlenecks. This project presents **EnterpriseDoc AI**, an end-to-end Machine Learning and Natural Language Processing (NLP) system designed to automatically ingest, parse, normalize, and classify enterprise business documents into eight distinct operational categories with high precision, sub-millisecond inference latency, and transparent keyword explainability.
+
+In modern data-driven enterprises, organizations process thousands of heterogeneous documents daily, ranging from invoices, contracts, and purchase orders to financial disclosures and company policies.
+
+Manual sorting and categorization is labor-intensive, error-prone, and introduces significant operational bottlenecks.
+
+**EnterpriseDoc AI** is an end-to-end **Machine Learning and Natural Language Processing (NLP)** system designed to automatically ingest, parse, normalize, and classify enterprise business documents into **eight distinct operational categories** with high precision, low inference latency, and transparent keyword explainability.
 
 ---
 
 ## 🎯 Problem Statement
-Manual enterprise document workflows suffer from:
-1. **High Inefficiency & High Operational Cost**: Manual review of thousands of unstructured PDFs, DOCX files, and scanned agreements requires substantial human labor.
-2. **Scalability Limitations**: Human document indexing cannot scale with sudden surges in transaction volume.
-3. **Inconsistent Categorization**: Ambiguities in manual filing lead to misplaced financial or legal records and compliance risks.
-4. **Lack of Explainability**: Many black-box AI systems fail to provide human-interpretable rationale for auditing and compliance oversight.
+
+Manual enterprise document workflows suffer from several challenges:
+
+1. **High Inefficiency & Operational Cost**
+   Manual review of thousands of unstructured PDFs, DOCX files, and scanned agreements requires substantial human effort.
+
+2. **Scalability Limitations**
+   Human document indexing cannot efficiently scale during sudden increases in transaction volume.
+
+3. **Inconsistent Categorization**
+   Ambiguities in manual filing can result in misplaced financial or legal records and potential compliance risks.
+
+4. **Lack of Explainability**
+   Many black-box AI systems fail to provide human-interpretable reasoning for auditing and compliance.
 
 ---
 
 ## 💡 Proposed Solution
-**EnterpriseDoc AI** provides a modular, reliable pipeline that:
-- Ingests diverse file formats (**PDF**, **DOCX**, **TXT**) and handles edge cases (corrupt files, empty files, scanned documents).
-- Applies enterprise-tailored NLP preprocessing that preserves critical domain cues (currency symbols, percentages, invoice numbers, legal provisions).
-- Extracts feature representations using **Sublinear Term Frequency–Inverse Document Frequency (TF-IDF)** with unigram and bigram token windows.
-- Compares multiple supervised ML classifiers (**Multinomial Naive Bayes**, **Logistic Regression**, and **Calibrated Support Vector Machines**), automatically selecting the highest-performing model.
-- Provides **Feature Contribution Explainability**, highlighting the specific domain keywords driving each prediction.
-- Persists all inference events in an immutable **SQLite audit database**.
-- Delivers an intuitive, interactive **Streamlit Web Dashboard**.
+
+**EnterpriseDoc AI** provides a modular document-classification pipeline that:
+
+* 📄 Ingests **PDF, DOCX, and TXT** files.
+* 🛡️ Handles corrupt, empty, and unsupported documents.
+* 🧹 Applies enterprise-oriented NLP preprocessing.
+* 🔤 Preserves important domain cues such as currency symbols, percentages, invoice numbers, and legal provisions.
+* 📊 Extracts features using **Sublinear TF-IDF** with unigram and bigram token windows.
+* 🤖 Compares multiple supervised machine-learning classifiers.
+* 🏆 Automatically selects the highest-performing model.
+* 🔍 Provides **keyword-based feature contribution explainability**.
+* 🗄️ Stores prediction events in an **SQLite audit database**.
+* 🌐 Provides an interactive **Streamlit Web Dashboard**.
 
 ---
 
-## 🏆 Supported Document Categories (8 Classes)
-| Category | Business Description & Scope | Key Distinguishing Features |
-| :--- | :--- | :--- |
-| **Invoice** | Commercial billing & remittance notices | Invoice #, Vendor, Subtotal, Tax %, Total Due, Bank Swift |
-| **Purchase Order** | Procurement & fulfillment authorizations | PO Number, Delivery Date, Buyer, Itemized Line Rates, Signatures |
-| **Contract** | Legally binding agreements & MSAs | Effective Date, Scope of Services, Indemnity, Jurisdiction, Terms |
-| **Resume / CV** | Candidate recruitment profiles | Career Objective, Experience, Tech Skills, Education, Degree |
+## 🏆 Supported Document Categories
+
+The system supports **8 enterprise document classes**:
+
+| Category             | Business Description & Scope               | Key Distinguishing Features                                       |
+| -------------------- | ------------------------------------------ | ----------------------------------------------------------------- |
+| **Invoice**          | Commercial billing & remittance notices    | Invoice #, Vendor, Subtotal, Tax %, Total Due, Bank Swift         |
+| **Purchase Order**   | Procurement & fulfillment authorizations   | PO Number, Delivery Date, Buyer, Itemized Line Rates, Signatures  |
+| **Contract**         | Legally binding agreements & MSAs          | Effective Date, Scope of Services, Indemnity, Jurisdiction, Terms |
+| **Resume / CV**      | Candidate recruitment profiles             | Career Objective, Experience, Tech Skills, Education, Degree      |
 | **Financial Report** | Balance sheets & quarterly 10-Q statements | Revenue ($M), EBITDA, COGS, Assets, Liabilities, Operating Income |
-| **Legal Document** | Court filings, summons, lawsuits | Case Action #, Plaintiff vs Defendant, Claims, Relief, Venue |
-| **Company Policy** | Governance, compliance, HR rules | Policy Reference, Purpose, Scope, Procedures, Whistleblower |
-| **Business Report** | Strategic market analysis & OKRs | Executive Summary, CAGR, ARR Growth, KPIs, Risk Matrix |
+| **Legal Document**   | Court filings, summons, lawsuits           | Case Action #, Plaintiff vs Defendant, Claims, Relief, Venue      |
+| **Company Policy**   | Governance, compliance, HR rules           | Policy Reference, Purpose, Scope, Procedures, Whistleblower       |
+| **Business Report**  | Strategic market analysis & OKRs           | Executive Summary, CAGR, ARR Growth, KPIs, Risk Matrix            |
 
 ---
 
 ## 🏗️ System Architecture & Workflow
 
-```
-┌─────────────────┐      ┌─────────────────────┐      ┌─────────────────────────┐
-│ Upload Document │ ---> │ Multi-Format Parser │ ---> │   NLP Preprocessor      │
-│ (PDF/DOCX/TXT)  │      │ (PyMuPDF / docx)    │      │ (Clean, Lemmatize, Stop)│
-└─────────────────┘      └─────────────────────┘      └─────────────────────────┘
-                                                                   │
-                                                                   ▼
-┌─────────────────────────┐      ┌─────────────────────┐      ┌─────────────────────────┐
-│ Feature Explainability  │ <--- │ Champion ML Model   │ <--- │  TF-IDF Vectorizer      │
-│ & Top Keyword Weights   │      │ (Calibrated / MNB)  │      │  (15,000 N-Gram Vocab)  │
-└─────────────────────────┘      └─────────────────────┘      └─────────────────────────┘
-            │                               │
-            ▼                               ▼
-┌─────────────────────────┐      ┌─────────────────────┐
-│ Streamlit Web Dashboard │ <--- │  SQLite Database    │
-│ (EnterpriseDoc AI)      │      │  (predictions.db)   │
-└─────────────────────────┘      └─────────────────────┘
+```text
+┌────────────────────┐
+│  Upload Document   │
+│    PDF/DOCX/TXT    │
+└─────────┬──────────┘
+          │
+          ▼
+┌────────────────────┐
+│ Multi-Format Parser│
+│ PyMuPDF / python-  │
+│ docx               │
+└─────────┬──────────┘
+          │
+          ▼
+┌────────────────────┐
+│ NLP Preprocessor   │
+│ Clean • Normalize  │
+│ Lemmatize • Stop   │
+└─────────┬──────────┘
+          │
+          ▼
+┌────────────────────┐
+│ TF-IDF Vectorizer  │
+│ Unigram + Bigram   │
+│ 15,000 Vocabulary  │
+└─────────┬──────────┘
+          │
+          ▼
+┌────────────────────┐
+│ Champion ML Model  │
+│ MNB / LR / SVM     │
+└─────────┬──────────┘
+          │
+          ├───────────────────────┐
+          ▼                       ▼
+┌────────────────────┐   ┌────────────────────┐
+│ Feature            │   │ SQLite Database    │
+│ Explainability     │   │ Prediction Audit   │
+│ Top Keyword Weights│   │ predictions.db     │
+└─────────┬──────────┘   └────────────────────┘
+          │
+          ▼
+┌────────────────────┐
+│ Streamlit Web      │
+│ Dashboard          │
+│ EnterpriseDoc AI   │
+└────────────────────┘
 ```
 
 ---
 
 ## 📂 Project Directory Structure
 
-```
+```text
 enterprise-document-classification/
-├── app.py                      # Interactive Streamlit Web Dashboard (EnterpriseDoc AI)
-├── run_pipeline.py             # One-command Master Lifecycle Runner
-├── requirements.txt            # Python Dependencies
-├── README.md                   # Complete Documentation & Usage Guide
-├── .gitignore                  # Git Ignore Rules
+│
+├── app.py
+├── run_pipeline.py
+├── requirements.txt
+├── README.md
+├── .gitignore
 │
 ├── data/
-│   ├── raw/                    # 8 Subdirectories (500 text documents per category)
-│   ├── processed/              # Preprocessed data cache & test splits
-│   └── dataset.csv             # 4,000 Synthetic enterprise document dataset
+│   ├── raw/
+│   │   └── 8 document-category directories
+│   ├── processed/
+│   └── dataset.csv
 │
 ├── models/
-│   ├── best_model.pkl          # Serialized Champion Model (Joblib)
-│   ├── tfidf_vectorizer.pkl    # Serialized TF-IDF Vectorizer
-│   ├── label_encoder.pkl       # Serialized Label Encoder
-│   └── model_metrics.json      # Benchmark Metrics Metadata
+│   ├── best_model.pkl
+│   ├── tfidf_vectorizer.pkl
+│   ├── label_encoder.pkl
+│   └── model_metrics.json
 │
-├── sample_documents/           # Test files (.pdf, .docx, .txt) across all 8 classes
+├── sample_documents/
+│   └── PDF, DOCX & TXT test documents
 │
 ├── database/
-│   └── predictions.db          # SQLite Database for Prediction Logging
+│   └── predictions.db
 │
 ├── src/
 │   ├── __init__.py
-│   ├── generate_dataset.py     # 4,000+ Synthetic Document & Sample Generator
-│   ├── preprocessing.py        # Tokenizer, Normalizer, Lemmatizer & Entity Handler
-│   ├── document_parser.py      # PDF, DOCX, TXT Text Extractor & Security Guardrails
-│   ├── train.py                # Multi-model Training & Auto Model Selection
-│   ├── train_transformer.py    # Optional Hugging Face DistilBERT Fine-tuning Script
-│   ├── evaluate.py             # Confusion Matrix, Classification Reports & Plots
-│   ├── predict.py              # Inference Pipeline with Keyword Explainability
-│   ├── database.py             # SQLite Persistence Layer
-│   └── utils.py                # Paths, Constants, Color Palettes & Helpers
+│   ├── generate_dataset.py
+│   ├── preprocessing.py
+│   ├── document_parser.py
+│   ├── train.py
+│   ├── train_transformer.py
+│   ├── evaluate.py
+│   ├── predict.py
+│   ├── database.py
+│   └── utils.py
 │
 ├── notebooks/
-│   └── eda.ipynb               # Exploratory Data Analysis Jupyter Notebook
+│   └── eda.ipynb
 │
 ├── outputs/
-│   ├── figures/                # Confusion Matrix, Class Distribution, Comparison Charts
-│   └── reports/                # Classification Reports & JSON Metrics
+│   ├── figures/
+│   └── reports/
 │
 ├── tests/
 │   ├── __init__.py
-│   ├── test_preprocessing.py   # Unit tests for text cleaning and tokenization
-│   ├── test_document_parser.py # Unit tests for PDF, DOCX, TXT parsers
-│   ├── test_prediction.py      # Unit tests for prediction and explainability
-│   └── test_database.py        # Unit tests for database CRUD operations
+│   ├── test_preprocessing.py
+│   ├── test_document_parser.py
+│   ├── test_prediction.py
+│   └── test_database.py
 │
 └── docs/
-    ├── academic_project_report.md  # Comprehensive Chapters 1-8 Final-Year Report
-    ├── uml_diagrams.md             # Mermaid UML Diagrams (Use Case, Activity, Sequence)
-    └── viva_questions_answers.md   # Extensive Viva Voce Q&A Reference
+    ├── academic_project_report.md
+    ├── uml_diagrams.md
+    └── viva_questions_answers.md
 ```
 
 ---
 
-## ⚙️ Quick Installation & Setup
+## ⚙️ Installation & Setup
 
-### 1. Clone or Open the Workspace
+### 1. Clone the Repository
+
 ```bash
-cd enterprise-document-classification
+git clone https://github.com/NANDHU101/NANDHU101-Enterprise-Document-Classification-Using-NLP.git
+cd NANDHU101-Enterprise-Document-Classification-Using-NLP
 ```
 
-### 2. Create and Activate Virtual Environment
+### 2. Create a Virtual Environment
 
-**Windows:**
+#### Windows
+
 ```powershell
 python -m venv venv
 .\venv\Scripts\activate
 ```
 
-**Linux / macOS:**
+#### Linux / macOS
+
 ```bash
 python3 -m venv venv
 source venv/bin/activate
 ```
 
 ### 3. Install Dependencies
+
 ```bash
 pip install -r requirements.txt
 ```
@@ -160,64 +230,217 @@ pip install -r requirements.txt
 
 ## 🚀 Running the Project
 
-### Option A: One-Command Master Pipeline (Recommended)
-Run the entire dataset generation, training, evaluation, and test suite in a single command:
+### Option A — One-Command Master Pipeline
+
+Recommended for running the complete workflow:
+
 ```bash
 python run_pipeline.py
 ```
 
-### Option B: Step-by-Step Execution
+This performs:
 
-1. **Generate Synthetic Enterprise Corpus & Sample Test Files**:
-   ```bash
-   python src/generate_dataset.py
-   ```
-2. **Train NLP Models & Select Champion**:
-   ```bash
-   python src/train.py
-   ```
-3. **Evaluate Test Performance & Generate Visual Figures**:
-   ```bash
-   python src/evaluate.py
-   ```
-4. **Run Unit Tests**:
-   ```bash
-   python -m unittest discover tests
-   ```
-5. **Launch the Interactive Web Application**:
-   ```bash
-   streamlit run app.py
-   ```
+```text
+Dataset Generation
+        ↓
+NLP Preprocessing
+        ↓
+Model Training
+        ↓
+Model Evaluation
+        ↓
+Unit Testing
+```
+
+### Option B — Step-by-Step Execution
+
+#### 1. Generate Dataset
+
+```bash
+python src/generate_dataset.py
+```
+
+#### 2. Train NLP Models
+
+```bash
+python src/train.py
+```
+
+#### 3. Evaluate Model Performance
+
+```bash
+python src/evaluate.py
+```
+
+#### 4. Run Unit Tests
+
+```bash
+python -m unittest discover tests
+```
+
+#### 5. Launch Streamlit Dashboard
+
+```bash
+streamlit run app.py
+```
 
 ---
 
 ## 📊 Evaluation Results & Performance Benchmark
 
-All metrics are computed on an independent, stratified 15% test holdout (600 documents):
+The models are evaluated using an independent **stratified 15% test holdout containing 600 documents**.
 
-| Model Architecture | Accuracy | Precision (Weighted) | Recall (Weighted) | F1-Score (Weighted) | Training Time |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Multinomial Naive Bayes (Champion)** | **100.0%** | **100.0%** | **100.0%** | **100.0%** | **0.013s** |
-| **Logistic Regression (L2 C=5.0)** | **100.0%** | **100.0%** | **100.0%** | **100.0%** | **0.232s** |
-| **Support Vector Machine (Calibrated)** | **100.0%** | **100.0%** | **100.0%** | **100.0%** | **0.690s** |
+| Model Architecture                     |   Accuracy |  Precision |     Recall |   F1-Score | Training Time |
+| -------------------------------------- | ---------: | ---------: | ---------: | ---------: | ------------: |
+| **Multinomial Naive Bayes (Champion)** | **100.0%** | **100.0%** | **100.0%** | **100.0%** |    **0.013s** |
+| Logistic Regression (L2 C=5.0)         |     100.0% |     100.0% |     100.0% |     100.0% |        0.232s |
+| Support Vector Machine (Calibrated)    |     100.0% |     100.0% |     100.0% |     100.0% |        0.690s |
 
-All generated visual charts (Confusion Matrix, Model Comparison, and Class Distribution) are stored in `outputs/figures/`.
+### 📈 Generated Outputs
+
+Visualizations and evaluation reports are stored in:
+
+```text
+outputs/
+├── figures/
+│   ├── Confusion Matrix
+│   ├── Model Comparison
+│   └── Class Distribution
+│
+└── reports/
+    ├── Classification Reports
+    └── JSON Metrics
+```
+
+---
+
+## 🔍 Explainability
+
+EnterpriseDoc AI provides keyword-based explainability to help users understand why a document was assigned to a particular category.
+
+For example:
+
+```text
+Prediction: Invoice
+
+Important Keywords:
+• invoice
+• vendor
+• subtotal
+• tax
+• total due
+• remittance
+```
+
+This improves transparency and makes the classification process easier to audit.
+
+---
+
+## 🗄️ Audit Database
+
+Prediction events are persisted using **SQLite**.
+
+```text
+database/
+└── predictions.db
+```
+
+The database provides a persistent record of classification events for auditing and analysis.
+
+---
+
+## 🧪 Testing
+
+Unit tests are available for:
+
+* NLP preprocessing
+* Document parsing
+* Prediction and explainability
+* Database CRUD operations
+
+Run all tests with:
+
+```bash
+python -m unittest discover tests
+```
 
 ---
 
 ## 🔮 Future Scope & Enterprise Extensions
-1. **Optical Character Recognition (OCR)**: Integrating Tesseract OCR / EasyOCR to process scanned, handwritten, and camera-captured image documents.
-2. **Multilingual Classification**: Leveraging multilingual transformer encoders (e.g. XLM-RoBERTa) for cross-lingual business classification.
-3. **Large Language Models & RAG**: Integrating Llama-3/Mistral via Retrieval-Augmented Generation for semantic document querying and automated summarization.
-4. **PII Redaction & Security**: Implementing automated Named Entity Recognition (NER) to detect and redact Personally Identifiable Information (SSN, credit cards) before classification.
-5. **Enterprise Cloud Deployment**: Containerizing with Docker & deploying on Kubernetes with OAuth2 authentication and AWS S3 storage.
+
+### 1. OCR Integration
+
+Integrate **Tesseract OCR** or **EasyOCR** to process:
+
+* Scanned documents
+* Handwritten documents
+* Camera-captured documents
+* Image-based PDFs
+
+### 2. Multilingual Classification
+
+Use multilingual transformer architectures such as **XLM-RoBERTa** to support cross-lingual enterprise documents.
+
+### 3. Large Language Models & RAG
+
+Integrate LLMs such as **Llama** or **Mistral** with Retrieval-Augmented Generation for:
+
+* Semantic document querying
+* Automated summarization
+* Intelligent document analysis
+
+### 4. PII Redaction & Security
+
+Implement Named Entity Recognition (NER) to detect and redact sensitive information such as:
+
+* Social Security Numbers
+* Credit card numbers
+* Personally Identifiable Information
+
+### 5. Enterprise Cloud Deployment
+
+Future deployment can include:
+
+```text
+Docker
+   ↓
+Kubernetes
+   ↓
+OAuth2 Authentication
+   ↓
+AWS S3 Storage
+   ↓
+Enterprise Application
+```
+
+---
+
+## 🛠️ Technology Stack
+
+| Technology           | Purpose                   |
+| -------------------- | ------------------------- |
+| **Python**           | Core programming language |
+| **Scikit-learn**     | Machine Learning          |
+| **NLTK / NLP**       | Text preprocessing        |
+| **TF-IDF**           | Feature extraction        |
+| **PyMuPDF**          | PDF parsing               |
+| **python-docx**      | DOCX parsing              |
+| **SQLite**           | Prediction audit storage  |
+| **Streamlit**        | Web dashboard             |
+| **Joblib**           | Model serialization       |
+| **Matplotlib**       | Visualization             |
+| **Jupyter Notebook** | Exploratory Data Analysis |
 
 ---
 
 ## 📜 License
-This project is released under the MIT License for educational and research demonstrations.
-#   N A N D H U 1 0 1 - E n t e r p r i s e - D o c u m e n t - C l a s s i f i c a t i o n - U s i n g - N L P  
- #   N A N D H U 1 0 1 - E n t e r p r i s e - D o c u m e n t - C l a s s i f i c a t i o n - U s i n g - N L P  
- #   N A N D H U 1 0 1 - E n t e r p r i s e - D o c u m e n t - C l a s s i f i c a t i o n - U s i n g - N L P  
- #   N A N D H U 1 0 1 - E n t e r p r i s e - D o c u m e n t - C l a s s i f i c a t i o n - U s i n g - N L P  
- 
+
+This project is released under the **MIT License** for educational and research demonstrations.
+
+---
+
+## 👨‍💻 Project
+
+**Enterprise Document Classification Using NLP**
+
+An intelligent NLP-based solution for automatically classifying enterprise documents into operational categories while providing transparent keyword-based explanations.
